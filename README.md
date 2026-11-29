@@ -2,6 +2,8 @@
 
 Une base de modèles 3D classés par catégorie, avec leurs images et un catalogue consultable dans GitHub Pages.
 
+**[Ouvrir le catalogue 3D](https://adrien426.github.io/3D/)**
+
 | Dossier | Contenu |
 | --- | --- |
 | `Characters` | Personnages : hommes, femmes, robots, créatures et packs |
