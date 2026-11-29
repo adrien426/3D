@@ -4,10 +4,283 @@
   "complete": false,
   "files": [
     {
+      "id": "1WUY5U18EW5vjsnSkRgmqsHWnKUeVJoyM",
+      "path": "Animations/Action Adventure Pack.jpg",
+      "sizeBytes": 12053,
+      "sha256": "9cd14ca059111b77536e3ade5a0bd7fa0c0ab65a666339f9f15bffd31ca0f15b",
+      "repairVersion": null
+    },
+    {
+      "id": "1Vsh8AYGChmeAFJ-5-l1ELkdA_4pAE9Ne",
+      "path": "Animations/Action Idle To Fight Idle.fbx",
+      "sizeBytes": 374528,
+      "sha256": "9f0b435968daba90b00a0c274d8bdb1019a3361ca53b7bdbc32daa3effba4ab8",
+      "repairVersion": null
+    },
+    {
+      "id": "1ajEiS0qqmE5qDNbInX0i-tfwMsMnBTYk",
+      "path": "Animations/Action Idle To Fight Idle.jpg",
+      "sizeBytes": 11240,
+      "sha256": "fb5ccf40bf19cd6f982bea2b2a2e16bdb01cd10541da9e12fe6cec12354c53fb",
+      "repairVersion": null
+    },
+    {
+      "id": "1p_7i9ghefZ3V7SvMPgqeDmaHKib_2C6N",
+      "path": "Animations/Angry.fbx",
+      "sizeBytes": 1687504,
+      "sha256": "dadadd2d66513999881d5d0bdeeae89e42be52be90c49657e4ed5117146aa674",
+      "repairVersion": null
+    },
+    {
+      "id": "1JUW5Bd2K52gAiZgGyhCAxywoIT2sZ-Jt",
+      "path": "Animations/Angry.jpg",
+      "sizeBytes": 9770,
+      "sha256": "bafca41bf71f3f494d8485b98097dc746ded6a0b00112bc1ae38c2043a2f7442",
+      "repairVersion": null
+    },
+    {
+      "id": "1Nhm3WmpY1b3uePlspjjxr5rvfBFKM0gX",
+      "path": "Animations/Arm Stretching (1).fbx",
+      "sizeBytes": 1023856,
+      "sha256": "d20e12a7e0339bfbbfc4bc7fca58c015959b72828a01b4d9e6380855ac7b0ca0",
+      "repairVersion": null
+    },
+    {
+      "id": "1vF8AeOVSibUrqFjskjSay1m8_VCph0w7",
+      "path": "Animations/Arm Stretching (1).jpg",
+      "sizeBytes": 11151,
+      "sha256": "0ccceeeb31383d0a18586c32b1bf2f98ca229adbb12566b9cb6de3bcb909c4c8",
+      "repairVersion": null
+    },
+    {
+      "id": "1HkIBAYeZLj-iC8OL2-7WIwLUwkGUohgW",
+      "path": "Animations/Arm Stretching.fbx",
+      "sizeBytes": 1023856,
+      "sha256": "8784f08f0a378c4042267fd156f0bad9974a42d51d42f8c1206ca3a965006fe2",
+      "repairVersion": null
+    },
+    {
+      "id": "1TaUo7sa9eHaJ4f_B6QnE1GMjykveK2fr",
+      "path": "Animations/Arm Stretching.jpg",
+      "sizeBytes": 10875,
+      "sha256": "3045c866bb8df0361af8f9ba656ddbc171e0bcc25bebeccccc126af4816f97d8",
+      "repairVersion": null
+    },
+    {
+      "id": "1TTzh6OlJyES-S5sQjbUgzWn6OSDL3Q6z",
+      "path": "Animations/Baseball Walk Out.fbx",
+      "sizeBytes": 649936,
+      "sha256": "89d07117f866a9329fbdd6b7db30b4fc2d691ee04d46aee11b20478c88004d11",
+      "repairVersion": null
+    },
+    {
+      "id": "1QmWbpan8DNMSpsbWNMQLt82hugzSIDmM",
+      "path": "Animations/Baseball Walk Out.jpg",
+      "sizeBytes": 11086,
+      "sha256": "d40d309797715c80ca9cae2bfcf534dba92043bf7b620483b4746d46b5e00621",
+      "repairVersion": null
+    },
+    {
+      "id": "1bZINrJv5Zm_2fAEWSrtxb-o6jmH44s7-",
+      "path": "Animations/Bboy Uprock Start.fbx",
+      "sizeBytes": 465248,
+      "sha256": "f119d8a017d8a20afd89e6594151fddcf60b630ce1b0590d6f4bae5f5651cfb5",
+      "repairVersion": null
+    },
+    {
+      "id": "1Q__FwxzelDgB6P-UzelujFJKPOL0y5wK",
+      "path": "Animations/Bboy Uprock Start.jpg",
+      "sizeBytes": 11273,
+      "sha256": "67958cf6aaa7a7dbb698d9867f93ae86952c907668a1fb15823af71ecec84919",
+      "repairVersion": null
+    },
+    {
+      "id": "1Gf2EH8WkJZThDuEvUx-GPx5qbOXEcEOl",
+      "path": "Animations/Big Kidney Hit.fbx",
+      "sizeBytes": 390736,
+      "sha256": "423eba5a2cda0073a954b97ad68f57d1369ac2237f6bf734f25335c5007d6586",
+      "repairVersion": null
+    },
+    {
+      "id": "1557kANSOWBMppB7zvRQz5b4MboYyFMI-",
+      "path": "Animations/Big Kidney Hit.jpg",
+      "sizeBytes": 11154,
+      "sha256": "e7cf9313e8f88af99af5a6135aa0d9784c4a3e674a8b062634467501735d61bb",
+      "repairVersion": null
+    },
+    {
+      "id": "1xONj3aeY91sKseh7s7cgCdRK-xtSdC3R",
+      "path": "Animations/Block With Rifle.jpg",
+      "sizeBytes": 11247,
+      "sha256": "c7f30e1b14a0565db1b62cdecd0b0355288b68030460e9f7f89695ad973b870d",
+      "repairVersion": null
+    },
+    {
+      "id": "1BhtG2eRFn5guNwaaHO91wgYMg34i21e8",
+      "path": "Animations/Body Block.jpg",
+      "sizeBytes": 10586,
+      "sha256": "837f48bff8c8555e0e41ff875ff193d34249cf7936999ddf499b84b3b5dc90b9",
+      "repairVersion": null
+    },
+    {
+      "id": "18q7auG7H-L44-WvRmExHbeu_crhT9ZOq",
+      "path": "Animations/Boxing.fbx",
+      "sizeBytes": 401536,
+      "sha256": "ecdea8974778bc450d7a6b1be574f57edaf340d806d285b3fa4d89ac9bb6aa60",
+      "repairVersion": null
+    },
+    {
+      "id": "1yZp3e_b69Omcswpfit568e12XYA81vl3",
+      "path": "Animations/Boxing.jpg",
+      "sizeBytes": 11318,
+      "sha256": "45e3e822488b3a77b707bd2095546b67743cbae98de943e9de77a9a9e72ae8f5",
+      "repairVersion": null
+    },
+    {
+      "id": "1fKeceUD71C29_q-TAw4l3SAzKeYIwlch",
+      "path": "Animations/Capoeira Pack.jpg",
+      "sizeBytes": 12864,
+      "sha256": "1cd4a85cdf49e05677e1471ba89005b7bd04a0e73aad79b84da21e3cd67a3f09",
+      "repairVersion": null
+    },
+    {
+      "id": "1qnXXK_v_ZXFVBo0Vf8xUNobUDvyY3eXE",
+      "path": "Animations/Capoeira Pack.zip",
+      "sizeBytes": 5689558,
+      "sha256": "0e5186b024db5bb9a870590671590699580b6e6cdff34108c0dfce65adf975e7",
+      "repairVersion": null
+    },
+    {
+      "id": "15a9IfJ0a4sBrnCogn5WoY_NG5R14P_rF",
+      "path": "Animations/Capoeira.fbx",
+      "sizeBytes": 650480,
+      "sha256": "5e5ae74146b89fee59cb839b3f9c46e7683a81190a64d18000e9c65102573f62",
+      "repairVersion": null
+    },
+    {
+      "id": "13bLc8m2Yy03ZA_qA24GplX8rseevXchF",
+      "path": "Animations/Capoeira.jpg",
+      "sizeBytes": 12092,
+      "sha256": "977dc9758be40f2bacc661d9117c304c842be1949a760d26e941e0d197a67cbb",
+      "repairVersion": null
+    },
+    {
+      "id": "1pyGjQ9jwO1hKsoEM1kuRueo5USRa9IjC",
+      "path": "Animations/Chapa-Giratoria.fbx",
+      "sizeBytes": 602176,
+      "sha256": "294fc86e1ff1c0be00ae3bc3eb821dcb79cde2448c4928d56690e98a8a3bd852",
+      "repairVersion": null
+    },
+    {
+      "id": "1BTc1QqJp-vUjcA9aheGCJ3LSQ4ZlQS_T",
+      "path": "Animations/Chapa-Giratoria.jpg",
+      "sizeBytes": 11999,
+      "sha256": "e1ee444efdd93cd6356f7a6eb43aca6759e9d2a86d4d2ed1668345a301d236c5",
+      "repairVersion": null
+    },
+    {
+      "id": "1kyFGC8drEH74KegSUwct4D_GZ4bkrqAH",
+      "path": "Animations/Climbing Ladder.jpg",
+      "sizeBytes": 11328,
+      "sha256": "7fe7cb5da354f23ab6c1e59418789368742fcfb8227473ece30650182c7e7624",
+      "repairVersion": null
+    },
+    {
+      "id": "12PC7Ghp0DZvyUuACo4lPIG1ect_KQlKV",
+      "path": "Animations/Climbing To Top.jpg",
+      "sizeBytes": 11691,
+      "sha256": "d0530abf19f068e86fb5ffeb92aa9d2c9a0ec5094584aa77f9cc3f3b7ced02e7",
+      "repairVersion": null
+    },
+    {
+      "id": "1k1XZq-l7uEk7YwDNJ95MttZjDHAvx4u0",
+      "path": "Animations/Climbing.fbx",
+      "sizeBytes": 654432,
+      "sha256": "39706d0593ecd325c220c98bebfda11c6147e8d4e9f11c0e346697d798b58e65",
+      "repairVersion": null
+    },
+    {
+      "id": "1j9VXycCqRrLGITs7Gb6Jq75rWXH4WArF",
+      "path": "Animations/Climbing.jpg",
+      "sizeBytes": 11800,
+      "sha256": "2ab1c285bfaeb0ecc5a4e95d0fb0dc1fe6b8b7041ec77f951ff763b909184592",
+      "repairVersion": null
+    },
+    {
+      "id": "1wcH96-LYcSNiIIdyRUTBQgGMVnpEVc10",
+      "path": "Animations/Cover To Stand.fbx",
+      "sizeBytes": 415040,
+      "sha256": "7219246bd6201abf6b02ea38383c678473a7d16a8c1f3889ba4af4d2be1031fa",
+      "repairVersion": null
+    },
+    {
+      "id": "1OsOJe5X6Zc2fBxV0as9P6NUrVNeHzkJb",
+      "path": "Animations/Cover To Stand.jpg",
+      "sizeBytes": 12984,
+      "sha256": "c1a98af9d2be6cdc3730fdd60f381166b121ed44cd81f713e87867e14c29bc32",
+      "repairVersion": null
+    },
+    {
+      "id": "1_lJvmD1-brgkdroFyPCwTrbsRg68wLhq",
+      "path": "Animations/Crouch To Stand.fbx",
+      "sizeBytes": 469040,
+      "sha256": "d5f1d783defcc9bb30d52b20a2e0acb6ef04b43e3ba3156f7079999b058722f7",
+      "repairVersion": null
+    },
+    {
+      "id": "1gC6YMaXWgJpxPZs2OTrDA4ZvokwWkRUq",
+      "path": "Animations/Crouch To Stand.jpg",
+      "sizeBytes": 12203,
+      "sha256": "1230befa3694ffd0455f6adc91574b07a736028ce5d2416081c9f88fcea5c2b3",
+      "repairVersion": null
+    },
+    {
       "id": "1w1RrkK66rAMqa895j5aNUCZX4t-IagEs",
       "path": "Animations/Defeat.jpg",
       "sizeBytes": 18682,
       "sha256": "eea79afb9ac5613e1d83d51ae6178ede016b1a0c5e33e6b78aa5088cd3a68971",
+      "repairVersion": null
+    },
+    {
+      "id": "1mzYz4xG_Y8Gm9DJL7zIhTHA3tCFyWc8o",
+      "path": "Animations/Defeated.fbx",
+      "sizeBytes": 855488,
+      "sha256": "692427d02de5f9bffb80c19876be34f20890a7632082caa95365252b87499b66",
+      "repairVersion": null
+    },
+    {
+      "id": "1Vet3PsQwcj3NeKUVYCgdqLZkZVXAQ4cu",
+      "path": "Animations/Defeated.jpg",
+      "sizeBytes": 11314,
+      "sha256": "3f5acf2e470970388e89daecc0e1dfbe2cefcf3892e894f0d6d0a0937d0ebf3e",
+      "repairVersion": null
+    },
+    {
+      "id": "1G28514rihpo8MbJz3mj2Hn6TPj2Xh6oF",
+      "path": "Animations/Dodging Right.fbx",
+      "sizeBytes": 378784,
+      "sha256": "07ce1ba78774bcfa1e6368c6555e9046cdb169e7e0150a26a15c18ebe82234e6",
+      "repairVersion": null
+    },
+    {
+      "id": "1JppHU3P-cH33z_1LDLld6mt9Hm8ANkSu",
+      "path": "Animations/Dodging Right.jpg",
+      "sizeBytes": 13208,
+      "sha256": "b51aa43f4703193bf4e410c7f5f0f7bd4b2959a3a0213621c245af729b5b54b0",
+      "repairVersion": null
+    },
+    {
+      "id": "14F6qWAOp2Ks24fze1IaQnLWMtzBfXJlw",
+      "path": "Animations/Dying.fbx",
+      "sizeBytes": 561824,
+      "sha256": "edb7253383f0bb84329ee871cd27bb5f5ae765c448516c2efc0f537c1c364a0d",
+      "repairVersion": null
+    },
+    {
+      "id": "1n5XHtI-A6_c8-CTskkY2v2jNiNOEKPKC",
+      "path": "Animations/Dying.jpg",
+      "sizeBytes": 11508,
+      "sha256": "04ecf33acc349ecfaea85fe711dd5ebaf8ff0057a5c10a5639291f5cc611c414",
       "repairVersion": null
     },
     {
@@ -18,10 +291,24 @@
       "repairVersion": null
     },
     {
+      "id": "1EUW-8MheCFainzRPEXjVYisoG_Ud_EEI",
+      "path": "Animations/Fall Flat.jpg",
+      "sizeBytes": 9513,
+      "sha256": "f4cc82f323e0be10aa7a84c2a8d7945824bb80dd2a5a11328ed70c0db4f127a7",
+      "repairVersion": null
+    },
+    {
       "id": "1ncRd29_ejvJniK8UJnHb8MnZ4r0sZLX-",
       "path": "Animations/Falling (1).jpg",
       "sizeBytes": 9405,
       "sha256": "ba4732f8a8a7180d88fb7bd1ca0230425dff11a014ed81bc1efb90ecc3dd3e95",
+      "repairVersion": null
+    },
+    {
+      "id": "1w4FVqCPUBH9nZQi_24eWBw2WhysiBoC7",
+      "path": "Animations/Falling To Roll.fbx",
+      "sizeBytes": 480016,
+      "sha256": "77e2f81b577a78c5a8a5d63424ac2dacb898327ca099d2d479db9d28247ba680",
       "repairVersion": null
     },
     {
@@ -32,10 +319,52 @@
       "repairVersion": null
     },
     {
+      "id": "1gxTOxAL8w0aIlispL5xDLDIk16N_90Zg",
+      "path": "Animations/Falling.fbx",
+      "sizeBytes": 1099840,
+      "sha256": "3209fff2191eb286a5f93558bf3b0784d9ce0b9665728edd734250b10a8d548b",
+      "repairVersion": null
+    },
+    {
+      "id": "1WiKRAnPOhLZGgkANbj9_T8zIpCk8nTEg",
+      "path": "Animations/Falling.jpg",
+      "sizeBytes": 11765,
+      "sha256": "6b50aed4398f13d2eb68bfb6e7b357939f2a217750206f95b6fb74837919a356",
+      "repairVersion": null
+    },
+    {
+      "id": "10N1MkZAYNMJgplfoxD_zKhfAKyDOpfFk",
+      "path": "Animations/Firing Rifle.fbx",
+      "sizeBytes": 408736,
+      "sha256": "b8670491b064b3058398830d2c89b23d8ce8e6e6aaf0543eb0182bc9391fcf1a",
+      "repairVersion": null
+    },
+    {
+      "id": "1ZcD4sj7G_NuUUgahRyaT_QZ2J712cNxX",
+      "path": "Animations/Firing Rifle.jpg",
+      "sizeBytes": 10078,
+      "sha256": "c3f00a3434cd456acda954a39559a5bf1dd1333c51cb03c6dce34ca70765e72e",
+      "repairVersion": null
+    },
+    {
+      "id": "1e0JZ2GDSaNLmdVugKggxl2NwWdP18yZM",
+      "path": "Animations/Fist Fight A.fbx",
+      "sizeBytes": 685744,
+      "sha256": "3bbd95ef2687f07c997ebe3d0e799dddbc2367a50982304ef984aadd0cec3687",
+      "repairVersion": null
+    },
+    {
       "id": "1HHxUn6vnFBFmcNco3Z_Ew9P5taN4O0gj",
       "path": "Animations/Fist Fight A.jpg",
       "sizeBytes": 10464,
       "sha256": "b16ab7e5e7a6929d893c71b6f356287e1a3f0c375bc5942b88ba87a4775cf470",
+      "repairVersion": null
+    },
+    {
+      "id": "1C-hBbDsIUJzZxO5sDKq03Ds1KTtbQdY3",
+      "path": "Animations/Floating.fbx",
+      "sizeBytes": 661600,
+      "sha256": "d9e66b8e962c935443376f50a7f07cb49079bf07332cdabaad34886a84357621",
       "repairVersion": null
     },
     {
@@ -74,10 +403,38 @@
       "repairVersion": null
     },
     {
+      "id": "13jYGq-prfExs30cZmW9B-2nNu6d9GlFM",
+      "path": "Animations/Grab Rifle From The Side.fbx",
+      "sizeBytes": 541904,
+      "sha256": "77b86aaecf55f4fd0034100e65efa20b20f5a502df276ad173d329b55629ffaa",
+      "repairVersion": null
+    },
+    {
+      "id": "13aPb-DaPqEewhm1NsKe5KL9T20tv-3QL",
+      "path": "Animations/Grab Rifle From The Side.jpg",
+      "sizeBytes": 11425,
+      "sha256": "61e7a2ad139114fdcce65c96a1c83615e0bfa3e5d5bbb8ccf0287e0975095d79",
+      "repairVersion": null
+    },
+    {
+      "id": "1D9buVDEQAPO7mhW6zpPOpKWWOVkc4jwo",
+      "path": "Animations/Great Sword Crouching.fbx",
+      "sizeBytes": 377552,
+      "sha256": "e1dcaa85b514e8e2be37cfdfc06885369381a954e3edaad3226c59c22b28fc99",
+      "repairVersion": null
+    },
+    {
       "id": "1ZKwJki7MxwJkNkaR5QD6Gc-neYz_6o7i",
       "path": "Animations/Great Sword Crouching.jpg",
       "sizeBytes": 15016,
       "sha256": "4fd142d389741d6684553150d996f5dd0cd8bcbaf78e3cde7519e979aa677d47",
+      "repairVersion": null
+    },
+    {
+      "id": "1KPHG9cp2YzkHGplWrIBsLbH7KcgO24Ee",
+      "path": "Animations/Great Sword Jump Attack.fbx",
+      "sizeBytes": 513520,
+      "sha256": "babcc2720dd4c87ab66745d88f033a73442a94133cc3a405b2f43f1150298df0",
       "repairVersion": null
     },
     {
@@ -95,10 +452,24 @@
       "repairVersion": null
     },
     {
+      "id": "1LkAF-uL8qBMjZitZYNPx4Nwmkfw25-7q",
+      "path": "Animations/Head Hit.fbx",
+      "sizeBytes": 383680,
+      "sha256": "f82b4b0df618a5b7def46e14a91d031612d98f5297e43a699343e1416bd1e88e",
+      "repairVersion": null
+    },
+    {
       "id": "1TlSGCeBCBMbdfGQc7quDY6i6N_0v8XFd",
       "path": "Animations/Head Hit.jpg",
       "sizeBytes": 10774,
       "sha256": "3eed108f7b68c0498de7cd586f6d4d5787a7488fba6e53150c63324622b862c3",
+      "repairVersion": null
+    },
+    {
+      "id": "1ClxYI50x2cKgFGOv9A_vSnEptZR0TSJS",
+      "path": "Animations/Hip Hop Dancing.fbx",
+      "sizeBytes": 549360,
+      "sha256": "0c4b895ca53ea5f67bdba998adcebc844cd74264c0f6c29c3d01edcaf081f1fa",
       "repairVersion": null
     },
     {
@@ -123,6 +494,13 @@
       "repairVersion": null
     },
     {
+      "id": "1XwySkFZyihehxqQwtvFIa0CHkJLOOYjf",
+      "path": "Animations/Jab Cross.fbx",
+      "sizeBytes": 433936,
+      "sha256": "6d4e15cb9706a1a49249af9553ed82f6358ac2147b423b985c07968c317cba5a",
+      "repairVersion": null
+    },
+    {
       "id": "1jpZowLTsel7AEYQcSeTSSS8CdrhohaQo",
       "path": "Animations/Jab Cross.jpg",
       "sizeBytes": 10823,
@@ -134,6 +512,13 @@
       "path": "Animations/Jogging.jpg",
       "sizeBytes": 9592,
       "sha256": "471ce01c86aeafd01222b9eb7de2396c3f6bd64bc37798f2f537cdde89c3bde7",
+      "repairVersion": null
+    },
+    {
+      "id": "1YsykezIQ17OxfRDN5kkBYVjDpRANhML2",
+      "path": "Animations/Joyful Jump.fbx",
+      "sizeBytes": 468784,
+      "sha256": "f62777d9e7ce34769e5121ea518903f0366ff99945119a22204a9176bdd1c907",
       "repairVersion": null
     },
     {
@@ -151,10 +536,24 @@
       "repairVersion": null
     },
     {
+      "id": "1Fd9sCLLBWDKpvRYVaaAGb-Nfjb1DuJoS",
+      "path": "Animations/Jump Down.fbx",
+      "sizeBytes": 315424,
+      "sha256": "329094742df145418c9cd7190f10379ade101bf5608dc1ae033e7436ae8d0995",
+      "repairVersion": null
+    },
+    {
       "id": "1RwbNwIEYlkMSLvghe4bqABHhHSvB0OdF",
       "path": "Animations/Jump Down.jpg",
       "sizeBytes": 11015,
       "sha256": "9193378b3a6e5b1e9f841c12f4dc3417e7d7120c2255697ebc9f0c574db9ec8f",
+      "repairVersion": null
+    },
+    {
+      "id": "1e_3awt0lbMHYY1TBi-00ssDDLlqFkFEn",
+      "path": "Animations/Jump.fbx",
+      "sizeBytes": 555968,
+      "sha256": "6954e1e4609aed4c19851d9c7a5bd95ee758b4b1bcd4be6599577620c808a125",
       "repairVersion": null
     },
     {
@@ -165,6 +564,13 @@
       "repairVersion": null
     },
     {
+      "id": "19nEUjRiTJMAawLloNJga9MWz8ybTFBpl",
+      "path": "Animations/Jumping Down.fbx",
+      "sizeBytes": 491536,
+      "sha256": "2cd4dd4d7968294ddb0a6a52a50e8ec2f965783519c04b4486982f21fc1606e8",
+      "repairVersion": null
+    },
+    {
       "id": "1omWQzECzs_PfLNUNWvxHEBivDrqG2bC6",
       "path": "Animations/Jumping Down.jpg",
       "sizeBytes": 12377,
@@ -172,10 +578,24 @@
       "repairVersion": null
     },
     {
+      "id": "1XNuRxJAIW6o5dV8Hp_VB8SZ92lksCUpp",
+      "path": "Animations/Kick To The Groin.fbx",
+      "sizeBytes": 558672,
+      "sha256": "012217201c521b0c2765cc737fdf5bb198f4fe2417b1827aba78975984f82131",
+      "repairVersion": null
+    },
+    {
       "id": "1vwT0n-NaTjqFkZt-w8kkvgbqBV_kghDU",
       "path": "Animations/Kick To The Groin.jpg",
       "sizeBytes": 11577,
       "sha256": "ef0794a903d3d120bf7214a5cdf7d88427f98954999ed5138d87429c3d8582d2",
+      "repairVersion": null
+    },
+    {
+      "id": "1SHJoKA91OkCYJ9qn2VqD9rzuAol-Q2-n",
+      "path": "Animations/Kiss.fbx",
+      "sizeBytes": 889568,
+      "sha256": "63f95cf217bc41ab455d69a17de45409ebf8ea1f73923c502a19e1aaaac92099",
       "repairVersion": null
     },
     {
@@ -200,6 +620,13 @@
       "repairVersion": null
     },
     {
+      "id": "1Nrg2G1CvE_5nogrjY9bsDHj3y_KuDWux",
+      "path": "Animations/Kneeling Pointing.fbx",
+      "sizeBytes": 661280,
+      "sha256": "638fdc41a10dd6a2ac59a6733c7411f8030116f6cbb26b98c187a8c1d9d38e6a",
+      "repairVersion": null
+    },
+    {
       "id": "1_Sff7u5LSmRzOoYxeHYFMwwfda7KHBOC",
       "path": "Animations/Kneeling Pointing.jpg",
       "sizeBytes": 13529,
@@ -207,10 +634,24 @@
       "repairVersion": null
     },
     {
+      "id": "1HPAoaG2-l5z1lUrl6lZp9x8gD2hEaqiO",
+      "path": "Animations/Lead Jab.fbx",
+      "sizeBytes": 409632,
+      "sha256": "8ddaf41c44a869e99fe6084e8bfa477e55b33fd13c41c9b88d90808ec3c5079f",
+      "repairVersion": null
+    },
+    {
       "id": "14Pb7ImYRW3zo_2eKkpBQJPm0w4YSZXJ3",
       "path": "Animations/Lead Jab.jpg",
       "sizeBytes": 11011,
       "sha256": "cc23ab618cc1722cfb10b1d11ec039272d8f7bfc30157a3e3c5fccf04c2b67b0",
+      "repairVersion": null
+    },
+    {
+      "id": "1WODyEBUYKa5fQN4ncbjykar9qhSSLTg_",
+      "path": "Animations/Left Block.fbx",
+      "sizeBytes": 383680,
+      "sha256": "e387f749c7da130f3b950b10ebdc5eaa486ac5d922133be213f66f810b45bd1b",
       "repairVersion": null
     },
     {
@@ -228,10 +669,24 @@
       "repairVersion": null
     },
     {
+      "id": "1h5LBp2SfLL8gm-N7wgA8m3_YebGFSUBj",
+      "path": "Animations/Light Hit To Head.fbx",
+      "sizeBytes": 347248,
+      "sha256": "aaf12937bdce4007a42f5774a79af07c635d4f97194858d85842e1c92cbe65dd",
+      "repairVersion": null
+    },
+    {
       "id": "1RRRL46ea5sux5VJ1fjN69AVFkqwuja1i",
       "path": "Animations/Light Hit To Head.jpg",
       "sizeBytes": 11373,
       "sha256": "6fac085ca99ba7396a1721be9b48593edf973720da8c36ee8ff12db5b0943aa8",
+      "repairVersion": null
+    },
+    {
+      "id": "1umIEvCKD4SfR3tEkh7AZYe3s3f3ccB0X",
+      "path": "Animations/Long Step Forward.fbx",
+      "sizeBytes": 342128,
+      "sha256": "2106fb6658f63113d17c8e2ea4c9096d3e99d823f2e82ea3c2cf41170ac535da",
       "repairVersion": null
     },
     {
@@ -263,10 +718,24 @@
       "repairVersion": null
     },
     {
+      "id": "1EA62jrkxYJgfRr77FJLX37kOxJ811WIj",
+      "path": "Animations/Martelo 2.fbx",
+      "sizeBytes": 408560,
+      "sha256": "eb035c4aa7df7863d0f03332d652600bf6933c0d4a4351246167bd8057f6b18f",
+      "repairVersion": null
+    },
+    {
       "id": "1KHAbvJLyUPRHvRDMPTXeGHS5VGDXY2Kb",
       "path": "Animations/Martelo 2.jpg",
       "sizeBytes": 10683,
       "sha256": "7adaf0b7a8bead9586360abfb5de19ae455068ffc3e0ddcc49bf10e2086f690d",
+      "repairVersion": null
+    },
+    {
+      "id": "12cm_ZZu7vZjD-YHmHgJlOoqcvBqSmOFM",
+      "path": "Animations/Medium Hit To Head.fbx",
+      "sizeBytes": 334720,
+      "sha256": "eb88bf960da1f9d172fa8a64068ccade779d298ad755adbf13f0c5f8974dbc6c",
       "repairVersion": null
     },
     {
@@ -865,10 +1334,24 @@
       "repairVersion": null
     },
     {
+      "id": "1AlX43jeDGOLjMTrvx5wrXbSGqc6U1H0A",
+      "path": "Animations/Nervously Look Around.fbx",
+      "sizeBytes": 767872,
+      "sha256": "2442148c2114b5f50d10486977132ae0fb9a0f607048d73501bc6a652f89aea1",
+      "repairVersion": null
+    },
+    {
       "id": "1C5TyOc0fJn4ykDw_IYktXDMk1Q7cuAWh",
       "path": "Animations/Nervously Look Around.jpg",
       "sizeBytes": 11776,
       "sha256": "9b126e43333031b0caa22040035e20f440768baaf41116e3f198a5b986264cfb",
+      "repairVersion": null
+    },
+    {
+      "id": "1fOQoN9ZiU4ydr0fS0ORIBJcjML35gQye",
+      "path": "Animations/Old Man Idle.fbx",
+      "sizeBytes": 927920,
+      "sha256": "afc040c0ea0098648a02830f10c076948a70136bed27f5c3355914d247b327ab",
       "repairVersion": null
     },
     {
@@ -893,6 +1376,13 @@
       "repairVersion": null
     },
     {
+      "id": "1qDiAQ5NuljoNx03NYBszeIB6BqxnAsVn",
+      "path": "Animations/Paddling.fbx",
+      "sizeBytes": 842528,
+      "sha256": "30eaab7beb9513ee8cbd231d79b773b2998374738026b3ed0aa108d51dad0923",
+      "repairVersion": null
+    },
+    {
       "id": "1ILNJxMgUdo5CFLuBlUJGBKpDqkhrLSCX",
       "path": "Animations/Paddling.jpg",
       "sizeBytes": 12940,
@@ -907,6 +1397,13 @@
       "repairVersion": null
     },
     {
+      "id": "1dx9D_D6vzVAKrbkonNCOo4RsrA9KsPeh",
+      "path": "Animations/Pointing Forward.fbx",
+      "sizeBytes": 685120,
+      "sha256": "045788973e4af92370ed4e9007a9827a427c3bcc6ed2aa4e43efabdded87e764",
+      "repairVersion": null
+    },
+    {
       "id": "1OQpzBhgQ4Ibq1vTE25dyBTTeKzJeLIXI",
       "path": "Animations/Pointing Forward.jpg",
       "sizeBytes": 11631,
@@ -914,10 +1411,24 @@
       "repairVersion": null
     },
     {
+      "id": "1mKp3YoJ886a29Wy1ya5Z_o8kXwAYiqxO",
+      "path": "Animations/Praying.fbx",
+      "sizeBytes": 855088,
+      "sha256": "6484bcdf4cc0ef15778f13cfa5324cc2813e11c5635cb0faaae7c78301cceb4d",
+      "repairVersion": null
+    },
+    {
       "id": "1UMu8gyf-uJAzUBTv8YHPbYbdCB5Agtco",
       "path": "Animations/Praying.jpg",
       "sizeBytes": 12041,
       "sha256": "3d6c7ead5369d957a0de1751c3ba21e2fa0faa0e08396eae7691b56512b9e225",
+      "repairVersion": null
+    },
+    {
+      "id": "1vjWFpHPdAoQpM_bV35XgN4udOVs3t9sE",
+      "path": "Animations/Reaction.fbx",
+      "sizeBytes": 408736,
+      "sha256": "98754e4a64ac437fd4bdf2b84ac2b0ed9226266d282f40c8db4d2308926781c1",
       "repairVersion": null
     },
     {
@@ -942,10 +1453,24 @@
       "repairVersion": null
     },
     {
+      "id": "1N4ZZdJRdjX6ywRPFBUrOJEPcM0iHC5ix",
+      "path": "Animations/Rumba Dancing.fbx",
+      "sizeBytes": 493728,
+      "sha256": "34ef2a40a97153079d7b23425a79be0da6581a739048fe3f148146de2c4ba315",
+      "repairVersion": null
+    },
+    {
       "id": "1lYmagcwQKb3jLmjry0gf7f_ZD1YlMUVK",
       "path": "Animations/Rumba Dancing.jpg",
       "sizeBytes": 11641,
       "sha256": "c95f3b51f4d24ff76237567e760c3288dd371a6f102eeb3a16df04b6b7b3838a",
+      "repairVersion": null
+    },
+    {
+      "id": "1iafW2_eTEUmE1DuG5wpyM9quqTbjBx3H",
+      "path": "Animations/Run Forward Arc Left.fbx",
+      "sizeBytes": 342704,
+      "sha256": "e8700c2009c42c7068589c08abfa033eb6031f34822139531ffe8d4410cf0ef1",
       "repairVersion": null
     },
     {
@@ -956,6 +1481,13 @@
       "repairVersion": null
     },
     {
+      "id": "1FTStMcRcbONx0p77I-Y_2iL2Styd5gJ_",
+      "path": "Animations/Run To Rolling.fbx",
+      "sizeBytes": 538160,
+      "sha256": "440e547100a81de49763c30957ba805dde998bc80e2bacfe06c4e2d294f907aa",
+      "repairVersion": null
+    },
+    {
       "id": "14fidlNWFWIbQgc7v1ysLZz0OOP3f3YBE",
       "path": "Animations/Run To Rolling.jpg",
       "sizeBytes": 11690,
@@ -963,10 +1495,24 @@
       "repairVersion": null
     },
     {
+      "id": "1IqC33i5u5Cor3uKgPl-kGGNMtDgLYBun",
+      "path": "Animations/Running Up Stairs.fbx",
+      "sizeBytes": 324640,
+      "sha256": "b8c79047795a5976139019b039a16a93fe667b97dd36afb47e5e8eb38760933d",
+      "repairVersion": null
+    },
+    {
       "id": "1xjw3TDSkFey7nVBInge6u-lSaxXmwqhX",
       "path": "Animations/Running Up Stairs.jpg",
       "sizeBytes": 11174,
       "sha256": "3dac9f9cc1f484cb96aa17d461178b6d16d7e8d6c4a60f3beb3f90287661165c",
+      "repairVersion": null
+    },
+    {
+      "id": "1zI9ORnQx18MNbf33zxR7AuQ20W4zYHlX",
+      "path": "Animations/Running.fbx",
+      "sizeBytes": 331440,
+      "sha256": "efc49ea1b21767cf814b7fee00eacbeaabcd0bdca44502c1b1ce836db154b2bf",
       "repairVersion": null
     },
     {
@@ -984,10 +1530,24 @@
       "repairVersion": null
     },
     {
+      "id": "1NUpVELFqS7kZIAdVYDD93IZIAS7aaa2k",
+      "path": "Animations/Seated Idle.fbx",
+      "sizeBytes": 666128,
+      "sha256": "633cf2b1c52eb27f7336e952a654abb59c3b738acd1b0fc361e162126f407859",
+      "repairVersion": 1
+    },
+    {
       "id": "1LuYL70rZOsPpuNMD0xoXikmu_qqypqmq",
       "path": "Animations/Seated Idle.jpg",
       "sizeBytes": 12968,
       "sha256": "ba1a13d8ecf3e5116849f8b0300fe8d3fb75ed979444ea1c054ac73d7348a0bc",
+      "repairVersion": null
+    },
+    {
+      "id": "17Miv7nz5VmQl-z2_b41WVHBiuUGiNdZa",
+      "path": "Animations/Shoved Reaction With Spin.fbx",
+      "sizeBytes": 557456,
+      "sha256": "c49b8687318272202d868cf874773ae7a786c2d368dd2d6c5b32385d8c70faad",
       "repairVersion": null
     },
     {
@@ -998,10 +1558,24 @@
       "repairVersion": null
     },
     {
+      "id": "1bGm0a8ewEDRV4RZvraFthkxsCQyJ-DzG",
+      "path": "Animations/Silly Dancing.fbx",
+      "sizeBytes": 571632,
+      "sha256": "1a154cc2bf3e86a449ee14c890dca810392bf4868453b1b932c6978c895e6f9e",
+      "repairVersion": null
+    },
+    {
       "id": "1cruHb8thu8f-30O0VNDd8IOOB3xuHYVW",
       "path": "Animations/Silly Dancing.jpg",
       "sizeBytes": 11317,
       "sha256": "03249050167813207956b1ada36de1c3ddab7322100f3ad5baa34f4c5ab746d0",
+      "repairVersion": null
+    },
+    {
+      "id": "1_kaId1BN9e_p-dPOFaJw0LNt-Dax8jN9",
+      "path": "Animations/Sitting Angry.fbx",
+      "sizeBytes": 639136,
+      "sha256": "0178b7e5455019ecc351594d0af835d52025e36626d07f6b285b8bb271fde70c",
       "repairVersion": null
     },
     {
@@ -1012,10 +1586,24 @@
       "repairVersion": null
     },
     {
+      "id": "1cqmyEVPcGw_5WkqRcdhMFbQ68defdiWd",
+      "path": "Animations/Sitting Laughing.fbx",
+      "sizeBytes": 976560,
+      "sha256": "7de5eb91e6637643e1e5147ad6f69f2669f9d510abe3aa01df09c3aeea09df33",
+      "repairVersion": null
+    },
+    {
       "id": "1Q7Fm8WgauMm-TsHcBQ0tBDiPS22BWg5w",
       "path": "Animations/Sitting Laughing.jpg",
       "sizeBytes": 13829,
       "sha256": "19dacb86c32234d881b390e4caa70038446b19fd6a14ba8413f28a2717b672de",
+      "repairVersion": null
+    },
+    {
+      "id": "1Nq5HYgTOuyMRlTvS_QaqcygQ9En8sp4y",
+      "path": "Animations/Sitting Talking.fbx",
+      "sizeBytes": 3858272,
+      "sha256": "bb226b2b67f284d3f375129b9b890c47d315c4b57fa28e5f66ab9d37439f19dc",
       "repairVersion": null
     },
     {
@@ -1030,6 +1618,13 @@
       "path": "Animations/Sitting Weapon Grab.jpg",
       "sizeBytes": 15139,
       "sha256": "397c88d70d9f28227a32d3da55bb438f05f8fe3d37c90112235bd70c7738a2c4",
+      "repairVersion": null
+    },
+    {
+      "id": "1ifrutj0YjsF8w1VJsIJS2X1hpl3sh25K",
+      "path": "Animations/Sitting.fbx",
+      "sizeBytes": 792848,
+      "sha256": "5319ee49e1e81675574a479a172345a3e65e5c79dacde5e60bfeadf2a6a64657",
       "repairVersion": null
     },
     {
@@ -1054,6 +1649,13 @@
       "repairVersion": null
     },
     {
+      "id": "1jq3zbBWlJiHZdytSkcuCEYTjOsRPBmXY",
+      "path": "Animations/Standard Walk.fbx",
+      "sizeBytes": 390912,
+      "sha256": "896572a4e1da7b0e8fc80ce7c6521fd98c944880aacb618b46c18fb53a983e50",
+      "repairVersion": 1
+    },
+    {
       "id": "1VrLFOXDmZyrMkCh1fOxaDuH11kfXfjPY",
       "path": "Animations/Standard Walk.jpg",
       "sizeBytes": 11339,
@@ -1068,10 +1670,24 @@
       "repairVersion": null
     },
     {
+      "id": "1ycv5D2hSDR5S0y9RgM0fQrdV2RipgHrt",
+      "path": "Animations/Standing W_Briefcase Idle.fbx",
+      "sizeBytes": 1233376,
+      "sha256": "51a825dd8a6a86a0b93a48fd0824ef01b9fc283e3c08b32bb26b847d56e941cb",
+      "repairVersion": null
+    },
+    {
       "id": "1lSVDHkXvj8VDU_yav4QcYIrH7nGI7MyB",
       "path": "Animations/Standing W_Briefcase Idle.jpg",
       "sizeBytes": 11718,
       "sha256": "45e2e360058efef6bea9a8f61f2bd44ab91bae9130036c21eb0351656ae92a20",
+      "repairVersion": null
+    },
+    {
+      "id": "1OpbYeygV1js4FlLUolI4zFkI6EAgThd1",
+      "path": "Animations/Stepping Backward.fbx",
+      "sizeBytes": 409632,
+      "sha256": "3c9e8a7f3c25c899d9df2ff6210e52fc3a388881ab1f0b85d84e06b770adafc2",
       "repairVersion": null
     },
     {
@@ -1096,10 +1712,24 @@
       "repairVersion": null
     },
     {
+      "id": "11L4w79Sa-J9Ap4xXxO0xqdWAKl-AkcpO",
+      "path": "Animations/Strafing (1).fbx",
+      "sizeBytes": 373024,
+      "sha256": "618afe4d439006029ede08372872b424e52cfc2b0f2f2c9c494f4c99416e9675",
+      "repairVersion": null
+    },
+    {
       "id": "1cZZ-6v3QIEWKgpZ5kAg3sXhP-ZYf3Mj-",
       "path": "Animations/Strafing (1).jpg",
       "sizeBytes": 10472,
       "sha256": "776c429c331077a30e71b67aa84afdfc771f910a912b181ee21da31014df22ef",
+      "repairVersion": null
+    },
+    {
+      "id": "1N0MBhI7rBOzMm79QZEiJkBZay7wWcR6E",
+      "path": "Animations/Strafing.fbx",
+      "sizeBytes": 363728,
+      "sha256": "6cc619f5c0189d25757349eb49937b28aa877d1d756333c5f9ae688a24bf4295",
       "repairVersion": null
     },
     {
@@ -1131,6 +1761,20 @@
       "repairVersion": null
     },
     {
+      "id": "12pU1PINaSAGjrslgCHNSD68-oLcV41nG",
+      "path": "Animations/Swimming__drive_oLcV41nG.fbx",
+      "sizeBytes": 662528,
+      "sha256": "cbad51cae391de9551712713cb15e863833ffa74341b8dea10552c074d213ba8",
+      "repairVersion": 1
+    },
+    {
+      "id": "1TXRfR9CCcMIPjTgpmHNZpDeytMjXuQ9l",
+      "path": "Animations/Sword And Shield Block.fbx",
+      "sizeBytes": 307648,
+      "sha256": "e988f33416278773b9e8e096e0cd4ae7b916e888e434231335f2b41862469782",
+      "repairVersion": null
+    },
+    {
       "id": "1wTsEWUlqFAl-EsqQB-nyxwl42ruyWdah",
       "path": "Animations/Sword And Shield Block.jpg",
       "sizeBytes": 11803,
@@ -1142,6 +1786,13 @@
       "path": "Animations/Taking Punch.jpg",
       "sizeBytes": 10606,
       "sha256": "11e5cb938702abad5744ee5d632d4cb62c625e1d7a139670daaf71348f20f9df",
+      "repairVersion": null
+    },
+    {
+      "id": "1eWPlAWoujPaxtRx9jb7IEIVpOVQwSCG5",
+      "path": "Animations/Taunt.fbx",
+      "sizeBytes": 582432,
+      "sha256": "ba4942536f6ab2b567e48afcb2d3d9dc849134291d8c017cb77d20d2bcd8295d",
       "repairVersion": null
     },
     {
@@ -1180,10 +1831,24 @@
       "repairVersion": null
     },
     {
+      "id": "1J49x-xCP72aL8uIzQy281grBOopFEkFG",
+      "path": "Animations/Using A Fax Machine.fbx",
+      "sizeBytes": 1486816,
+      "sha256": "5fe4a6e75ab0e6662aa7e9aae095ecb1d8b8dd57a01b83357165f94beea1f3f7",
+      "repairVersion": null
+    },
+    {
       "id": "1AzqMjssA1U0HsHaSfakZU-DOXKjKVU-A",
       "path": "Animations/Using A Fax Machine.jpg",
       "sizeBytes": 11410,
       "sha256": "c1587bdedfe1975c3cef387691c8a16a5bb5de21d781c65dce014fc494060e01",
+      "repairVersion": null
+    },
+    {
+      "id": "17mRT1gt0jpCW9uZRNHDLGXSQcz6C1JFG",
+      "path": "Animations/Walk Crouching Right.fbx",
+      "sizeBytes": 342384,
+      "sha256": "150ca3ae40dd119bd02648202cedd8892cdeff94e625d5a985b271a6cf27904a",
       "repairVersion": null
     },
     {
@@ -1194,10 +1859,24 @@
       "repairVersion": null
     },
     {
+      "id": "1bBK4G2Cj7rFamL37W6IYi-6y-xlht9OF",
+      "path": "Animations/Walk Forward Left.fbx",
+      "sizeBytes": 342128,
+      "sha256": "0d7a5fb142a6f9bd7733bb6581f3a5b7fec7b45963a4e2d754fc1dc24ee2db58",
+      "repairVersion": null
+    },
+    {
       "id": "11BOdqM83zzqts_YKch-XYMNmr9z4Llj7",
       "path": "Animations/Walk Forward Left.jpg",
       "sizeBytes": 11097,
       "sha256": "eb0dc8fbe04a8127324765b16f206c4bbc031ef2596264cdd1cedb89a934d08d",
+      "repairVersion": null
+    },
+    {
+      "id": "1MqII5N6wI_hHBm5mRpNc7i2zNoMRj8AZ",
+      "path": "Animations/Walk Strafe Left.fbx",
+      "sizeBytes": 379936,
+      "sha256": "10896e64197ab0cb44c1a5fcda4865a464f4af8fb29722c1352f089c97918f09",
       "repairVersion": null
     },
     {
@@ -1215,10 +1894,24 @@
       "repairVersion": null
     },
     {
+      "id": "1Y8z853pu1y0g1XrktgogLklTJc6qpRhP",
+      "path": "Animations/Zombie Punching.fbx",
+      "sizeBytes": 363808,
+      "sha256": "990376d4c27f6486aba0d51de63d2ac8d25a3043fd00de0e1afe3804ebd45766",
+      "repairVersion": null
+    },
+    {
       "id": "1q6huss4Ubyr4wsqENXRL3V1OzslAWO8B",
       "path": "Animations/Zombie Punching.jpg",
       "sizeBytes": 12268,
       "sha256": "e7656c76e815cfc31a4a7a94db29cd65560c4048fdeaa3e8c4ca8ded0f2e02ca",
+      "repairVersion": null
+    },
+    {
+      "id": "1t0ABHVqb3HUa-5OWu0N1aPdarrFNrdIU",
+      "path": "Animations/Zombie Stumbling.fbx",
+      "sizeBytes": 580640,
+      "sha256": "87a5d27fbcdf95e5241f5fb1799e100b56edd160d22fb98f0d1630797975885b",
       "repairVersion": null
     },
     {
@@ -1310,6 +2003,13 @@
       "path": "Characters/index.html",
       "sizeBytes": 9039303,
       "sha256": "c7e817f56cf2a36a78e73484d46ff9fd67f941b23c4c02dbddf81dcc9a344d3f",
+      "repairVersion": null
+    },
+    {
+      "id": "1FnHycJIn8k-VD9mM46-c6SqqLonFLzYN",
+      "path": "Packs/Military/military_free_fbx.jpg",
+      "sizeBytes": 32828,
+      "sha256": "8f9246f136c0f86fb50656db153baf3eedb4c6b93f828f724086bbd630e46cc6",
       "repairVersion": null
     },
     {
