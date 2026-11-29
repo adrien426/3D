@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-11-28",
   "title": "Catalogue des modèles 3D",
   "coverage": {
     "complete": false,
@@ -14921,6 +14921,1394 @@
         "gender": "Unknown",
         "source": "Non renseignée"
       }
+    },
+    {
+      "id": "path:Environments/Nature/Grass/tundra_grass_wk2oaeyqx_low",
+      "name": "tundra_grass_wk2oaeyqx_low",
+      "folder": "Environments/Nature/Grass",
+      "files": [
+        {
+          "name": "tundra_grass_wk2oaeyqx_low.zip",
+          "path": "Environments/Nature/Grass/tundra_grass_wk2oaeyqx_low.zip",
+          "sizeBytes": 7617095
+        }
+      ],
+      "thumbnail": "Environments/Nature/Grass/tundra_grass_wk2oaeyqx_low.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Grass/tundra_grass_wk2oaeyqx_low.zip",
+        "note": "Rendu des 9 variantes (LOD0) avec les textures 1K fournies."
+      },
+      "description": "Herbe de toundra Megascans (Quixel), 9 variantes A à I, qualité basse : FBX avec LOD, textures 1K (couleur, normale, opacité, rugosité…) et billboards.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarA_LOD0.fbx",
+          "sizeBytes": 66032
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarA_LOD1.fbx",
+          "sizeBytes": 57216
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarA_LOD2.fbx",
+          "sizeBytes": 47568
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarA_LOD3.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarB_LOD0.fbx",
+          "sizeBytes": 79824
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarB_LOD1.fbx",
+          "sizeBytes": 66656
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarB_LOD2.fbx",
+          "sizeBytes": 48928
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarB_LOD3.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarC_LOD0.fbx",
+          "sizeBytes": 86368
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarC_LOD1.fbx",
+          "sizeBytes": 71760
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarC_LOD2.fbx",
+          "sizeBytes": 45184
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarC_LOD3.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarD_LOD0.fbx",
+          "sizeBytes": 130960
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarD_LOD1.fbx",
+          "sizeBytes": 105776
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarD_LOD2.fbx",
+          "sizeBytes": 66704
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarD_LOD3.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarE_LOD0.fbx",
+          "sizeBytes": 116816
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarE_LOD1.fbx",
+          "sizeBytes": 93456
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarE_LOD2.fbx",
+          "sizeBytes": 62240
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarE_LOD3.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarF_LOD0.fbx",
+          "sizeBytes": 77248
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarF_LOD1.fbx",
+          "sizeBytes": 63264
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarF_LOD2.fbx",
+          "sizeBytes": 44016
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarF_LOD3.fbx",
+          "sizeBytes": 18704
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarG_LOD0.fbx",
+          "sizeBytes": 77168
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarG_LOD1.fbx",
+          "sizeBytes": 64224
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarG_LOD2.fbx",
+          "sizeBytes": 47184
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarG_LOD3.fbx",
+          "sizeBytes": 19104
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarH_LOD0.fbx",
+          "sizeBytes": 175424
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarH_LOD1.fbx",
+          "sizeBytes": 139008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarH_LOD2.fbx",
+          "sizeBytes": 84608
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarH_LOD3.fbx",
+          "sizeBytes": 19104
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarI_LOD0.fbx",
+          "sizeBytes": 155328
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarI_LOD1.fbx",
+          "sizeBytes": 121872
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarI_LOD2.fbx",
+          "sizeBytes": 77392
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarI_LOD3.fbx",
+          "sizeBytes": 18912
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Roughness.jpg",
+          "sizeBytes": 268063
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_AO.jpg",
+          "sizeBytes": 132192
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Displacement.jpg",
+          "sizeBytes": 243094
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_BaseColor.jpg",
+          "sizeBytes": 449805
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Bump.jpg",
+          "sizeBytes": 386191
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Gloss.jpg",
+          "sizeBytes": 268711
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Specular.jpg",
+          "sizeBytes": 85013
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Normal.jpg",
+          "sizeBytes": 465462
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Opacity.jpg",
+          "sizeBytes": 634393
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Translucency.jpg",
+          "sizeBytes": 424512
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Cavity.jpg",
+          "sizeBytes": 162891
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Billboard_Opacity.jpg",
+          "sizeBytes": 444555
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Billboard_Translucency.jpg",
+          "sizeBytes": 319826
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Billboard_BaseColor.jpg",
+          "sizeBytes": 341925
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Billboard_Normal.jpg",
+          "sizeBytes": 464476
+        },
+        {
+          "path": "wk2oaeyqx.json",
+          "sizeBytes": 72678
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Grass/tundra_grass_wk2oaeyqx_mid",
+      "name": "tundra_grass_wk2oaeyqx_mid",
+      "folder": "Environments/Nature/Grass",
+      "files": [
+        {
+          "name": "tundra_grass_wk2oaeyqx_mid.zip",
+          "path": "Environments/Nature/Grass/tundra_grass_wk2oaeyqx_mid.zip",
+          "sizeBytes": 22489887
+        }
+      ],
+      "thumbnail": "Environments/Nature/Grass/tundra_grass_wk2oaeyqx_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Grass/tundra_grass_wk2oaeyqx_mid.zip",
+        "note": "Rendu des 9 variantes (LOD0) avec les textures 2K fournies."
+      },
+      "description": "Herbe de toundra Megascans (Quixel), 9 variantes A à I, qualité moyenne : FBX avec LOD, textures 2K (couleur, normale, opacité, rugosité…) et billboards.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarA_LOD0.fbx",
+          "sizeBytes": 198848
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarA_LOD1.fbx",
+          "sizeBytes": 87776
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarA_LOD2.fbx",
+          "sizeBytes": 57216
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarA_LOD3.fbx",
+          "sizeBytes": 47568
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarA_LOD4.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarB_LOD0.fbx",
+          "sizeBytes": 239936
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarB_LOD1.fbx",
+          "sizeBytes": 115664
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarB_LOD2.fbx",
+          "sizeBytes": 66656
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarB_LOD3.fbx",
+          "sizeBytes": 48928
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarB_LOD4.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarC_LOD0.fbx",
+          "sizeBytes": 176832
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarC_LOD1.fbx",
+          "sizeBytes": 106064
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarC_LOD2.fbx",
+          "sizeBytes": 71760
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarC_LOD3.fbx",
+          "sizeBytes": 45184
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarC_LOD4.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarD_LOD0.fbx",
+          "sizeBytes": 736080
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarD_LOD1.fbx",
+          "sizeBytes": 305872
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarD_LOD2.fbx",
+          "sizeBytes": 105776
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarD_LOD3.fbx",
+          "sizeBytes": 66704
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarD_LOD4.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarE_LOD0.fbx",
+          "sizeBytes": 635216
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarE_LOD1.fbx",
+          "sizeBytes": 274816
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarE_LOD2.fbx",
+          "sizeBytes": 93456
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarE_LOD3.fbx",
+          "sizeBytes": 62240
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarE_LOD4.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarF_LOD0.fbx",
+          "sizeBytes": 190960
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarF_LOD1.fbx",
+          "sizeBytes": 88128
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarF_LOD2.fbx",
+          "sizeBytes": 63264
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarF_LOD3.fbx",
+          "sizeBytes": 44016
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarF_LOD4.fbx",
+          "sizeBytes": 18704
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarG_LOD0.fbx",
+          "sizeBytes": 178800
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarG_LOD1.fbx",
+          "sizeBytes": 87952
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarG_LOD2.fbx",
+          "sizeBytes": 64224
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarG_LOD3.fbx",
+          "sizeBytes": 47184
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarG_LOD4.fbx",
+          "sizeBytes": 19104
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarH_LOD0.fbx",
+          "sizeBytes": 687968
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarH_LOD1.fbx",
+          "sizeBytes": 284832
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarH_LOD2.fbx",
+          "sizeBytes": 139008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarH_LOD3.fbx",
+          "sizeBytes": 84608
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarH_LOD4.fbx",
+          "sizeBytes": 19104
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarI_LOD0.fbx",
+          "sizeBytes": 597008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarI_LOD1.fbx",
+          "sizeBytes": 257728
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarI_LOD2.fbx",
+          "sizeBytes": 121872
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarI_LOD3.fbx",
+          "sizeBytes": 77392
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarI_LOD4.fbx",
+          "sizeBytes": 18912
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Roughness.jpg",
+          "sizeBytes": 800017
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_AO.jpg",
+          "sizeBytes": 401300
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Displacement.jpg",
+          "sizeBytes": 726051
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 1307940
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Bump.jpg",
+          "sizeBytes": 1316902
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Gloss.jpg",
+          "sizeBytes": 802007
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Specular.jpg",
+          "sizeBytes": 305249
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Normal.jpg",
+          "sizeBytes": 1390694
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Opacity.jpg",
+          "sizeBytes": 1691859
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Translucency.jpg",
+          "sizeBytes": 1238570
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Cavity.jpg",
+          "sizeBytes": 559273
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Billboard_Opacity.jpg",
+          "sizeBytes": 1359479
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Billboard_Translucency.jpg",
+          "sizeBytes": 1079766
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Billboard_BaseColor.jpg",
+          "sizeBytes": 1145146
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Billboard_Normal.jpg",
+          "sizeBytes": 1550462
+        },
+        {
+          "path": "wk2oaeyqx.json",
+          "sizeBytes": 72678
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/granite_rock_pjer1_mid",
+      "name": "granite_rock_pjer1_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "granite_rock_pjer1_mid.zip",
+          "path": "Environments/Nature/Rocks/granite_rock_pjer1_mid.zip",
+          "sizeBytes": 13434285
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/granite_rock_pjer1_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/granite_rock_pjer1_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Rocher de granite Megascans (Quixel), qualité moyenne, environ 1,2 × 0,7 × 0,65 m : FBX et textures 2K (couleur, normale, rugosité, AO…).",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Granite_Rock_pjEr1_Mid.fbx",
+          "sizeBytes": 102960
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_AO.jpg",
+          "sizeBytes": 1291507
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 2357024
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_Bump.jpg",
+          "sizeBytes": 726521
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_Cavity.jpg",
+          "sizeBytes": 1272827
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_Fuzz.jpg",
+          "sizeBytes": 1286828
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_Gloss.jpg",
+          "sizeBytes": 449802
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_Normal.jpg",
+          "sizeBytes": 4866429
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_Roughness.jpg",
+          "sizeBytes": 559262
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_Specular.jpg",
+          "sizeBytes": 491086
+        },
+        {
+          "path": "pjEr1.json",
+          "sizeBytes": 26388
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/desert_western_cluster_rock_medium_05_uldubik_mid",
+      "name": "desert_western_cluster_rock_medium_05_uldubik_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "desert_western_cluster_rock_medium_05_uldubik_mid.zip",
+          "path": "Environments/Nature/Rocks/desert_western_cluster_rock_medium_05_uldubik_mid.zip",
+          "sizeBytes": 15111145
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/desert_western_cluster_rock_medium_05_uldubik_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/desert_western_cluster_rock_medium_05_uldubik_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Amas de rochers de désert de l'Ouest américain (Megascans), qualité moyenne, environ 3 × 2,4 × 0,7 m : FBX et textures 2K.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid.fbx",
+          "sizeBytes": 268096
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_AO.jpg",
+          "sizeBytes": 1875473
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 1292647
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_Bump.jpg",
+          "sizeBytes": 1368917
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_Cavity.jpg",
+          "sizeBytes": 2099962
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_Gloss.jpg",
+          "sizeBytes": 486246
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_Normal.jpg",
+          "sizeBytes": 6139586
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_Roughness.jpg",
+          "sizeBytes": 468163
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_Specular.jpg",
+          "sizeBytes": 1077476
+        },
+        {
+          "path": "uldubik.json",
+          "sizeBytes": 30327
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/canyon_sandstone_rocky_ground_uk5ocf2_mid",
+      "name": "canyon_sandstone_rocky_ground_uk5ocf2_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "canyon_sandstone_rocky_ground_uk5ocf2_mid.zip",
+          "path": "Environments/Nature/Rocks/canyon_sandstone_rocky_ground_uk5ocf2_mid.zip",
+          "sizeBytes": 16248962
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/canyon_sandstone_rocky_ground_uk5ocf2_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/canyon_sandstone_rocky_ground_uk5ocf2_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Sol rocheux de canyon en grès (Megascans), qualité moyenne, environ 3,1 × 2,1 × 0,2 m : FBX et textures 2K.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid.fbx",
+          "sizeBytes": 176560
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_AO.jpg",
+          "sizeBytes": 1907772
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 1763160
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_Bump.jpg",
+          "sizeBytes": 1741522
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_Cavity.jpg",
+          "sizeBytes": 2083231
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_Gloss.jpg",
+          "sizeBytes": 602279
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_Normal.jpg",
+          "sizeBytes": 6274103
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_Roughness.jpg",
+          "sizeBytes": 576937
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_Specular.jpg",
+          "sizeBytes": 1088686
+        },
+        {
+          "path": "uk5ocf2.json",
+          "sizeBytes": 30429
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/cement_rubble_rkcty_mid",
+      "name": "cement_rubble_rkcty_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "cement_rubble_rkcty_mid.zip",
+          "path": "Environments/Nature/Rocks/cement_rubble_rkcty_mid.zip",
+          "sizeBytes": 18139802
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/cement_rubble_rkcty_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/cement_rubble_rkcty_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Tas de gravats de ciment (Megascans), qualité moyenne, environ 1,3 × 0,9 × 0,2 m : FBX et textures 2K.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Cement_Rubble_rkCty_Mid.fbx",
+          "sizeBytes": 887824
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_AO.jpg",
+          "sizeBytes": 2323723
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 2268360
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_Bump.jpg",
+          "sizeBytes": 1549054
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_Cavity.jpg",
+          "sizeBytes": 1720190
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_Gloss.jpg",
+          "sizeBytes": 810660
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_Normal.jpg",
+          "sizeBytes": 6927564
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_Roughness.jpg",
+          "sizeBytes": 768639
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_Specular.jpg",
+          "sizeBytes": 854571
+        },
+        {
+          "path": "rkCty.json",
+          "sizeBytes": 24972
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Grass/grass_clumps_rbdoo_raw",
+      "name": "grass_clumps_rbdoo_raw",
+      "folder": "Environments/Nature/Grass",
+      "files": [
+        {
+          "name": "grass_clumps_rbdoo_raw.zip",
+          "path": "Environments/Nature/Grass/grass_clumps_rbdoo_raw.zip",
+          "sizeBytes": 31318197
+        }
+      ],
+      "thumbnail": "Environments/Nature/Grass/grass_clumps_rbdoo_raw.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Grass/grass_clumps_rbdoo_raw.zip",
+        "note": "Rendu des 3 variantes avec les textures 4K fournies."
+      },
+      "description": "Touffes d'herbe Megascans, 3 variantes A à C, qualité maximale (Raw) : FBX LOD0, textures 4K (couleur, normale, opacité…) et billboards.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_rbdoo_VarA_LOD0.fbx",
+          "sizeBytes": 5190848
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_rbdoo_VarB_LOD0.fbx",
+          "sizeBytes": 734576
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_rbdoo_VarC_LOD0.fbx",
+          "sizeBytes": 811552
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Cavity.jpg",
+          "sizeBytes": 995413
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_BaseColor.jpg",
+          "sizeBytes": 1354608
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Normal.jpg",
+          "sizeBytes": 1061420
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Specular.jpg",
+          "sizeBytes": 265618
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Opacity.jpg",
+          "sizeBytes": 784958
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Bump.jpg",
+          "sizeBytes": 734832
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Translucency.jpg",
+          "sizeBytes": 1388721
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Roughness.jpg",
+          "sizeBytes": 764038
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Displacement.jpg",
+          "sizeBytes": 456017
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Billboard_Opacity.jpg",
+          "sizeBytes": 2981249
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Billboard_Normal.jpg",
+          "sizeBytes": 9019245
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Billboard_Translucency.jpg",
+          "sizeBytes": 2130124
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Billboard_BaseColor.jpg",
+          "sizeBytes": 2594163
+        },
+        {
+          "path": "rbdoo.json",
+          "sizeBytes": 43330
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/granite_rock_pkeem_mid",
+      "name": "granite_rock_pkeem_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "granite_rock_pkeem_mid.zip",
+          "path": "Environments/Nature/Rocks/granite_rock_pkeem_mid.zip",
+          "sizeBytes": 14461305
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/granite_rock_pkeem_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/granite_rock_pkeem_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Rocher de granite moussu (Megascans), qualité moyenne, environ 1,45 × 1,2 × 0,95 m : FBX et textures 2K.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Granite_Rock_pkeeM_Mid.fbx",
+          "sizeBytes": 77584
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_AO.jpg",
+          "sizeBytes": 1373794
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 2463927
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_Bump.jpg",
+          "sizeBytes": 729215
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_Cavity.jpg",
+          "sizeBytes": 1578778
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_Fuzz.jpg",
+          "sizeBytes": 1068463
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_Gloss.jpg",
+          "sizeBytes": 754470
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_Normal.jpg",
+          "sizeBytes": 4838965
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_Roughness.jpg",
+          "sizeBytes": 790118
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_Specular.jpg",
+          "sizeBytes": 755569
+        },
+        {
+          "path": "pkeeM.json",
+          "sizeBytes": 26606
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/nordic_forest_cluster_medium_xisgcic_mid",
+      "name": "nordic_forest_cluster_medium_xisgcic_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "nordic_forest_cluster_medium_xisgcic_mid.zip",
+          "path": "Environments/Nature/Rocks/nordic_forest_cluster_medium_xisgcic_mid.zip",
+          "sizeBytes": 18318523
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/nordic_forest_cluster_medium_xisgcic_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/nordic_forest_cluster_medium_xisgcic_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Amas de rochers moussus de forêt nordique (Megascans), qualité moyenne, environ 2,1 × 1,6 × 1,1 m : FBX et textures 2K.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid.fbx",
+          "sizeBytes": 149680
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_AO.jpg",
+          "sizeBytes": 1942325
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 2068381
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_Bump.jpg",
+          "sizeBytes": 1642661
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_Cavity.jpg",
+          "sizeBytes": 2241682
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_Fuzz.jpg",
+          "sizeBytes": 720880
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_Gloss.jpg",
+          "sizeBytes": 721720
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_Normal.jpg",
+          "sizeBytes": 6788051
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_Roughness.jpg",
+          "sizeBytes": 766434
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_Specular.jpg",
+          "sizeBytes": 1239538
+        },
+        {
+          "path": "xisgcic.json",
+          "sizeBytes": 32406
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/mossy_rock_formation_plfhy_mid",
+      "name": "mossy_rock_formation_plfhy_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "mossy_rock_formation_plfhy_mid.zip",
+          "path": "Environments/Nature/Rocks/mossy_rock_formation_plfhy_mid.zip",
+          "sizeBytes": 16109224
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/mossy_rock_formation_plfhy_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/mossy_rock_formation_plfhy_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Formation rocheuse moussue (Megascans), qualité moyenne, environ 3,3 × 1,6 × 1,4 m : FBX et textures 2K.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid.fbx",
+          "sizeBytes": 213840
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_AO.jpg",
+          "sizeBytes": 1436403
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 2606873
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_Bump.jpg",
+          "sizeBytes": 876774
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_Cavity.jpg",
+          "sizeBytes": 1970056
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_Fuzz.jpg",
+          "sizeBytes": 678184
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_Gloss.jpg",
+          "sizeBytes": 994092
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_Normal.jpg",
+          "sizeBytes": 5362372
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_Roughness.jpg",
+          "sizeBytes": 1010684
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_Specular.jpg",
+          "sizeBytes": 928998
+        },
+        {
+          "path": "plFhY.json",
+          "sizeBytes": 26732
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/sharp_cliff_rcygn_mid",
+      "name": "sharp_cliff_rcygn_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "sharp_cliff_rcygn_mid.zip",
+          "path": "Environments/Nature/Rocks/sharp_cliff_rcygn_mid.zip",
+          "sizeBytes": 15318193
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/sharp_cliff_rcygn_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/sharp_cliff_rcygn_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Falaise rocheuse découpée (Megascans), qualité moyenne, environ 19 × 11 × 4,6 m : FBX et textures 2K.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Sharp_Cliff_rcygn_Mid.fbx",
+          "sizeBytes": 347520
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_AO.jpg",
+          "sizeBytes": 1361513
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 1762571
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_Bump.jpg",
+          "sizeBytes": 1469100
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_Cavity.jpg",
+          "sizeBytes": 1779025
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_Gloss.jpg",
+          "sizeBytes": 995520
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_Normal.jpg",
+          "sizeBytes": 5816877
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_Roughness.jpg",
+          "sizeBytes": 958809
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_Specular.jpg",
+          "sizeBytes": 796851
+        },
+        {
+          "path": "rcygn.json",
+          "sizeBytes": 26633
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Trees/highpoly_tree_model",
+      "name": "highpoly_tree_model",
+      "folder": "Environments/Nature/Trees",
+      "files": [
+        {
+          "name": "highpoly_tree_model.zip",
+          "path": "Environments/Nature/Trees/highpoly_tree_model.zip",
+          "sizeBytes": 25714556
+        }
+      ],
+      "thumbnail": "Environments/Nature/Trees/highpoly_tree_model.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Trees/highpoly_tree_model.zip",
+        "note": "Rendu du modèle avec les textures fournies, redressé (axe Z vers le haut dans le fichier)."
+      },
+      "description": "Arbre feuillu haute définition : FBX (SM_HP_Tree, axe Z vers le haut), textures PNG du tronc (couleur et normale) et des feuilles (avec transparence), notice PDF.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "HighPoly Tree Packs",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "HighPoly Tree Packs"
+      },
+      "packageContents": [
+        {
+          "path": "HighPoly Tree Model/HighPoly Tree Packs.pdf",
+          "sizeBytes": 1907010
+        },
+        {
+          "path": "HighPoly Tree Model/Model/SM_HP_Tree.FBX",
+          "sizeBytes": 5133184
+        },
+        {
+          "path": "HighPoly Tree Model/Textures/T_HP_Tree_Leaf.PNG",
+          "sizeBytes": 4524728
+        },
+        {
+          "path": "HighPoly Tree Model/Textures/T_HP_Tree_Trunk.PNG",
+          "sizeBytes": 8720787
+        },
+        {
+          "path": "HighPoly Tree Model/Textures/T_HP_Tree_Trunk_normal.PNG",
+          "sizeBytes": 5512434
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Cities/realistic_wooden_cottage_garden_house_3d_model",
+      "name": "realistic_wooden_cottage_garden_house_3d_model",
+      "folder": "Environments/Cities",
+      "files": [
+        {
+          "name": "realistic_wooden_cottage_garden_house_3d_model.fbx",
+          "path": "Environments/Cities/realistic_wooden_cottage_garden_house_3d_model.fbx",
+          "sizeBytes": 22059920
+        }
+      ],
+      "thumbnail": "Environments/Cities/realistic_wooden_cottage_garden_house_3d_model.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Cities/realistic_wooden_cottage_garden_house_3d_model.fbx",
+        "note": "Rendu du modèle. Le FBX ne contient pas de textures : les matériaux restent neutres."
+      },
+      "description": "Maison de jardin en bois avec terrasse, porche et clôture, environ 17 × 13,7 × 6,4 m. FBX seul, sans textures (matériaux Roof, Rock, Fench…).",
+      "category": "Environnements",
+      "subcategory": "Villes et villages",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "classification": {
+        "family": "Environments",
+        "type": "Villes et villages",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      }
+    },
+    {
+      "id": "path:Packs/Nature/nature_et_decor_pack",
+      "name": "nature_et_decor_pack",
+      "folder": "Packs/Nature",
+      "files": [
+        {
+          "name": "nature_et_decor_pack.zip",
+          "path": "Packs/Nature/nature_et_decor_pack.zip",
+          "sizeBytes": 236345134
+        }
+      ],
+      "thumbnail": "Packs/Nature/nature_et_decor_pack.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": true,
+        "sourceFile": "Packs/Nature/nature_et_decor_pack.zip",
+        "note": "Mosaïque des rendus des modèles du pack."
+      },
+      "description": "Pack complet des 13 modèles nature et décor, rangés dans Herbes, Rochers, Arbres et Maisons : herbes de toundra (basse et moyenne qualité), touffes d'herbe, 8 rochers et une falaise Megascans, un arbre feuillu et une maison de jardin en bois.",
+      "category": "Packs",
+      "subcategory": "Packs de jeu",
+      "gender": "Unknown",
+      "source": "Quixel Megascans et autres",
+      "classification": {
+        "family": "Packs",
+        "type": "Packs de jeu",
+        "gender": "Unknown",
+        "source": "Quixel Megascans et autres"
+      },
+      "packageContents": [
+        {
+          "path": "Nature_et_decor/Arbres/highpoly_tree_model.zip",
+          "sizeBytes": 25714556
+        },
+        {
+          "path": "Nature_et_decor/Herbes/tundra_grass_wk2oaeyqx_mid.zip",
+          "sizeBytes": 22489887
+        },
+        {
+          "path": "Nature_et_decor/Herbes/grass_clumps_rbdoo_raw.zip",
+          "sizeBytes": 31318197
+        },
+        {
+          "path": "Nature_et_decor/Herbes/tundra_grass_wk2oaeyqx_low.zip",
+          "sizeBytes": 7617095
+        },
+        {
+          "path": "Nature_et_decor/Rochers/mossy_rock_formation_plfhy_mid.zip",
+          "sizeBytes": 16109224
+        },
+        {
+          "path": "Nature_et_decor/Rochers/sharp_cliff_rcygn_mid.zip",
+          "sizeBytes": 15318193
+        },
+        {
+          "path": "Nature_et_decor/Rochers/granite_rock_pkeem_mid.zip",
+          "sizeBytes": 14461305
+        },
+        {
+          "path": "Nature_et_decor/Rochers/granite_rock_pjer1_mid.zip",
+          "sizeBytes": 13434285
+        },
+        {
+          "path": "Nature_et_decor/Rochers/cement_rubble_rkcty_mid.zip",
+          "sizeBytes": 18139802
+        },
+        {
+          "path": "Nature_et_decor/Rochers/canyon_sandstone_rocky_ground_uk5ocf2_mid.zip",
+          "sizeBytes": 16248962
+        },
+        {
+          "path": "Nature_et_decor/Rochers/desert_western_cluster_rock_medium_05_uldubik_mid.zip",
+          "sizeBytes": 15111145
+        },
+        {
+          "path": "Nature_et_decor/Rochers/nordic_forest_cluster_medium_xisgcic_mid.zip",
+          "sizeBytes": 18318523
+        },
+        {
+          "path": "Nature_et_decor/Maisons/realistic_wooden_cottage_garden_house_3d_model.fbx",
+          "sizeBytes": 22059920
+        }
+      ]
     },
     {
       "id": "1e51GEI5pK4HbTN5oSXiQxKcPz96Lvcf2",
