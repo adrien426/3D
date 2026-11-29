@@ -17,7 +17,7 @@ Une base de modèles 3D classés par catégorie, avec leurs images et un catalog
 
 ## Ajouter un modèle
 
-Créer une branche depuis `main`, ajouter le modèle avec ses textures et une image portant le même nom de base, puis ouvrir une pull request. Le workflow crée une prévisualisation du catalogue ; son lien apparaît dans le résumé GitHub Actions et les déploiements de la PR. Après validation et fusion, le catalogue principal est republié.
+Créer une nouvelle branche depuis `main`, ajouter le modèle avec ses textures et une image portant le même nom de base, puis ouvrir une pull request. Le workflow crée une prévisualisation du catalogue ; son lien apparaît dans le résumé GitHub Actions et les déploiements de la PR. Attendre la validation explicite d’Adrien avant de fusionner dans `main`. Après cette fusion, le catalogue principal est republié.
 
 Les nouveaux modèles sont indexés automatiquement. Les métadonnées détaillées, les licences, les sources et les regroupements restent modifiables dans `catalogue-3d.json`. Un modèle sans image est signalé dans le catalogue et dans `catalogue-audit.json`.
 

@@ -1,0 +1,1503 @@
+{
+  "newEntries": 19,
+  "animationPacks": 7,
+  "animationClips": 179,
+  "weapons": 12,
+  "reusedIdenticalFiles": 2,
+  "assets": [
+    {
+      "id": "1e51GEI5pK4HbTN5oSXiQxKcPz96Lvcf2",
+      "name": "fitness_yoga_animation_mocap_pack_4_animations.zip",
+      "path": "Animations/Fitness/fitness_yoga_animation_mocap_pack_4_animations/fitness_yoga_animation_mocap_pack_4_animations.zip",
+      "category": "Animations",
+      "subcategory": "Sport et fitness",
+      "previewPath": "Animations/Fitness/fitness_yoga_animation_mocap_pack_4_animations/fitness_yoga_animation_mocap_pack_4_animations.jpg",
+      "previewNote": "Quatre poses statiques issues des animations du pack, sur un mannequin neutre de visualisation. Aucun personnage ou accessoire supplémentaire n’est fourni par cette vignette.",
+      "renders": [
+        {
+          "sourceFile": "Fitness & Yoga Animation Mocap Pack (4 Animations)/10_01_001_Push up.fbx",
+          "frame": 36,
+          "frameRange": [
+            1.0,
+            71.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": [
+            "tab_logo_01.png"
+          ]
+        },
+        {
+          "sourceFile": "Fitness & Yoga Animation Mocap Pack (4 Animations)/10_01_002_Crunch.fbx",
+          "frame": 35,
+          "frameRange": [
+            1.0,
+            69.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": [
+            "tab_logo_01.png"
+          ]
+        },
+        {
+          "sourceFile": "Fitness & Yoga Animation Mocap Pack (4 Animations)/10_01_003_plank.fbx",
+          "frame": 71,
+          "frameRange": [
+            1.0,
+            141.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": [
+            "tab_logo_01.png"
+          ]
+        },
+        {
+          "sourceFile": "Fitness & Yoga Animation Mocap Pack (4 Animations)/10_02_001_vrikshasana.fbx",
+          "frame": 116,
+          "frameRange": [
+            1.0,
+            231.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": [
+            "tab_logo_01.png"
+          ]
+        }
+      ],
+      "archiveMembers": [
+        {
+          "name": "Fitness & Yoga Animation Mocap Pack (4 Animations)/10_01_001_Push up.fbx",
+          "size": 1461392
+        },
+        {
+          "name": "Fitness & Yoga Animation Mocap Pack (4 Animations)/10_01_002_Crunch.fbx",
+          "size": 1458352
+        },
+        {
+          "name": "Fitness & Yoga Animation Mocap Pack (4 Animations)/10_01_003_plank.fbx",
+          "size": 1846912
+        },
+        {
+          "name": "Fitness & Yoga Animation Mocap Pack (4 Animations)/10_02_001_vrikshasana.fbx",
+          "size": 2559952
+        },
+        {
+          "name": "Fitness & Yoga Animation Mocap Pack (4 Animations)/Male_Lowpoly.fbx",
+          "size": 1893456
+        }
+      ]
+    },
+    {
+      "id": "1BX0GHmUSbKqzIzF6e7-mD7ur9jBVT4nX",
+      "name": "free_animation_pack_fbx.zip",
+      "path": "Animations/Idle/free_animation_pack_fbx/free_animation_pack_fbx.zip",
+      "category": "Animations",
+      "subcategory": "Attentes",
+      "previewPath": "Animations/Idle/free_animation_pack_fbx/free_animation_pack_fbx.jpg",
+      "previewNote": "Quatre poses statiques issues des animations du pack, sur un mannequin neutre de visualisation. Aucun personnage ou accessoire supplémentaire n’est fourni par cette vignette.",
+      "renders": [
+        {
+          "sourceFile": "Free Animation Pack_Fbx/A_Blacksmith_heavy_sword_idle.fbx",
+          "frame": 56,
+          "frameRange": [
+            1.0,
+            112.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Free Animation Pack_Fbx/A_Magic_idle.fbx",
+          "frame": 59,
+          "frameRange": [
+            1.0,
+            117.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Free Animation Pack_Fbx/A_Seated_casual_watch_idle.fbx",
+          "frame": 166,
+          "frameRange": [
+            1.0,
+            330.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Free Animation Pack_Fbx/A_Zombie_idle.fbx",
+          "frame": 65,
+          "frameRange": [
+            1.0,
+            129.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        }
+      ],
+      "archiveMembers": [
+        {
+          "name": "Free Animation Pack_Fbx/A_Blacksmith_heavy_sword_idle.fbx",
+          "size": 1875760
+        },
+        {
+          "name": "Free Animation Pack_Fbx/A_Bow_holding_idle_look_around.fbx",
+          "size": 1733632
+        },
+        {
+          "name": "Free Animation Pack_Fbx/A_Combat_idle.fbx",
+          "size": 2489088
+        },
+        {
+          "name": "Free Animation Pack_Fbx/A_Dagger_holding_idle.fbx",
+          "size": 1997568
+        },
+        {
+          "name": "Free Animation Pack_Fbx/A_Guard_idle.fbx",
+          "size": 2241552
+        },
+        {
+          "name": "Free Animation Pack_Fbx/A_Looter_idle_look_around.fbx",
+          "size": 2242128
+        },
+        {
+          "name": "Free Animation Pack_Fbx/A_Magic_idle.fbx",
+          "size": 1926496
+        },
+        {
+          "name": "Free Animation Pack_Fbx/A_Old_man_idle.fbx",
+          "size": 2595600
+        },
+        {
+          "name": "Free Animation Pack_Fbx/A_Prisoner_hands_tied_idle.fbx",
+          "size": 2154096
+        },
+        {
+          "name": "Free Animation Pack_Fbx/A_Seated_casual_watch_idle.fbx",
+          "size": 2379312
+        },
+        {
+          "name": "Free Animation Pack_Fbx/A_Shopkeeper_bored_idle.fbx",
+          "size": 2794976
+        },
+        {
+          "name": "Free Animation Pack_Fbx/A_Sword_idle.fbx",
+          "size": 1780128
+        },
+        {
+          "name": "Free Animation Pack_Fbx/A_Tavern_idle.fbx",
+          "size": 2519536
+        },
+        {
+          "name": "Free Animation Pack_Fbx/A_Thief_suspicious_idle.fbx",
+          "size": 3380736
+        },
+        {
+          "name": "Free Animation Pack_Fbx/A_Zombie_idle.fbx",
+          "size": 1787744
+        }
+      ]
+    },
+    {
+      "id": "1thYzyK65VlZIVyHadpwx6YLWeeJq6rYx",
+      "name": "combat_essentials_fight_mocap_pack.zip",
+      "path": "Animations/Combat/combat_essentials_fight_mocap_pack/combat_essentials_fight_mocap_pack.zip",
+      "category": "Animations",
+      "subcategory": "Combat",
+      "previewPath": "Animations/Combat/combat_essentials_fight_mocap_pack/combat_essentials_fight_mocap_pack.jpg",
+      "previewNote": "Quatre poses statiques issues des animations du pack, sur un mannequin neutre de visualisation. Aucun personnage ou accessoire supplémentaire n’est fourni par cette vignette.",
+      "renders": [
+        {
+          "sourceFile": "Combat Essentials – Fight Mocap Pack/05_01_002_Hit_punch_R_01.fbx",
+          "frame": 210,
+          "frameRange": [
+            1.0,
+            420.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": [
+            "tab_logo_01.png"
+          ]
+        },
+        {
+          "sourceFile": "Combat Essentials – Fight Mocap Pack/05_01_005_Hit_punch_L.fbx",
+          "frame": 216,
+          "frameRange": [
+            1.0,
+            430.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": [
+            "tab_logo_01.png"
+          ]
+        },
+        {
+          "sourceFile": "Combat Essentials – Fight Mocap Pack/05_01_022_hurted.fbx",
+          "frame": 148,
+          "frameRange": [
+            1.0,
+            295.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": [
+            "tab_logo_01.png"
+          ]
+        },
+        {
+          "sourceFile": "Combat Essentials – Fight Mocap Pack/05_04_002_idle_R.fbx",
+          "frame": 66,
+          "frameRange": [
+            1.0,
+            131.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": [
+            "tab_logo_01.png"
+          ]
+        }
+      ],
+      "archiveMembers": [
+        {
+          "name": "Combat Essentials – Fight Mocap Pack/05_01_002_Hit_punch_R_01.fbx",
+          "size": 2936832
+        },
+        {
+          "name": "Combat Essentials – Fight Mocap Pack/05_01_005_Hit_punch_L.fbx",
+          "size": 2981600
+        },
+        {
+          "name": "Combat Essentials – Fight Mocap Pack/05_01_009_Hit_punch_L_01.fbx",
+          "size": 1842080
+        },
+        {
+          "name": "Combat Essentials – Fight Mocap Pack/05_01_010_Hit_punch_L_02.fbx",
+          "size": 2129744
+        },
+        {
+          "name": "Combat Essentials – Fight Mocap Pack/05_01_016_hit_tired_L.fbx",
+          "size": 2440688
+        },
+        {
+          "name": "Combat Essentials – Fight Mocap Pack/05_01_022_hurted.fbx",
+          "size": 2392208
+        },
+        {
+          "name": "Combat Essentials – Fight Mocap Pack/05_04_001_idle.fbx",
+          "size": 2576688
+        },
+        {
+          "name": "Combat Essentials – Fight Mocap Pack/05_04_002_idle_R.fbx",
+          "size": 1797120
+        },
+        {
+          "name": "Combat Essentials – Fight Mocap Pack/05_04_003_idle_L.fbx",
+          "size": 2234448
+        },
+        {
+          "name": "Combat Essentials – Fight Mocap Pack/05_04_009_single hand idle.fbx",
+          "size": 1686256
+        },
+        {
+          "name": "Combat Essentials – Fight Mocap Pack/Male_Lowpoly.fbx",
+          "size": 1893456
+        }
+      ]
+    },
+    {
+      "id": "1ROhJQ3tbHWGVQVFvEMpE8AOR0vpYCEp4",
+      "name": "motifect_fantasy_and_magic_v1_0_fbx.zip",
+      "path": "Animations/Magic/motifect_fantasy_and_magic_v1_0_fbx/motifect_fantasy_and_magic_v1_0_fbx.zip",
+      "category": "Animations",
+      "subcategory": "Fantaisie et magie",
+      "previewPath": "Animations/Magic/motifect_fantasy_and_magic_v1_0_fbx/motifect_fantasy_and_magic_v1_0_fbx.jpg",
+      "previewNote": "Quatre poses statiques issues des animations du pack, sur un mannequin neutre de visualisation. Aucun personnage ou accessoire supplémentaire n’est fourni par cette vignette.",
+      "renders": [
+        {
+          "sourceFile": "Animations/cast_fireball.fbx",
+          "frame": 76,
+          "frameRange": [
+            1.0,
+            150.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Animations/cast_shield_barrier.fbx",
+          "frame": 90,
+          "frameRange": [
+            1.0,
+            180.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Animations/archery_nock_and_draw.fbx",
+          "frame": 106,
+          "frameRange": [
+            1.0,
+            210.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Animations/float_idle.fbx",
+          "frame": 150,
+          "frameRange": [
+            1.0,
+            300.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        }
+      ],
+      "archiveMembers": [
+        {
+          "name": "Animations/absorb_energy.fbx",
+          "size": 785004
+        },
+        {
+          "name": "Animations/activate_rune_stomp.fbx",
+          "size": 677708
+        },
+        {
+          "name": "Animations/archery_aim_moving.fbx",
+          "size": 794124
+        },
+        {
+          "name": "Animations/archery_dodge_roll.fbx",
+          "size": 695868
+        },
+        {
+          "name": "Animations/archery_nock_and_draw.fbx",
+          "size": 718620
+        },
+        {
+          "name": "Animations/archery_rapid_fire.fbx",
+          "size": 783100
+        },
+        {
+          "name": "Animations/archery_release_fire.fbx",
+          "size": 649996
+        },
+        {
+          "name": "Animations/beast_pounce.fbx",
+          "size": 678028
+        },
+        {
+          "name": "Animations/cast_area_explosion.fbx",
+          "size": 699180
+        },
+        {
+          "name": "Animations/cast_dark_summon.fbx",
+          "size": 789132
+        },
+        {
+          "name": "Animations/cast_fireball.fbx",
+          "size": 674668
+        },
+        {
+          "name": "Animations/cast_heal_self.fbx",
+          "size": 753772
+        },
+        {
+          "name": "Animations/cast_ice_spike.fbx",
+          "size": 677724
+        },
+        {
+          "name": "Animations/cast_levitate_rising.fbx",
+          "size": 702700
+        },
+        {
+          "name": "Animations/cast_lightning_bolt.fbx",
+          "size": 677468
+        },
+        {
+          "name": "Animations/cast_shield_barrier.fbx",
+          "size": 698620
+        },
+        {
+          "name": "Animations/cast_teleport_vanish.fbx",
+          "size": 655020
+        },
+        {
+          "name": "Animations/cast_wind_blast.fbx",
+          "size": 677980
+        },
+        {
+          "name": "Animations/charge_forward_shoulder.fbx",
+          "size": 681756
+        },
+        {
+          "name": "Animations/dragon_claw_swipe.fbx",
+          "size": 650668
+        },
+        {
+          "name": "Animations/enchant_weapon.fbx",
+          "size": 722908
+        },
+        {
+          "name": "Animations/float_idle.fbx",
+          "size": 762716
+        },
+        {
+          "name": "Animations/glide_forward.fbx",
+          "size": 749484
+        },
+        {
+          "name": "Animations/gravity_crush.fbx",
+          "size": 699292
+        },
+        {
+          "name": "Animations/ground_slam_both_fists.fbx",
+          "size": 701036
+        },
+        {
+          "name": "Animations/leap_attack_overhead.fbx",
+          "size": 698284
+        },
+        {
+          "name": "Animations/magic_sword_slash.fbx",
+          "size": 650220
+        },
+        {
+          "name": "Animations/mount_horse_get_off.fbx",
+          "size": 715372
+        },
+        {
+          "name": "Animations/mount_horse_get_on.fbx",
+          "size": 724220
+        },
+        {
+          "name": "Animations/mount_horse_idle.fbx",
+          "size": 796572
+        },
+        {
+          "name": "Animations/phantom_blink_forward.fbx",
+          "size": 649372
+        },
+        {
+          "name": "Animations/power_charge_buildup.fbx",
+          "size": 780524
+        },
+        {
+          "name": "Animations/raise_dead_gesture.fbx",
+          "size": 787324
+        },
+        {
+          "name": "Animations/ritual_dance_summon.fbx",
+          "size": 797372
+        },
+        {
+          "name": "Animations/shadow_dash_left.fbx",
+          "size": 633516
+        },
+        {
+          "name": "Animations/shadow_dash_right.fbx",
+          "size": 632732
+        },
+        {
+          "name": "Animations/shield_bash.fbx",
+          "size": 652796
+        },
+        {
+          "name": "Animations/shield_block_heavy.fbx",
+          "size": 652380
+        },
+        {
+          "name": "Animations/spin_attack_360.fbx",
+          "size": 679820
+        },
+        {
+          "name": "Animations/time_stop_pose.fbx",
+          "size": 701420
+        },
+        {
+          "name": "Documentation/README.txt",
+          "size": 1837
+        }
+      ]
+    },
+    {
+      "id": "1cjBVXQTkWL4owMClkx0YkFLjk99AbysP",
+      "name": "motifect_sports_and_athletics_v1_0_fbx.zip",
+      "path": "Animations/Sports/motifect_sports_and_athletics_v1_0_fbx/motifect_sports_and_athletics_v1_0_fbx.zip",
+      "category": "Animations",
+      "subcategory": "Sport et fitness",
+      "previewPath": "Animations/Sports/motifect_sports_and_athletics_v1_0_fbx/motifect_sports_and_athletics_v1_0_fbx.jpg",
+      "previewNote": "Quatre poses statiques issues des animations du pack, sur un mannequin neutre de visualisation. Aucun personnage ou accessoire supplémentaire n’est fourni par cette vignette.",
+      "renders": [
+        {
+          "sourceFile": "Animations/basketball_jump_shot.fbx",
+          "frame": 76,
+          "frameRange": [
+            1.0,
+            150.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Animations/soccer_power_shot.fbx",
+          "frame": 76,
+          "frameRange": [
+            1.0,
+            150.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Animations/handstand.fbx",
+          "frame": 150,
+          "frameRange": [
+            1.0,
+            300.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Animations/swim_freestyle.fbx",
+          "frame": 150,
+          "frameRange": [
+            1.0,
+            300.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        }
+      ],
+      "archiveMembers": [
+        {
+          "name": "Animations/american_football_throw.fbx",
+          "size": 665276
+        },
+        {
+          "name": "Animations/backward_roll.fbx",
+          "size": 678428
+        },
+        {
+          "name": "Animations/baseball_fielding_catch.fbx",
+          "size": 691420
+        },
+        {
+          "name": "Animations/baseball_pitch_windup.fbx",
+          "size": 691532
+        },
+        {
+          "name": "Animations/baseball_swing.fbx",
+          "size": 649884
+        },
+        {
+          "name": "Animations/basketball_block_attempt.fbx",
+          "size": 656236
+        },
+        {
+          "name": "Animations/basketball_chest_pass.fbx",
+          "size": 649916
+        },
+        {
+          "name": "Animations/basketball_dribble.fbx",
+          "size": 758684
+        },
+        {
+          "name": "Animations/basketball_jump_shot.fbx",
+          "size": 678444
+        },
+        {
+          "name": "Animations/basketball_layup.fbx",
+          "size": 680140
+        },
+        {
+          "name": "Animations/bicycle_pedaling.fbx",
+          "size": 729212
+        },
+        {
+          "name": "Animations/boxing_stance_footwork.fbx",
+          "size": 794956
+        },
+        {
+          "name": "Animations/cartwheel.fbx",
+          "size": 677308
+        },
+        {
+          "name": "Animations/discus_throw.fbx",
+          "size": 698684
+        },
+        {
+          "name": "Animations/dive_entry.fbx",
+          "size": 697484
+        },
+        {
+          "name": "Animations/finish_line_burst.fbx",
+          "size": 648316
+        },
+        {
+          "name": "Animations/forward_roll.fbx",
+          "size": 650156
+        },
+        {
+          "name": "Animations/golf_swing.fbx",
+          "size": 722140
+        },
+        {
+          "name": "Animations/handstand.fbx",
+          "size": 770812
+        },
+        {
+          "name": "Animations/high_jump_fosbury.fbx",
+          "size": 703532
+        },
+        {
+          "name": "Animations/hurdle_jump.fbx",
+          "size": 678988
+        },
+        {
+          "name": "Animations/javelin_throw.fbx",
+          "size": 730812
+        },
+        {
+          "name": "Animations/long_jump_flight.fbx",
+          "size": 724972
+        },
+        {
+          "name": "Animations/marathon_pace_run.fbx",
+          "size": 781132
+        },
+        {
+          "name": "Animations/rowing_stroke.fbx",
+          "size": 753052
+        },
+        {
+          "name": "Animations/soccer_goalie_dive_left.fbx",
+          "size": 649004
+        },
+        {
+          "name": "Animations/soccer_goalie_dive_right.fbx",
+          "size": 653948
+        },
+        {
+          "name": "Animations/soccer_header.fbx",
+          "size": 651276
+        },
+        {
+          "name": "Animations/soccer_kick_right.fbx",
+          "size": 653324
+        },
+        {
+          "name": "Animations/soccer_power_shot.fbx",
+          "size": 668636
+        },
+        {
+          "name": "Animations/soccer_sliding_tackle.fbx",
+          "size": 662380
+        },
+        {
+          "name": "Animations/sprint_start_blocks.fbx",
+          "size": 696700
+        },
+        {
+          "name": "Animations/swim_backstroke.fbx",
+          "size": 794828
+        },
+        {
+          "name": "Animations/swim_breaststroke.fbx",
+          "size": 765068
+        },
+        {
+          "name": "Animations/swim_freestyle.fbx",
+          "size": 800236
+        },
+        {
+          "name": "Animations/tennis_forehand.fbx",
+          "size": 674108
+        },
+        {
+          "name": "Animations/tennis_serve.fbx",
+          "size": 699068
+        },
+        {
+          "name": "Animations/volleyball_spike.fbx",
+          "size": 653852
+        },
+        {
+          "name": "Animations/weightlifting_clean.fbx",
+          "size": 670972
+        },
+        {
+          "name": "Animations/weightlifting_press_overhead.fbx",
+          "size": 695644
+        },
+        {
+          "name": "Documentation/README.txt",
+          "size": 1840
+        }
+      ]
+    },
+    {
+      "id": "1BxuKwmU38FJ-Z8S7GF4ER-f2WEPZ_HCy",
+      "name": "motifect_combat_complete_v1_0_fbx.zip",
+      "path": "Animations/Combat/motifect_combat_complete_v1_0_fbx/motifect_combat_complete_v1_0_fbx.zip",
+      "category": "Animations",
+      "subcategory": "Combat",
+      "previewPath": "Animations/Combat/motifect_combat_complete_v1_0_fbx/motifect_combat_complete_v1_0_fbx.jpg",
+      "previewNote": "Quatre poses statiques issues des animations du pack, sur un mannequin neutre de visualisation. Aucun personnage ou accessoire supplémentaire n’est fourni par cette vignette.",
+      "renders": [
+        {
+          "sourceFile": "Animations/roundhouse_kick_left.fbx",
+          "frame": 76,
+          "frameRange": [
+            1.0,
+            150.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Animations/hook_right.fbx",
+          "frame": 60,
+          "frameRange": [
+            1.0,
+            120.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Animations/block_high.fbx",
+          "frame": 46,
+          "frameRange": [
+            1.0,
+            90.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Animations/knockdown_fall.fbx",
+          "frame": 76,
+          "frameRange": [
+            1.0,
+            150.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        }
+      ],
+      "archiveMembers": [
+        {
+          "name": "Animations/back_kick.fbx",
+          "size": 650140
+        },
+        {
+          "name": "Animations/block_high.fbx",
+          "size": 630716
+        },
+        {
+          "name": "Animations/block_low.fbx",
+          "size": 629500
+        },
+        {
+          "name": "Animations/block_mid.fbx",
+          "size": 625836
+        },
+        {
+          "name": "Animations/body_punch_right.fbx",
+          "size": 625276
+        },
+        {
+          "name": "Animations/choke_grab.fbx",
+          "size": 654044
+        },
+        {
+          "name": "Animations/combo_hook_uppercut.fbx",
+          "size": 668540
+        },
+        {
+          "name": "Animations/combo_jab_cross.fbx",
+          "size": 643100
+        },
+        {
+          "name": "Animations/combo_punch_kick.fbx",
+          "size": 690572
+        },
+        {
+          "name": "Animations/cross_left.fbx",
+          "size": 626764
+        },
+        {
+          "name": "Animations/cross_right.fbx",
+          "size": 625708
+        },
+        {
+          "name": "Animations/dodge_back.fbx",
+          "size": 626380
+        },
+        {
+          "name": "Animations/dodge_left.fbx",
+          "size": 624716
+        },
+        {
+          "name": "Animations/dodge_right.fbx",
+          "size": 624796
+        },
+        {
+          "name": "Animations/elbow_strike_right.fbx",
+          "size": 624076
+        },
+        {
+          "name": "Animations/front_kick.fbx",
+          "size": 647292
+        },
+        {
+          "name": "Animations/get_up.fbx",
+          "size": 696316
+        },
+        {
+          "name": "Animations/grab_and_throw.fbx",
+          "size": 684028
+        },
+        {
+          "name": "Animations/hit_react_body.fbx",
+          "size": 646988
+        },
+        {
+          "name": "Animations/hit_react_chest.fbx",
+          "size": 650204
+        },
+        {
+          "name": "Animations/hit_react_face.fbx",
+          "size": 648780
+        },
+        {
+          "name": "Animations/hook_left.fbx",
+          "size": 645516
+        },
+        {
+          "name": "Animations/hook_right.fbx",
+          "size": 642092
+        },
+        {
+          "name": "Animations/jab_left.fbx",
+          "size": 623340
+        },
+        {
+          "name": "Animations/jab_right.fbx",
+          "size": 622716
+        },
+        {
+          "name": "Animations/jump_kick.fbx",
+          "size": 676780
+        },
+        {
+          "name": "Animations/knee_strike.fbx",
+          "size": 647116
+        },
+        {
+          "name": "Animations/knockdown_fall.fbx",
+          "size": 670156
+        },
+        {
+          "name": "Animations/knocked_to_knees.fbx",
+          "size": 668204
+        },
+        {
+          "name": "Animations/parry_right.fbx",
+          "size": 623324
+        },
+        {
+          "name": "Animations/roll_dodge_forward.fbx",
+          "size": 667532
+        },
+        {
+          "name": "Animations/roundhouse_kick_left.fbx",
+          "size": 668540
+        },
+        {
+          "name": "Animations/roundhouse_kick_right.fbx",
+          "size": 671308
+        },
+        {
+          "name": "Animations/side_kick_right.fbx",
+          "size": 651404
+        },
+        {
+          "name": "Animations/spinning_kick.fbx",
+          "size": 665436
+        },
+        {
+          "name": "Animations/stagger_backward.fbx",
+          "size": 676412
+        },
+        {
+          "name": "Animations/stomp.fbx",
+          "size": 627996
+        },
+        {
+          "name": "Animations/sweep_kick.fbx",
+          "size": 648268
+        },
+        {
+          "name": "Animations/uppercut_left.fbx",
+          "size": 643692
+        },
+        {
+          "name": "Animations/uppercut_right.fbx",
+          "size": 643692
+        },
+        {
+          "name": "Documentation/README.txt",
+          "size": 1828
+        }
+      ]
+    },
+    {
+      "id": "1XSzWctXY4Oy8hf2jNxT2lOYXlb2PXuOV",
+      "name": "motifect_injured_and_exhausted_v1_0_fbx.zip",
+      "path": "Animations/States/motifect_injured_and_exhausted_v1_0_fbx/motifect_injured_and_exhausted_v1_0_fbx.zip",
+      "category": "Animations",
+      "subcategory": "Blessures et fatigue",
+      "previewPath": "Animations/States/motifect_injured_and_exhausted_v1_0_fbx/motifect_injured_and_exhausted_v1_0_fbx.jpg",
+      "previewNote": "Quatre poses statiques issues des animations du pack, sur un mannequin neutre de visualisation. Aucun personnage ou accessoire supplémentaire n’est fourni par cette vignette.",
+      "renders": [
+        {
+          "sourceFile": "Animations/crawl_exhausted.fbx",
+          "frame": 150,
+          "frameRange": [
+            1.0,
+            300.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Animations/hands_on_knees_exhausted.fbx",
+          "frame": 150,
+          "frameRange": [
+            1.0,
+            300.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Animations/bandage_arm.fbx",
+          "frame": 150,
+          "frameRange": [
+            1.0,
+            300.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        },
+        {
+          "sourceFile": "Animations/limp_walk_right_leg.fbx",
+          "frame": 150,
+          "frameRange": [
+            1.0,
+            300.0
+          ],
+          "representation": "source-skeleton-mannequin",
+          "missingTextures": []
+        }
+      ],
+      "archiveMembers": [
+        {
+          "name": "Animations/back_pain_crouch.fbx",
+          "size": 772156
+        },
+        {
+          "name": "Animations/bandage_arm.fbx",
+          "size": 771948
+        },
+        {
+          "name": "Animations/barely_stand_swaying.fbx",
+          "size": 764940
+        },
+        {
+          "name": "Animations/collapse_to_knees.fbx",
+          "size": 694924
+        },
+        {
+          "name": "Animations/cough_fit.fbx",
+          "size": 791980
+        },
+        {
+          "name": "Animations/cover_ears.fbx",
+          "size": 708028
+        },
+        {
+          "name": "Animations/crawl_exhausted.fbx",
+          "size": 795484
+        },
+        {
+          "name": "Animations/curl_up_fetal.fbx",
+          "size": 775452
+        },
+        {
+          "name": "Animations/death_collapse_sideways.fbx",
+          "size": 711516
+        },
+        {
+          "name": "Animations/death_fall_backward.fbx",
+          "size": 712092
+        },
+        {
+          "name": "Animations/death_fall_forward.fbx",
+          "size": 716636
+        },
+        {
+          "name": "Animations/death_on_knees.fbx",
+          "size": 783692
+        },
+        {
+          "name": "Animations/drag_self_forward.fbx",
+          "size": 762236
+        },
+        {
+          "name": "Animations/drink_potion.fbx",
+          "size": 686812
+        },
+        {
+          "name": "Animations/exhausted_heavy_breathing.fbx",
+          "size": 773724
+        },
+        {
+          "name": "Animations/hands_on_knees_exhausted.fbx",
+          "size": 776492
+        },
+        {
+          "name": "Animations/hobble_with_cane.fbx",
+          "size": 780412
+        },
+        {
+          "name": "Animations/inject_self.fbx",
+          "size": 787180
+        },
+        {
+          "name": "Animations/lean_on_wall_rest.fbx",
+          "size": 731004
+        },
+        {
+          "name": "Animations/limp_walk_left_leg.fbx",
+          "size": 796300
+        },
+        {
+          "name": "Animations/limp_walk_right_leg.fbx",
+          "size": 797020
+        },
+        {
+          "name": "Animations/massage_shoulder.fbx",
+          "size": 783484
+        },
+        {
+          "name": "Animations/neck_stiff_turn.fbx",
+          "size": 690268
+        },
+        {
+          "name": "Animations/panic_look_around.fbx",
+          "size": 791580
+        },
+        {
+          "name": "Animations/revive_gasp_awake.fbx",
+          "size": 691868
+        },
+        {
+          "name": "Animations/revive_slowly_rise.fbx",
+          "size": 781852
+        },
+        {
+          "name": "Animations/sob_crying.fbx",
+          "size": 772364
+        },
+        {
+          "name": "Animations/stagger_dizzy.fbx",
+          "size": 721772
+        },
+        {
+          "name": "Animations/walk_clutching_arm.fbx",
+          "size": 787212
+        },
+        {
+          "name": "Animations/walk_clutching_side.fbx",
+          "size": 789084
+        },
+        {
+          "name": "Documentation/README.txt",
+          "size": 1841
+        }
+      ]
+    },
+    {
+      "id": "1OPi2kXCwhT7oSpelF1DU9F-H9r3iX87M",
+      "name": "short_sword.glb",
+      "path": "Weapons/Melee/Swords/short_sword/short_sword.glb",
+      "category": "Armes",
+      "subcategory": "Épées",
+      "previewPath": "Weapons/Melee/Swords/short_sword/short_sword.jpg",
+      "previewNote": "Rendu de la géométrie du fichier fourni ; textures appliquées lorsqu’elles sont disponibles.",
+      "renders": [
+        {
+          "sourceFile": "short_sword.glb",
+          "frame": 1,
+          "frameRange": [
+            1,
+            1
+          ],
+          "representation": "provided-mesh",
+          "missingTextures": []
+        }
+      ],
+      "archiveMembers": []
+    },
+    {
+      "id": "18ypfLE5kAc8V1164RfO-iStDSZg_bk4r",
+      "name": "sword.glb",
+      "path": "Weapons/Melee/Swords/sword_glb/sword.glb",
+      "category": "Armes",
+      "subcategory": "Épées",
+      "previewPath": "Weapons/Melee/Swords/sword_glb/sword.jpg",
+      "previewNote": "Rendu de la géométrie du fichier fourni ; textures appliquées lorsqu’elles sont disponibles.",
+      "renders": [
+        {
+          "sourceFile": "sword.glb",
+          "frame": 1,
+          "frameRange": [
+            1,
+            1
+          ],
+          "representation": "provided-mesh",
+          "missingTextures": []
+        }
+      ],
+      "archiveMembers": []
+    },
+    {
+      "id": "1sfadDEUmwGQPytTK-IgPOmrOO0daCwE5",
+      "name": "sword_uh1fdetfa_low.zip",
+      "path": "Weapons/Melee/Swords/sword_uh1fdetfa_low/sword_uh1fdetfa_low.zip",
+      "category": "Armes",
+      "subcategory": "Épées",
+      "previewPath": "Weapons/Melee/Swords/sword_uh1fdetfa_low/sword_uh1fdetfa_low.jpg",
+      "previewNote": "Rendu de la géométrie du fichier fourni ; textures appliquées lorsqu’elles sont disponibles.",
+      "renders": [
+        {
+          "sourceFile": "Sword_uh1fdetfa_Low.fbx",
+          "frame": 1,
+          "frameRange": [
+            1,
+            1
+          ],
+          "representation": "provided-mesh",
+          "missingTextures": [
+            "uh1fdetfa_4K_Albedo.jpg",
+            "uh1fdetfa_4K_Normal.jpg"
+          ]
+        }
+      ],
+      "archiveMembers": [
+        {
+          "name": "Sword_uh1fdetfa_Low.fbx",
+          "size": 88496
+        },
+        {
+          "name": "Sword_uh1fdetfa_Low_1K_AO.jpg",
+          "size": 113684
+        },
+        {
+          "name": "Sword_uh1fdetfa_Low_1K_BaseColor.jpg",
+          "size": 253155
+        },
+        {
+          "name": "Sword_uh1fdetfa_Low_1K_Diffuse.jpg",
+          "size": 226496
+        },
+        {
+          "name": "Sword_uh1fdetfa_Low_1K_Metalness.jpg",
+          "size": 330520
+        },
+        {
+          "name": "Sword_uh1fdetfa_Low_1K_Normal.jpg",
+          "size": 487654
+        },
+        {
+          "name": "Sword_uh1fdetfa_Low_1K_Roughness.jpg",
+          "size": 290129
+        },
+        {
+          "name": "uh1fdetfa.json",
+          "size": 34278
+        }
+      ]
+    },
+    {
+      "id": "1syrZmRgLfqTRHrvTaAy6LGCDPvZ7-ocq",
+      "name": "sword_08.glb",
+      "path": "Weapons/Melee/Swords/sword_08/sword_08.glb",
+      "category": "Armes",
+      "subcategory": "Épées",
+      "previewPath": "Weapons/Melee/Swords/sword_08/sword_08.jpg",
+      "previewNote": "Rendu de la géométrie du fichier fourni ; textures appliquées lorsqu’elles sont disponibles.",
+      "renders": [
+        {
+          "sourceFile": "sword_08.glb",
+          "frame": 1,
+          "frameRange": [
+            1,
+            1
+          ],
+          "representation": "provided-mesh",
+          "missingTextures": []
+        }
+      ],
+      "archiveMembers": []
+    },
+    {
+      "id": "1UjP2ORALyoJuvRDKFcNjeW8jPwpe2BH_",
+      "name": "Kunai.zip",
+      "path": "Weapons/Melee/Knives/kunai/Kunai.zip",
+      "category": "Armes",
+      "subcategory": "Couteaux",
+      "previewPath": "Weapons/Melee/Knives/kunai/Kunai.jpg",
+      "previewNote": "Rendu de la géométrie du fichier fourni ; textures appliquées lorsqu’elles sont disponibles.",
+      "renders": [
+        {
+          "sourceFile": "SM_Kunai.FBX",
+          "frame": 1,
+          "frameRange": [
+            1,
+            1
+          ],
+          "representation": "provided-mesh",
+          "missingTextures": [
+            "SM_Kunai_T_2K_Kunai_BaseColor.png",
+            "SM_Kunai_T_2K_Kunai_Normal.png"
+          ]
+        }
+      ],
+      "archiveMembers": [
+        {
+          "name": "SM_Kunai.FBX",
+          "size": 309264
+        },
+        {
+          "name": "T_2K_Kunai_BaseColor.PNG",
+          "size": 2848896
+        },
+        {
+          "name": "T_2K_Kunai_Normal.PNG",
+          "size": 2186613
+        },
+        {
+          "name": "T_2K_Kunai_OcclusionRoughnessMetallic.PNG",
+          "size": 3780042
+        }
+      ]
+    },
+    {
+      "id": "1NbvXxcQwnev7C_A6TpQ4dj9u8_ivdK4G",
+      "name": "skatana.zip",
+      "path": "Weapons/Melee/Katanas/skatana/skatana.zip",
+      "category": "Armes",
+      "subcategory": "Katanas",
+      "previewPath": "Weapons/Melee/Katanas/skatana/skatana.jpg",
+      "previewNote": "Rendu de la géométrie du fichier fourni ; textures appliquées lorsqu’elles sont disponibles.",
+      "renders": [
+        {
+          "sourceFile": "SKATANA.fbx",
+          "frame": 1,
+          "frameRange": [
+            1,
+            1
+          ],
+          "representation": "provided-mesh",
+          "missingTextures": [
+            "SKatana_Catana_BaseColor.png",
+            "SKatana_Catana_Normal.png"
+          ]
+        }
+      ],
+      "archiveMembers": [
+        {
+          "name": "SKATANA.fbx",
+          "size": 107484
+        },
+        {
+          "name": "SKatana_BaseColor.png",
+          "size": 1485789
+        },
+        {
+          "name": "SKatana_ORM.png",
+          "size": 2085188
+        },
+        {
+          "name": "SKatana_Normal.png",
+          "size": 4645456
+        }
+      ]
+    },
+    {
+      "id": "1QfM2UFWsm945SRjJDIA1F6RQVlATLrPW",
+      "name": "sword.zip",
+      "path": "Weapons/Melee/Swords/sword_archive/sword.zip",
+      "category": "Armes",
+      "subcategory": "Épées",
+      "previewPath": "Weapons/Melee/Swords/sword_archive/sword.jpg",
+      "previewNote": "Rendu de la géométrie du fichier fourni ; textures appliquées lorsqu’elles sont disponibles.",
+      "renders": [
+        {
+          "sourceFile": "source/193_Weapon.fbx",
+          "frame": 1,
+          "frameRange": [
+            1,
+            1
+          ],
+          "representation": "provided-mesh",
+          "missingTextures": []
+        }
+      ],
+      "archiveMembers": [
+        {
+          "name": "source/193_Weapon.fbx",
+          "size": 862172
+        },
+        {
+          "name": "textures/193_Weapon_Material_BaseColor.png",
+          "size": 5084230
+        },
+        {
+          "name": "textures/193_Weapon_Material_Roughness.png",
+          "size": 2479988
+        },
+        {
+          "name": "textures/193_Weapon_Material_Metallic.png",
+          "size": 1918100
+        },
+        {
+          "name": "textures/internal_ground_ao_texture.jpeg",
+          "size": 4356
+        },
+        {
+          "name": "textures/193_Weapon_Material_Normal.png",
+          "size": 2840703
+        }
+      ]
+    },
+    {
+      "id": "1dUYjXtaJvJYrRA028Ccb2kpUeLIfaOIe",
+      "name": "cyberkatana2.glb",
+      "path": "Weapons/Melee/Katanas/cyberkatana2/cyberkatana2.glb",
+      "category": "Armes",
+      "subcategory": "Katanas",
+      "previewPath": "Weapons/Melee/Katanas/cyberkatana2/cyberkatana2.jpg",
+      "previewNote": "Rendu de la géométrie du fichier fourni ; textures appliquées lorsqu’elles sont disponibles.",
+      "renders": [
+        {
+          "sourceFile": "cyberkatana2.glb",
+          "frame": 1,
+          "frameRange": [
+            1,
+            1
+          ],
+          "representation": "provided-mesh",
+          "missingTextures": []
+        }
+      ],
+      "archiveMembers": []
+    },
+    {
+      "id": "1-1ZDaZJrrmDGPRzzLJcmUwgeZ-BdYd5Q",
+      "name": "katana_with_sheath.glb",
+      "path": "Weapons/Melee/Katanas/katana_with_sheath/katana_with_sheath.glb",
+      "category": "Armes",
+      "subcategory": "Katanas",
+      "previewPath": "Weapons/Melee/Katanas/katana_with_sheath/katana_with_sheath.jpg",
+      "previewNote": "Rendu de la géométrie du fichier fourni ; textures appliquées lorsqu’elles sont disponibles.",
+      "renders": [
+        {
+          "sourceFile": "katana_with_sheath.glb",
+          "frame": 1,
+          "frameRange": [
+            1,
+            1
+          ],
+          "representation": "provided-mesh",
+          "missingTextures": []
+        }
+      ],
+      "archiveMembers": []
+    },
+    {
+      "id": "1jMhPZf5bR0vnHRFW0sb6OYaE0xak8oM2",
+      "name": "red_cyber_katana.glb",
+      "path": "Weapons/Melee/Katanas/red_cyber_katana/red_cyber_katana.glb",
+      "category": "Armes",
+      "subcategory": "Katanas",
+      "previewPath": "Weapons/Melee/Katanas/red_cyber_katana/red_cyber_katana.jpg",
+      "previewNote": "Rendu de la géométrie du fichier fourni ; textures appliquées lorsqu’elles sont disponibles.",
+      "renders": [
+        {
+          "sourceFile": "red_cyber_katana.glb",
+          "frame": 1,
+          "frameRange": [
+            1,
+            1
+          ],
+          "representation": "provided-mesh",
+          "missingTextures": []
+        }
+      ],
+      "archiveMembers": []
+    },
+    {
+      "id": "1aFNlTvSpyqKeEdyibhKchTwt7rfXqWyU",
+      "name": "Ninjato PBR Free set free low-poly 3d model.fbx",
+      "path": "Weapons/Melee/Swords/ninjato_pbr/Ninjato PBR Free set free low-poly 3d model.fbx",
+      "category": "Armes",
+      "subcategory": "Épées",
+      "previewPath": "Weapons/Melee/Swords/ninjato_pbr/Ninjato PBR Free set free low-poly 3d model.jpg",
+      "previewNote": "Rendu de la géométrie du fichier fourni ; textures appliquées lorsqu’elles sont disponibles. Les textures référencées ne sont pas présentes dans le dossier Todo : rendu sans ces textures.",
+      "renders": [
+        {
+          "sourceFile": "Ninjato PBR Free set free low-poly 3d model.fbx",
+          "frame": 1,
+          "frameRange": [
+            1,
+            1
+          ],
+          "representation": "provided-mesh",
+          "missingTextures": [
+            "sword_s_defaultMat_AlbedoTransparency.png"
+          ]
+        }
+      ],
+      "archiveMembers": []
+    },
+    {
+      "id": "1fWu6euk4D94MTZ8nSovLCS0QLrHo7Ygr",
+      "name": "hand+knife+2.fbx",
+      "path": "Weapons/Melee/Knives/hand_knife_2/hand+knife+2.fbx",
+      "category": "Armes",
+      "subcategory": "Couteaux",
+      "previewPath": "Weapons/Melee/Knives/hand_knife_2/hand+knife+2.jpg",
+      "previewNote": "Rendu de la géométrie du fichier fourni ; textures appliquées lorsqu’elles sont disponibles.",
+      "renders": [
+        {
+          "sourceFile": "hand+knife+2.fbx",
+          "frame": 1,
+          "frameRange": [
+            1,
+            1
+          ],
+          "representation": "provided-mesh",
+          "missingTextures": []
+        }
+      ],
+      "archiveMembers": []
+    }
+  ]
+}
