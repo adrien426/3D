@@ -11,12 +11,13 @@ permissions:
   contents: read
 
 concurrency:
-  group: catalogue-pages
+  # A merged PR's close event must not replace its queued main deployment.
+  group: ${{ github.event_name == 'pull_request_target' && github.event.action == 'closed' && github.event.pull_request.merged && format('catalogue-merged-close-{0}', github.event.pull_request.number) || 'catalogue-pages' }}
   cancel-in-progress: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[restart-import]') }}
 
 jobs:
   publish:
-    if: github.event_name != 'pull_request_target' || github.event.pull_request.head.repo.full_name == github.repository
+    if: (github.event_name != 'pull_request_target' || github.event.pull_request.head.repo.full_name == github.repository) && !(github.event_name == 'pull_request_target' && github.event.action == 'closed' && github.event.pull_request.merged)
     runs-on: ubuntu-latest
     timeout-minutes: 180
     permissions:
@@ -94,10 +95,13 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/published-pages
       - name: Deploy Pages
         id: deploy
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Expose the correct review URL
         id: address
         env:

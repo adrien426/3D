@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-30",
   "title": "Catalogue des modèles 3D",
   "coverage": {
     "complete": false,
@@ -17637,6 +17637,3310 @@
       },
       "originalPaths": [
         "Todo/hand+knife+2.fbx"
+      ]
+    },
+    {
+      "id": "1H3Gn6SmgZTQ8ZmHfWW5ll3OKCmUfQT7K",
+      "name": "Rounded rectangle eyeglasses",
+      "category": "Accessoires",
+      "subcategory": "Lunettes",
+      "folder": "Props/Clothing/Eyewear/rounded_rectangle_eyeglasses",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Eyewear/rounded_rectangle_eyeglasses/rounded_rectangle_eyeglasses.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1H3Gn6SmgZTQ8ZmHfWW5ll3OKCmUfQT7K",
+          "name": "rounded_rectangle_eyeglasses.glb",
+          "path": "Props/Clothing/Eyewear/rounded_rectangle_eyeglasses/rounded_rectangle_eyeglasses.glb",
+          "sizeBytes": 2881684,
+          "driveUrl": "https://drive.google.com/file/d/1H3Gn6SmgZTQ8ZmHfWW5ll3OKCmUfQT7K/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées. Les composants des lunettes sont montrés dans la disposition du fichier fourni.",
+        "frames": [
+          {
+            "sourceFile": "rounded_rectangle_eyeglasses.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [],
+            "excludedPresentationObjects": [
+              "Icosphere"
+            ]
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Lunettes",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "rounded_rectangle_eyeglasses.glb"
+      ]
+    },
+    {
+      "id": "1LxfUyqz9eIsR3hGVgPV4kSCfZfWh5K6g",
+      "name": "Gascogne pigeon",
+      "category": "Personnages",
+      "subcategory": "Animaux — oiseaux",
+      "folder": "Characters/Animals/Birds/gascogne_pigeon",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Characters/Animals/Birds/gascogne_pigeon/gascogne_pigeon_bird_lowpoly_free.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1LxfUyqz9eIsR3hGVgPV4kSCfZfWh5K6g",
+          "name": "gascogne_pigeon_bird_lowpoly_free.glb",
+          "path": "Characters/Animals/Birds/gascogne_pigeon/gascogne_pigeon_bird_lowpoly_free.glb",
+          "sizeBytes": 54972228,
+          "driveUrl": "https://drive.google.com/file/d/1LxfUyqz9eIsR3hGVgPV4kSCfZfWh5K6g/view"
+        },
+        {
+          "id": "1nv4ZqeMBoTobd4kLTVxkFNCq_7T1-2n2",
+          "name": "gascogne_pigeon_bird_lowpoly_free.usdz",
+          "path": "Characters/Animals/Birds/gascogne_pigeon/gascogne_pigeon_bird_lowpoly_free.usdz",
+          "sizeBytes": 20260834,
+          "driveUrl": "https://drive.google.com/file/d/1nv4ZqeMBoTobd4kLTVxkFNCq_7T1-2n2/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "gascogne_pigeon_bird_lowpoly_free.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Personnages",
+        "type": "Animaux — oiseaux",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "gascogne_pigeon_bird_lowpoly_free.glb",
+        "gascogne_pigeon_bird_lowpoly_free.usdz"
+      ]
+    },
+    {
+      "id": "17mfAFYuC9gNbDxurOG3duUZSUokDCClF",
+      "name": "Shark",
+      "category": "Personnages",
+      "subcategory": "Animaux — marins",
+      "folder": "Characters/Animals/Marine/shark",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Characters/Animals/Marine/shark/shark.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "17mfAFYuC9gNbDxurOG3duUZSUokDCClF",
+          "name": "shark.glb",
+          "path": "Characters/Animals/Marine/shark/shark.glb",
+          "sizeBytes": 7404176,
+          "driveUrl": "https://drive.google.com/file/d/17mfAFYuC9gNbDxurOG3duUZSUokDCClF/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "shark.glb",
+            "frame": 55,
+            "frameRange": [
+              0.0,
+              110.0
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [],
+            "excludedPresentationObjects": [
+              "Icosphere"
+            ]
+          }
+        ]
+      },
+      "classification": {
+        "family": "Personnages",
+        "type": "Animaux — marins",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "shark.glb"
+      ]
+    },
+    {
+      "id": "1-Ymb-X07K1dgWtFL1bPFfP0z3v_MPgir",
+      "name": "Dark Bow",
+      "category": "Armes",
+      "subcategory": "Arcs",
+      "folder": "Weapons/Ranged/Bows/dark_bow",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Weapons/Ranged/Bows/dark_bow/dark_bow.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1-Ymb-X07K1dgWtFL1bPFfP0z3v_MPgir",
+          "name": "dark_bow.zip",
+          "path": "Weapons/Ranged/Bows/dark_bow/dark_bow.zip",
+          "sizeBytes": 151700,
+          "driveUrl": "https://drive.google.com/file/d/1-Ymb-X07K1dgWtFL1bPFfP0z3v_MPgir/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "source/dark bow.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Armes",
+        "type": "Arcs",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "dark_bow.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "source/dark bow.fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "1lFvt0UmtsQlB7vOgM1c19NpcoFVc_kVy",
+      "name": "Tactical flashlight",
+      "category": "Accessoires",
+      "subcategory": "Lampes",
+      "folder": "Props/Equipment/Flashlights/tactical_flashlight",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Equipment/Flashlights/tactical_flashlight/tactical_flashlight.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1lFvt0UmtsQlB7vOgM1c19NpcoFVc_kVy",
+          "name": "tactical_flashlight.glb",
+          "path": "Props/Equipment/Flashlights/tactical_flashlight/tactical_flashlight.glb",
+          "sizeBytes": 26953024,
+          "driveUrl": "https://drive.google.com/file/d/1lFvt0UmtsQlB7vOgM1c19NpcoFVc_kVy/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "tactical_flashlight.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Lampes",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "tactical_flashlight.glb"
+      ]
+    },
+    {
+      "id": "18V0ob69VnvtZjgnhW-VD0m-U7q9ucv04",
+      "name": "Low Poly F1",
+      "category": "Transports",
+      "subcategory": "Voitures de course",
+      "folder": "Vehicles/Cars/Racing/low_poly_f1",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Vehicles/Cars/Racing/low_poly_f1/Low Poly F1_3D_Vehicles & Transportation.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "18V0ob69VnvtZjgnhW-VD0m-U7q9ucv04",
+          "name": "Low Poly F1_3D_Vehicles & Transportation.fbx",
+          "path": "Vehicles/Cars/Racing/low_poly_f1/Low Poly F1_3D_Vehicles & Transportation.fbx",
+          "sizeBytes": 827804,
+          "driveUrl": "https://drive.google.com/file/d/18V0ob69VnvtZjgnhW-VD0m-U7q9ucv04/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "Low Poly F1_3D_Vehicles & Transportation.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Transports",
+        "type": "Voitures de course",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Low Poly F1_3D_Vehicles & Transportation.fbx"
+      ]
+    },
+    {
+      "id": "1Jv85w_U5uYajC7eZ3FHCsw8pzgvX3cFJ",
+      "name": "M4 Modular Kit",
+      "category": "Armes",
+      "subcategory": "Fusils et kits",
+      "folder": "Weapons/Firearms/Rifles/m4_modular_kit",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Weapons/Firearms/Rifles/m4_modular_kit/gun M4 Modular Kit.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1Jv85w_U5uYajC7eZ3FHCsw8pzgvX3cFJ",
+          "name": "gun M4 Modular Kit.fbx",
+          "path": "Weapons/Firearms/Rifles/m4_modular_kit/gun M4 Modular Kit.fbx",
+          "sizeBytes": 127822028,
+          "driveUrl": "https://drive.google.com/file/d/1Jv85w_U5uYajC7eZ3FHCsw8pzgvX3cFJ/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "gun M4 Modular Kit.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Armes",
+        "type": "Fusils et kits",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "gun M4 Modular Kit.fbx"
+      ]
+    },
+    {
+      "id": "1isODpynErZDdIvkdThde3fK34W71doQz",
+      "name": "People with disabilities — 8 personnages",
+      "category": "Personnages",
+      "subcategory": "Packs de personnages",
+      "folder": "Characters/Packs/PeopleWithDisabilities/people_with_disabilities_8_personnages",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Characters/Packs/PeopleWithDisabilities/people_with_disabilities_8_personnages/peoplewithdisabilities_fbx.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1isODpynErZDdIvkdThde3fK34W71doQz",
+          "name": "peoplewithdisabilities_fbx.zip",
+          "path": "Characters/Packs/PeopleWithDisabilities/people_with_disabilities_8_personnages/peoplewithdisabilities_fbx.zip",
+          "sizeBytes": 6400949,
+          "driveUrl": "https://drive.google.com/file/d/1isODpynErZDdIvkdThde3fK34W71doQz/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "source-contact-sheet",
+        "representativeOnly": false,
+        "note": "Huit personnages du pack en pose de référence, avec leurs maillages et accessoires fournis. Les animations sont conservées dans l’archive ; elles ne sont pas représentées par cette vignette.",
+        "frames": [
+          {
+            "sourceFile": "rig-animated-fbx/wheelchair_man_ani.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "source-bind-mesh",
+            "missingTextures": []
+          },
+          {
+            "sourceFile": "rig-animated-fbx/blind_woman_ani.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "source-bind-mesh",
+            "missingTextures": []
+          },
+          {
+            "sourceFile": "rig-animated-fbx/prostheticLeg_girl_ani.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "source-bind-mesh",
+            "missingTextures": []
+          },
+          {
+            "sourceFile": "rig-animated-fbx/cane_man_ani.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "source-bind-mesh",
+            "missingTextures": []
+          },
+          {
+            "sourceFile": "rig-animated-fbx/blind_man_ani.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "source-bind-mesh",
+            "missingTextures": []
+          },
+          {
+            "sourceFile": "rig-animated-fbx/crutches_man_ani.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "source-bind-mesh",
+            "missingTextures": []
+          },
+          {
+            "sourceFile": "rig-animated-fbx/wheelchair_teen_ani.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "source-bind-mesh",
+            "missingTextures": []
+          },
+          {
+            "sourceFile": "rig-animated-fbx/crutches_woman_ani.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "source-bind-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Personnages",
+        "type": "Packs de personnages",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "peoplewithdisabilities_fbx.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "rig-animated-fbx/blind_man_ani.fbx",
+          "rig-animated-fbx/blind_woman_ani.fbx",
+          "rig-animated-fbx/cane_man_ani.fbx",
+          "rig-animated-fbx/crutches_man_ani.fbx",
+          "rig-animated-fbx/crutches_woman_ani.fbx",
+          "rig-animated-fbx/prostheticLeg_girl_ani.fbx",
+          "rig-animated-fbx/wheelchair_man_ani.fbx",
+          "rig-animated-fbx/wheelchair_teen_ani.fbx"
+        ],
+        "previewedFiles": 8
+      }
+    },
+    {
+      "id": "14rPVqIFHpzxGWsRf8GsfwXPJcApByCac",
+      "name": "Boxing glove",
+      "category": "Accessoires",
+      "subcategory": "Boxe",
+      "folder": "Props/Sports/Boxing/boxing_glove",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Sports/Boxing/boxing_glove/boxingglove.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "14rPVqIFHpzxGWsRf8GsfwXPJcApByCac",
+          "name": "boxingglove.obj",
+          "path": "Props/Sports/Boxing/boxing_glove/boxingglove.obj",
+          "sizeBytes": 251555,
+          "driveUrl": "https://drive.google.com/file/d/14rPVqIFHpzxGWsRf8GsfwXPJcApByCac/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "boxingglove.obj",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Boxe",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "boxingglove.obj"
+      ]
+    },
+    {
+      "id": "1k-MqWm9eiiBuVq_ZMBaNArcEPh_m_0UE",
+      "name": "Offroad truck wheel",
+      "category": "Transports",
+      "subcategory": "Pièces et roues",
+      "folder": "Vehicles/Parts/Wheels/offroad_truck_wheel",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Vehicles/Parts/Wheels/offroad_truck_wheel/Offroad Truck Wheel.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1k-MqWm9eiiBuVq_ZMBaNArcEPh_m_0UE",
+          "name": "Offroad Truck Wheel.glb",
+          "path": "Vehicles/Parts/Wheels/offroad_truck_wheel/Offroad Truck Wheel.glb",
+          "sizeBytes": 1353020,
+          "driveUrl": "https://drive.google.com/file/d/1k-MqWm9eiiBuVq_ZMBaNArcEPh_m_0UE/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "Offroad Truck Wheel.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Transports",
+        "type": "Pièces et roues",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Offroad Truck Wheel.glb"
+      ]
+    },
+    {
+      "id": "112vIt3OHUuhftMR1gnljbpU5iQT2W2oT",
+      "name": "Gloves QA",
+      "category": "Accessoires",
+      "subcategory": "Gants",
+      "folder": "Props/Clothing/Gloves/gloves_qa",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Gloves/gloves_qa/gloves_qa.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "112vIt3OHUuhftMR1gnljbpU5iQT2W2oT",
+          "name": "gloves_qa.zip",
+          "path": "Props/Clothing/Gloves/gloves_qa/gloves_qa.zip",
+          "sizeBytes": 14763356,
+          "driveUrl": "https://drive.google.com/file/d/112vIt3OHUuhftMR1gnljbpU5iQT2W2oT/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "Gloves_Qa/Gloves_Qa.obj",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Gants",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "gloves_qa.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "Gloves_Qa/Gloves_Qa.obj",
+          "Gloves_Qa/Gloves_Qa_stitch.obj"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "14x6kJQQgvfLJr82EcPv2LMeVPc4J39uW",
+      "name": "Wooden target 1",
+      "category": "Accessoires",
+      "subcategory": "Cibles",
+      "folder": "Props/Training/Targets/wooden_target_1",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Training/Targets/wooden_target_1/wooden_target1v1.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "14x6kJQQgvfLJr82EcPv2LMeVPc4J39uW",
+          "name": "wooden_target1v1.zip",
+          "path": "Props/Training/Targets/wooden_target_1/wooden_target1v1.zip",
+          "sizeBytes": 17780197,
+          "driveUrl": "https://drive.google.com/file/d/14x6kJQQgvfLJr82EcPv2LMeVPc4J39uW/view"
+        },
+        {
+          "id": "1LrgTAfV1Fkl63iCH174fJ0eM1hy10N4K",
+          "name": "wooden_target1v1.glb",
+          "path": "Props/Training/Targets/wooden_target_1/wooden_target1v1.glb",
+          "sizeBytes": 7803492,
+          "driveUrl": "https://drive.google.com/file/d/1LrgTAfV1Fkl63iCH174fJ0eM1hy10N4K/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "wooden_target1v1.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Cibles",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "wooden_target1v1.zip",
+        "wooden_target1v1.glb"
+      ],
+      "contents": {
+        "modelFiles": [
+          "target1v1.fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "18OXwt0zOW7P6kkrwrHMCIhoDCX66spVt",
+      "name": "Fuel can",
+      "category": "Accessoires",
+      "subcategory": "Bidons",
+      "folder": "Props/Containers/Fuel/fuel_can",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Containers/Fuel/fuel_can/fuel_can_fbx.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "18OXwt0zOW7P6kkrwrHMCIhoDCX66spVt",
+          "name": "fuel_can_fbx.zip",
+          "path": "Props/Containers/Fuel/fuel_can/fuel_can_fbx.zip",
+          "sizeBytes": 6999177,
+          "driveUrl": "https://drive.google.com/file/d/18OXwt0zOW7P6kkrwrHMCIhoDCX66spVt/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "fuel_can/fuel_can.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Bidons",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "fuel_can_fbx.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "fuel_can/fuel_can.fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "135R7g6yOiU7M295jnCgPoA2maDZaU1Q7",
+      "name": "Wooden target 2",
+      "category": "Accessoires",
+      "subcategory": "Cibles",
+      "folder": "Props/Training/Targets/wooden_target_2",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Training/Targets/wooden_target_2/wooden_target2.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "135R7g6yOiU7M295jnCgPoA2maDZaU1Q7",
+          "name": "wooden_target2.glb",
+          "path": "Props/Training/Targets/wooden_target_2/wooden_target2.glb",
+          "sizeBytes": 8934988,
+          "driveUrl": "https://drive.google.com/file/d/135R7g6yOiU7M295jnCgPoA2maDZaU1Q7/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "wooden_target2.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Cibles",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "wooden_target2.glb"
+      ]
+    },
+    {
+      "id": "1gKTUeG_rWaL3gvhchaz1Qs7XPpD8OKUD",
+      "name": "Couch",
+      "category": "Accessoires",
+      "subcategory": "Mobilier",
+      "folder": "Props/Furniture/Seating/couch",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Furniture/Seating/couch/couch_model.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1gKTUeG_rWaL3gvhchaz1Qs7XPpD8OKUD",
+          "name": "couch_model.glb",
+          "path": "Props/Furniture/Seating/couch/couch_model.glb",
+          "sizeBytes": 8099292,
+          "driveUrl": "https://drive.google.com/file/d/1gKTUeG_rWaL3gvhchaz1Qs7XPpD8OKUD/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "couch_model.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Mobilier",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "couch_model.glb"
+      ]
+    },
+    {
+      "id": "1xSWCJdygQAWiJv7uprxKgj70N1VIRsRm",
+      "name": "Stylized fuel container — ouvert et fermé",
+      "category": "Accessoires",
+      "subcategory": "Bidons",
+      "folder": "Props/Containers/Fuel/stylized_fuel_container_ouvert_et_ferm",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Containers/Fuel/stylized_fuel_container_ouvert_et_ferm/Stylized Lowpoly Fuel Container _ Jerrycan _ UE5 Ready _ Game Assetse.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1xSWCJdygQAWiJv7uprxKgj70N1VIRsRm",
+          "name": "Stylized Lowpoly Fuel Container _ Jerrycan _ UE5 Ready _ Game Assetse.zip",
+          "path": "Props/Containers/Fuel/stylized_fuel_container_ouvert_et_ferm/Stylized Lowpoly Fuel Container _ Jerrycan _ UE5 Ready _ Game Assetse.zip",
+          "sizeBytes": 73272,
+          "driveUrl": "https://drive.google.com/file/d/1xSWCJdygQAWiJv7uprxKgj70N1VIRsRm/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "source-contact-sheet",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées. La planche montre les 2 fichiers modèle sélectionnés dans cette archive.",
+        "frames": [
+          {
+            "sourceFile": "Props_FuelContainer.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          },
+          {
+            "sourceFile": "Props_FuelContainer_Closed.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Bidons",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Stylized Lowpoly Fuel Container _ Jerrycan _ UE5 Ready _ Game Assetse.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "Props_FuelContainer_Closed.fbx",
+          "Props_FuelContainer.fbx"
+        ],
+        "previewedFiles": 2
+      }
+    },
+    {
+      "id": "1CZfPPmDTJrmp0L5fB1fLrCKvl_6oU5nH",
+      "name": "Skateboard",
+      "category": "Transports",
+      "subcategory": "Skateboards",
+      "folder": "Vehicles/Boards/Skateboards/skateboard",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Vehicles/Boards/Skateboards/skateboard/Skateboard.fbx.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1CZfPPmDTJrmp0L5fB1fLrCKvl_6oU5nH",
+          "name": "Skateboard.fbx.zip",
+          "path": "Vehicles/Boards/Skateboards/skateboard/Skateboard.fbx.zip",
+          "sizeBytes": 7913304,
+          "driveUrl": "https://drive.google.com/file/d/1CZfPPmDTJrmp0L5fB1fLrCKvl_6oU5nH/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "FBX/Skateboard.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Transports",
+        "type": "Skateboards",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Skateboard.fbx.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "FBX/Skateboard.fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "1oPVVpUsKm52oNd4xq9Ljqo-Rx8nRk5tK",
+      "name": "House shop 02 — kit modulaire",
+      "category": "Environnements",
+      "subcategory": "Bâtiments et commerces",
+      "folder": "Environments/Buildings/Shops/house_shop_02",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Environments/Buildings/Shops/house_shop_02/houseshop_mod_02.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1oPVVpUsKm52oNd4xq9Ljqo-Rx8nRk5tK",
+          "name": "houseshop_mod_02.usdz",
+          "path": "Environments/Buildings/Shops/house_shop_02/houseshop_mod_02.usdz",
+          "sizeBytes": 219835817,
+          "driveUrl": "https://drive.google.com/file/d/1oPVVpUsKm52oNd4xq9Ljqo-Rx8nRk5tK/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées. Vue des 46 maillages du kit modulaire, dans la disposition du fichier USDZ.",
+        "frames": [
+          {
+            "sourceFile": "houseshop_mod_02.usdz",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Environnements",
+        "type": "Bâtiments et commerces",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "houseshop_mod_02.usdz"
+      ]
+    },
+    {
+      "id": "1YSOx-Mg5Sys2prvTjQbKTrA07IUi9XGL",
+      "name": "Hinged door 3",
+      "category": "Accessoires",
+      "subcategory": "Portes",
+      "folder": "Props/Architecture/Doors/hinged_door_3",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Architecture/Doors/hinged_door_3/hinged_door3_fbx.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1YSOx-Mg5Sys2prvTjQbKTrA07IUi9XGL",
+          "name": "hinged_door3_fbx.glb",
+          "path": "Props/Architecture/Doors/hinged_door_3/hinged_door3_fbx.glb",
+          "sizeBytes": 24252376,
+          "driveUrl": "https://drive.google.com/file/d/1YSOx-Mg5Sys2prvTjQbKTrA07IUi9XGL/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "hinged_door3_fbx.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Portes",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "hinged_door3_fbx.glb"
+      ]
+    },
+    {
+      "id": "1NhdlZeXpNLt1SwxQTPrDuQ_oyg3n9V-2",
+      "name": "Explosive barrel",
+      "category": "Accessoires",
+      "subcategory": "Barils",
+      "folder": "Props/Containers/Barrels/explosive_barrel",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Containers/Barrels/explosive_barrel/explosive_barrel_lp.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1NhdlZeXpNLt1SwxQTPrDuQ_oyg3n9V-2",
+          "name": "explosive_barrel_lp.fbx",
+          "path": "Props/Containers/Barrels/explosive_barrel/explosive_barrel_lp.fbx",
+          "sizeBytes": 67296,
+          "driveUrl": "https://drive.google.com/file/d/1NhdlZeXpNLt1SwxQTPrDuQ_oyg3n9V-2/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "explosive_barrel_lp.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Barils",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "explosive_barrel_lp.fbx"
+      ]
+    },
+    {
+      "id": "1dU-bc9LKRgwIxQfT3lFmM8aBu9uj1llF",
+      "name": "Low poly biplane",
+      "category": "Transports",
+      "subcategory": "Avions",
+      "folder": "Vehicles/Aircraft/Planes/low_poly_biplane",
+      "gender": "Unknown",
+      "source": "Sketchfab",
+      "thumbnail": "Vehicles/Aircraft/Planes/low_poly_biplane/low-poly-bi-plane.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1dU-bc9LKRgwIxQfT3lFmM8aBu9uj1llF",
+          "name": "low-poly-bi-plane.zip",
+          "path": "Vehicles/Aircraft/Planes/low_poly_biplane/low-poly-bi-plane.zip",
+          "sizeBytes": 18114036,
+          "driveUrl": "https://drive.google.com/file/d/1dU-bc9LKRgwIxQfT3lFmM8aBu9uj1llF/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "scene.gltf",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Transports",
+        "type": "Avions",
+        "gender": "Unknown",
+        "source": "Sketchfab"
+      },
+      "originalPaths": [
+        "low-poly-bi-plane.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "scene.gltf"
+        ],
+        "previewedFiles": 1
+      },
+      "details": {
+        "Auteur": "Cécile Amstad",
+        "Licence": "CC BY 4.0 — attribution requise",
+        "Source": "https://sketchfab.com/3d-models/low-poly-bi-plane-7e10e847bdf2478cbbff5bc4bcc7e46e"
+      },
+      "detailsSource": "Crédit et licence fournis dans license.txt, conservé dans l’archive."
+    },
+    {
+      "id": "1EckgSrUCcu97JGEIjAhQhKZ_xZM1bAmJ",
+      "name": "Traffic cone",
+      "category": "Accessoires",
+      "subcategory": "Signalisation",
+      "folder": "Props/Urban/Traffic/traffic_cone",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Urban/Traffic/traffic_cone/traffic_cone.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1EckgSrUCcu97JGEIjAhQhKZ_xZM1bAmJ",
+          "name": "traffic_cone.fbx",
+          "path": "Props/Urban/Traffic/traffic_cone/traffic_cone.fbx",
+          "sizeBytes": 59280,
+          "driveUrl": "https://drive.google.com/file/d/1EckgSrUCcu97JGEIjAhQhKZ_xZM1bAmJ/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "traffic_cone.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Signalisation",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "traffic_cone.fbx"
+      ]
+    },
+    {
+      "id": "1GLvfdOWhKLz5TwVT6IOmAF1CmtAFJrbe",
+      "name": "Medieval pants with bandage legs",
+      "category": "Accessoires",
+      "subcategory": "Pantalons",
+      "folder": "Props/Clothing/Pants/medieval_pants_with_bandage_legs",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Pants/medieval_pants_with_bandage_legs/medieval_pants_with_bandage_legs.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1GLvfdOWhKLz5TwVT6IOmAF1CmtAFJrbe",
+          "name": "medieval_pants_with_bandage_legs.glb",
+          "path": "Props/Clothing/Pants/medieval_pants_with_bandage_legs/medieval_pants_with_bandage_legs.glb",
+          "sizeBytes": 2351768,
+          "driveUrl": "https://drive.google.com/file/d/1GLvfdOWhKLz5TwVT6IOmAF1CmtAFJrbe/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "medieval_pants_with_bandage_legs.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Pantalons",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "medieval_pants_with_bandage_legs.glb"
+      ]
+    },
+    {
+      "id": "1JxqnSK0l0KGt-87bY-L5WcIZ1DsJNRtA",
+      "name": "Men’s basketball uniform set 01",
+      "category": "Accessoires",
+      "subcategory": "Tenues de sport",
+      "folder": "Props/Clothing/Uniforms/Sports/men_s_basketball_uniform_set_01",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Uniforms/Sports/men_s_basketball_uniform_set_01/mens_basketball_uniform_set01.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1JxqnSK0l0KGt-87bY-L5WcIZ1DsJNRtA",
+          "name": "mens_basketball_uniform_set01.glb",
+          "path": "Props/Clothing/Uniforms/Sports/men_s_basketball_uniform_set_01/mens_basketball_uniform_set01.glb",
+          "sizeBytes": 2012620,
+          "driveUrl": "https://drive.google.com/file/d/1JxqnSK0l0KGt-87bY-L5WcIZ1DsJNRtA/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "mens_basketball_uniform_set01.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Tenues de sport",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "mens_basketball_uniform_set01.glb"
+      ]
+    },
+    {
+      "id": "1YFhM9YzfblxxG-MluSR9j6gt-7ktw6-A",
+      "name": "Jacket, pants, balaclava and bags",
+      "category": "Accessoires",
+      "subcategory": "Tenues et équipements tactiques",
+      "folder": "Props/Clothing/Uniforms/Tactical/jacket_pants_balaclava_and_bags",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Uniforms/Tactical/jacket_pants_balaclava_and_bags/jacket-pants-balaclava-and-bags.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1YFhM9YzfblxxG-MluSR9j6gt-7ktw6-A",
+          "name": "jacket-pants-balaclava-and-bags.zip",
+          "path": "Props/Clothing/Uniforms/Tactical/jacket_pants_balaclava_and_bags/jacket-pants-balaclava-and-bags.zip",
+          "sizeBytes": 212833351,
+          "driveUrl": "https://drive.google.com/file/d/1YFhM9YzfblxxG-MluSR9j6gt-7ktw6-A/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "source/soldier 002 .fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Tenues et équipements tactiques",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "jacket-pants-balaclava-and-bags.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "source/soldier 002 .fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "1Y9ZAfKL2HaKnqJBVJIdyvAp3JZzkjXGp",
+      "name": "Military balaclava and headset",
+      "category": "Accessoires",
+      "subcategory": "Cagoules et casques",
+      "folder": "Props/Clothing/Headgear/military_balaclava_and_headset",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Headgear/military_balaclava_and_headset/military_balaclava_and_headset_remaster.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1Y9ZAfKL2HaKnqJBVJIdyvAp3JZzkjXGp",
+          "name": "military_balaclava_and_headset_remaster.usdz",
+          "path": "Props/Clothing/Headgear/military_balaclava_and_headset/military_balaclava_and_headset_remaster.usdz",
+          "sizeBytes": 14514912,
+          "driveUrl": "https://drive.google.com/file/d/1Y9ZAfKL2HaKnqJBVJIdyvAp3JZzkjXGp/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "military_balaclava_and_headset_remaster.usdz",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Cagoules et casques",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "military_balaclava_and_headset_remaster.usdz"
+      ]
+    },
+    {
+      "id": "11j2Rdi5p8_kVE7NqOusJd0TnXn_VApqb",
+      "name": "Body armor flak jacket",
+      "category": "Accessoires",
+      "subcategory": "Gilets de protection",
+      "folder": "Props/Clothing/Armor/body_armor_flak_jacket",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Armor/body_armor_flak_jacket/body_armor_flak_jacket_remaster.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "11j2Rdi5p8_kVE7NqOusJd0TnXn_VApqb",
+          "name": "body_armor_flak_jacket_remaster.glb",
+          "path": "Props/Clothing/Armor/body_armor_flak_jacket/body_armor_flak_jacket_remaster.glb",
+          "sizeBytes": 73293588,
+          "driveUrl": "https://drive.google.com/file/d/11j2Rdi5p8_kVE7NqOusJd0TnXn_VApqb/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "body_armor_flak_jacket_remaster.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Gilets de protection",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "body_armor_flak_jacket_remaster.glb"
+      ]
+    },
+    {
+      "id": "1cRYnT7_Jvx4o6EK0OVTnfQqG8gLviXY2",
+      "name": "Female bun and bangs hairstyle",
+      "category": "Accessoires",
+      "subcategory": "Coiffures",
+      "folder": "Props/Appearance/Hair/Female/female_bun_and_bangs_hairstyle",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Appearance/Hair/Female/female_bun_and_bangs_hairstyle/Next-Gen 3D Female Bun Bangs Hairstyle PBR Real-Time Readyfbx_file.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1cRYnT7_Jvx4o6EK0OVTnfQqG8gLviXY2",
+          "name": "Next-Gen 3D Female Bun Bangs Hairstyle PBR Real-Time Readyfbx_file.zip",
+          "path": "Props/Appearance/Hair/Female/female_bun_and_bangs_hairstyle/Next-Gen 3D Female Bun Bangs Hairstyle PBR Real-Time Readyfbx_file.zip",
+          "sizeBytes": 15735773,
+          "driveUrl": "https://drive.google.com/file/d/1cRYnT7_Jvx4o6EK0OVTnfQqG8gLviXY2/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "fbx file.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [],
+            "framing": "Hair|Scalp|Eye|Teeth|Tongue"
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Coiffures",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Next-Gen 3D Female Bun Bangs Hairstyle PBR Real-Time Readyfbx_file.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "fbx file.fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "1ofF-u1dyKGfI74lFBoj1YqqGDjctirv1",
+      "name": "Female ponytail hairstyle",
+      "category": "Accessoires",
+      "subcategory": "Coiffures",
+      "folder": "Props/Appearance/Hair/Female/female_ponytail_hairstyle",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Appearance/Hair/Female/female_ponytail_hairstyle/Game-Ready 3D Female Hair Realistic Ponytail Model.fbx_file.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1ofF-u1dyKGfI74lFBoj1YqqGDjctirv1",
+          "name": "Game-Ready 3D Female Hair Realistic Ponytail Model.fbx_file.zip",
+          "path": "Props/Appearance/Hair/Female/female_ponytail_hairstyle/Game-Ready 3D Female Hair Realistic Ponytail Model.fbx_file.zip",
+          "sizeBytes": 16529015,
+          "driveUrl": "https://drive.google.com/file/d/1ofF-u1dyKGfI74lFBoj1YqqGDjctirv1/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "fbx_file.Fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [],
+            "framing": "Hair|Scalp|Eye|Teeth|Tongue"
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Coiffures",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Game-Ready 3D Female Hair Realistic Ponytail Model.fbx_file.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "fbx_file.Fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "1knQZM-SY-SyabufJWYn7e44KGmkJal5O",
+      "name": "Male hairstyle with beard and mustache",
+      "category": "Accessoires",
+      "subcategory": "Coiffures",
+      "folder": "Props/Appearance/Hair/Male/male_hairstyle_with_beard_and_mustache",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Appearance/Hair/Male/male_hairstyle_with_beard_and_mustache/Next-Gen 3D Male Hairstyle with Beard Mustache PBR Ready.fbx_fome.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1knQZM-SY-SyabufJWYn7e44KGmkJal5O",
+          "name": "Next-Gen 3D Male Hairstyle with Beard Mustache PBR Ready.fbx_fome.zip",
+          "path": "Props/Appearance/Hair/Male/male_hairstyle_with_beard_and_mustache/Next-Gen 3D Male Hairstyle with Beard Mustache PBR Ready.fbx_fome.zip",
+          "sizeBytes": 22245808,
+          "driveUrl": "https://drive.google.com/file/d/1knQZM-SY-SyabufJWYn7e44KGmkJal5O/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "fbx Fome.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [],
+            "framing": "Hair|Scalp|Eye|Teeth|Tongue"
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Coiffures",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Next-Gen 3D Male Hairstyle with Beard Mustache PBR Ready.fbx_fome.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "fbx Fome.fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "1T_nzGuboyzscQP0NCvAxucSx25T5JB3b",
+      "name": "Female character — FBX",
+      "category": "Personnages",
+      "subcategory": "Femmes",
+      "folder": "Characters/Female/Other/female_character_fbx",
+      "gender": "Female",
+      "source": "Non renseignée",
+      "thumbnail": "Characters/Female/Other/female_character_fbx/Download a Free High-Quality 3D Female Model Fully Rigged.fbx_clean.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1T_nzGuboyzscQP0NCvAxucSx25T5JB3b",
+          "name": "Download a Free High-Quality 3D Female Model Fully Rigged.fbx_clean.zip",
+          "path": "Characters/Female/Other/female_character_fbx/Download a Free High-Quality 3D Female Model Fully Rigged.fbx_clean.zip",
+          "sizeBytes": 37133613,
+          "driveUrl": "https://drive.google.com/file/d/1T_nzGuboyzscQP0NCvAxucSx25T5JB3b/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "fbx Clean.fbx",
+            "frame": 1,
+            "frameRange": [
+              1.0,
+              1.0
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Personnages",
+        "type": "Femmes",
+        "gender": "Female",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Download a Free High-Quality 3D Female Model Fully Rigged.fbx_clean.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "fbx Clean.fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "1I57z2NPHxdmGS82U424PzeNizqStKWfD",
+      "name": "Jeans denim jacket",
+      "category": "Accessoires",
+      "subcategory": "Vestes",
+      "folder": "Props/Clothing/Jackets/jeans_denim_jacket",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Jackets/jeans_denim_jacket/jeans_denim_jacket.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1I57z2NPHxdmGS82U424PzeNizqStKWfD",
+          "name": "jeans_denim_jacket.glb",
+          "path": "Props/Clothing/Jackets/jeans_denim_jacket/jeans_denim_jacket.glb",
+          "sizeBytes": 1542668,
+          "driveUrl": "https://drive.google.com/file/d/1I57z2NPHxdmGS82U424PzeNizqStKWfD/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "jeans_denim_jacket.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Vestes",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "jeans_denim_jacket.glb"
+      ]
+    },
+    {
+      "id": "1tCJ2ddoJy7qiAFX_dlfXQ2J8Dhzwlw6s",
+      "name": "Water bottle",
+      "category": "Accessoires",
+      "subcategory": "Bouteilles",
+      "folder": "Props/Containers/Bottles/water_bottle",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Containers/Bottles/water_bottle/Water Bottle.fbx.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1tCJ2ddoJy7qiAFX_dlfXQ2J8Dhzwlw6s",
+          "name": "Water Bottle.fbx.glb",
+          "path": "Props/Containers/Bottles/water_bottle/Water Bottle.fbx.glb",
+          "sizeBytes": 1850508,
+          "driveUrl": "https://drive.google.com/file/d/1tCJ2ddoJy7qiAFX_dlfXQ2J8Dhzwlw6s/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "Water Bottle.fbx.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Bouteilles",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Water Bottle.fbx.glb"
+      ]
+    },
+    {
+      "id": "17XBJu-0zKJWwbqC62UDC5gjBmLb-Nxlt",
+      "name": "Latex full body suit",
+      "category": "Accessoires",
+      "subcategory": "Combinaisons",
+      "folder": "Props/Clothing/Suits/latex_full_body_suit",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Suits/latex_full_body_suit/latex_full_body_suit.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "17XBJu-0zKJWwbqC62UDC5gjBmLb-Nxlt",
+          "name": "latex_full_body_suit.glb",
+          "path": "Props/Clothing/Suits/latex_full_body_suit/latex_full_body_suit.glb",
+          "sizeBytes": 2036876,
+          "driveUrl": "https://drive.google.com/file/d/17XBJu-0zKJWwbqC62UDC5gjBmLb-Nxlt/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "latex_full_body_suit.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Combinaisons",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "latex_full_body_suit.glb"
+      ]
+    },
+    {
+      "id": "11Jlw03xyO9dwpLAShBGnuDf4BLM8l4Ch",
+      "name": "Wheelchair",
+      "category": "Accessoires",
+      "subcategory": "Aides à la mobilité",
+      "folder": "Props/Medical/Mobility/wheelchair",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Medical/Mobility/wheelchair/wheelchair.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "11Jlw03xyO9dwpLAShBGnuDf4BLM8l4Ch",
+          "name": "wheelchair.zip",
+          "path": "Props/Medical/Mobility/wheelchair/wheelchair.zip",
+          "sizeBytes": 47667608,
+          "driveUrl": "https://drive.google.com/file/d/11Jlw03xyO9dwpLAShBGnuDf4BLM8l4Ch/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "Wheelchair_LOW_POLY.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Aides à la mobilité",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "wheelchair.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "Wheelchair_LOW_POLY.fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "1WC-pt9DbyBuudq0lqfxy1QFDdMqjUUow",
+      "name": "Military uniform",
+      "category": "Accessoires",
+      "subcategory": "Tenues et équipements tactiques",
+      "folder": "Props/Clothing/Uniforms/Tactical/military_uniform",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Uniforms/Tactical/military_uniform/military_uniform.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1WC-pt9DbyBuudq0lqfxy1QFDdMqjUUow",
+          "name": "military_uniform.glb",
+          "path": "Props/Clothing/Uniforms/Tactical/military_uniform/military_uniform.glb",
+          "sizeBytes": 1000072,
+          "driveUrl": "https://drive.google.com/file/d/1WC-pt9DbyBuudq0lqfxy1QFDdMqjUUow/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "military_uniform.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Tenues et équipements tactiques",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "military_uniform.glb"
+      ]
+    },
+    {
+      "id": "1_8FI-3sf2sB9_2ITkanivSbzfmvRR3WV",
+      "name": "Female school uniform",
+      "category": "Accessoires",
+      "subcategory": "Uniformes scolaires",
+      "folder": "Props/Clothing/Uniforms/School/female_school_uniform",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Uniforms/School/female_school_uniform/female_school_uniform.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1_8FI-3sf2sB9_2ITkanivSbzfmvRR3WV",
+          "name": "female_school_uniform.glb",
+          "path": "Props/Clothing/Uniforms/School/female_school_uniform/female_school_uniform.glb",
+          "sizeBytes": 681672,
+          "driveUrl": "https://drive.google.com/file/d/1_8FI-3sf2sB9_2ITkanivSbzfmvRR3WV/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "female_school_uniform.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Uniformes scolaires",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "female_school_uniform.glb"
+      ]
+    },
+    {
+      "id": "1zLogss8_ApFXOPZWBh1AwX5DQIeBHD8z",
+      "name": "Soccer outfit kit 01",
+      "category": "Accessoires",
+      "subcategory": "Tenues de sport",
+      "folder": "Props/Clothing/Uniforms/Sports/soccer_outfit_kit_01",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Uniforms/Sports/soccer_outfit_kit_01/soccer_outfit_kit_01.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1zLogss8_ApFXOPZWBh1AwX5DQIeBHD8z",
+          "name": "soccer_outfit_kit_01.glb",
+          "path": "Props/Clothing/Uniforms/Sports/soccer_outfit_kit_01/soccer_outfit_kit_01.glb",
+          "sizeBytes": 1444056,
+          "driveUrl": "https://drive.google.com/file/d/1zLogss8_ApFXOPZWBh1AwX5DQIeBHD8z/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "soccer_outfit_kit_01.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Tenues de sport",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "soccer_outfit_kit_01.glb"
+      ]
+    },
+    {
+      "id": "1h7PG4R7UyWxx0S9k1AtgsWQ7EfJuwcuf",
+      "name": "Puffer jacket",
+      "category": "Accessoires",
+      "subcategory": "Vestes",
+      "folder": "Props/Clothing/Jackets/puffer_jacket",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Jackets/puffer_jacket/puffer_jacket.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1h7PG4R7UyWxx0S9k1AtgsWQ7EfJuwcuf",
+          "name": "puffer_jacket.glb",
+          "path": "Props/Clothing/Jackets/puffer_jacket/puffer_jacket.glb",
+          "sizeBytes": 2323884,
+          "driveUrl": "https://drive.google.com/file/d/1h7PG4R7UyWxx0S9k1AtgsWQ7EfJuwcuf/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "puffer_jacket.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Vestes",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "puffer_jacket.glb"
+      ]
+    },
+    {
+      "id": "14ThsfEq_Yj1e2sNBz1da4gUwi0V1YKUU",
+      "name": "Women’s tennis uniforms set 1",
+      "category": "Accessoires",
+      "subcategory": "Tenues de sport",
+      "folder": "Props/Clothing/Uniforms/Sports/women_s_tennis_uniforms_set_1",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Uniforms/Sports/women_s_tennis_uniforms_set_1/womens_tennis_uniforms_set1.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "14ThsfEq_Yj1e2sNBz1da4gUwi0V1YKUU",
+          "name": "womens_tennis_uniforms_set1.zip",
+          "path": "Props/Clothing/Uniforms/Sports/women_s_tennis_uniforms_set_1/womens_tennis_uniforms_set1.zip",
+          "sizeBytes": 72754047,
+          "driveUrl": "https://drive.google.com/file/d/14ThsfEq_Yj1e2sNBz1da4gUwi0V1YKUU/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "Womens_Tennis_Uniforms.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Tenues de sport",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "womens_tennis_uniforms_set1.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "Womens_Tennis_Uniforms.fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "1-3VozjxVMBYoY3KWQIRzLmr_6KVPww1w",
+      "name": "Men’s tennis uniforms set 1",
+      "category": "Accessoires",
+      "subcategory": "Tenues de sport",
+      "folder": "Props/Clothing/Uniforms/Sports/men_s_tennis_uniforms_set_1",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Uniforms/Sports/men_s_tennis_uniforms_set_1/mens_tennis_uniforms_set1.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1-3VozjxVMBYoY3KWQIRzLmr_6KVPww1w",
+          "name": "mens_tennis_uniforms_set1.zip",
+          "path": "Props/Clothing/Uniforms/Sports/men_s_tennis_uniforms_set_1/mens_tennis_uniforms_set1.zip",
+          "sizeBytes": 52763357,
+          "driveUrl": "https://drive.google.com/file/d/1-3VozjxVMBYoY3KWQIRzLmr_6KVPww1w/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "Mens_Tennis_Uniforms.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Tenues de sport",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "mens_tennis_uniforms_set1.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "Mens_Tennis_Uniforms.fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "1_cDiR3netTzGuLUV7SDENS6kKkf7O8-Z",
+      "name": "Fashion T-shirt, jeans and shoes",
+      "category": "Accessoires",
+      "subcategory": "Tenues",
+      "folder": "Props/Clothing/Outfits/fashion_t_shirt_jeans_and_shoes",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Outfits/fashion_t_shirt_jeans_and_shoes/fashion_tshirt_jean_shoe.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1_cDiR3netTzGuLUV7SDENS6kKkf7O8-Z",
+          "name": "fashion_tshirt_jean_shoe.fbx",
+          "path": "Props/Clothing/Outfits/fashion_t_shirt_jeans_and_shoes/fashion_tshirt_jean_shoe.fbx",
+          "sizeBytes": 4676844,
+          "driveUrl": "https://drive.google.com/file/d/1_cDiR3netTzGuLUV7SDENS6kKkf7O8-Z/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées. Certaines textures référencées sont absentes : les surfaces concernées sont affichées sans ces textures.",
+        "frames": [
+          {
+            "sourceFile": "fashion_tshirt_jean_shoe.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [
+              "Fashion_Half_TShirt_Fashion_Half_TShirt_BaseColor.jpg",
+              "Fashion_Half_TShirt_Fashion_Half_TShirt_Normal.jpg",
+              "Fashion_Half_TShirt_Fashion_Half_TShirt_OcclusionRoughnessMetallic.jpg",
+              "Fashion_Jeans_Fashion_Jeans_BaseColor.jpg",
+              "Fashion_Jeans_Fashion_Jeans_Normal.jpg",
+              "Fashion_Jeans_Fashion_Jeans_OcclusionRoughnessMetallic.jpg",
+              "Fashion_Shoe_Fashion_Shoe_BaseColor.png",
+              "T_Shoe_Normal.png",
+              "T_Shoe_OcclusionRoughnessMetallic.png"
+            ]
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Tenues",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "fashion_tshirt_jean_shoe.fbx"
+      ]
+    },
+    {
+      "id": "1k-O1jFl7sq59INsQBTLWJRC7h_COH5xn",
+      "name": "V-neck shirt — deux variantes",
+      "category": "Accessoires",
+      "subcategory": "Hauts",
+      "folder": "Props/Clothing/Tops/v_neck_shirt_deux_variantes",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Tops/v_neck_shirt_deux_variantes/Shirt V-neck with rolled sleeves.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1k-O1jFl7sq59INsQBTLWJRC7h_COH5xn",
+          "name": "Shirt V-neck with rolled sleeves.zip",
+          "path": "Props/Clothing/Tops/v_neck_shirt_deux_variantes/Shirt V-neck with rolled sleeves.zip",
+          "sizeBytes": 1839062,
+          "driveUrl": "https://drive.google.com/file/d/1k-O1jFl7sq59INsQBTLWJRC7h_COH5xn/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "source-contact-sheet",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées. La planche montre les 2 fichiers modèle sélectionnés dans cette archive.",
+        "frames": [
+          {
+            "sourceFile": "SM_Shirt_01_man.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          },
+          {
+            "sourceFile": "SM_Shirt_01_woman.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Hauts",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Shirt V-neck with rolled sleeves.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "SM_Shirt_01_man.fbx",
+          "SM_Shirt_01_woman.fbx"
+        ],
+        "previewedFiles": 2
+      }
+    },
+    {
+      "id": "1c_DkhoLv0hOE8FtEAfwCtpJwim-3p20-",
+      "name": "Wooden dummy with stand",
+      "category": "Accessoires",
+      "subcategory": "Mannequins d’entraînement",
+      "folder": "Props/Training/Dummies/wooden_dummy_with_stand",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Training/Dummies/wooden_dummy_with_stand/wooden_dummy_with_stand.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1c_DkhoLv0hOE8FtEAfwCtpJwim-3p20-",
+          "name": "wooden_dummy_with_stand.fbx",
+          "path": "Props/Training/Dummies/wooden_dummy_with_stand/wooden_dummy_with_stand.fbx",
+          "sizeBytes": 639900,
+          "driveUrl": "https://drive.google.com/file/d/1c_DkhoLv0hOE8FtEAfwCtpJwim-3p20-/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées. Certaines textures référencées sont absentes : les surfaces concernées sont affichées sans ces textures.",
+        "frames": [
+          {
+            "sourceFile": "wooden_dummy_with_stand.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [
+              "wooden dummy_PBR_Diffuse.png",
+              "wooden dummy_PBR_Metalness.png",
+              "wooden dummy_PBR_Normal.png",
+              "wooden dummy_PBR_Roughness.png"
+            ]
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Mannequins d’entraînement",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "wooden_dummy_with_stand.fbx"
+      ]
+    },
+    {
+      "id": "1-FHLczTnQ0dv8I7N2Q5FyFtmVNiNvpps",
+      "name": "M4 FPS weapon animations",
+      "category": "Animations",
+      "subcategory": "Animations d’armes",
+      "folder": "Animations/Weapons/M4FPS/m4_fps_weapon_animations",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Animations/Weapons/M4FPS/m4_fps_weapon_animations/M4 - FPS Weapon Animations_animations.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1-FHLczTnQ0dv8I7N2Q5FyFtmVNiNvpps",
+          "name": "M4 - FPS Weapon Animations_animations.glb",
+          "path": "Animations/Weapons/M4FPS/m4_fps_weapon_animations/M4 - FPS Weapon Animations_animations.glb",
+          "sizeBytes": 7847428,
+          "driveUrl": "https://drive.google.com/file/d/1-FHLczTnQ0dv8I7N2Q5FyFtmVNiNvpps/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": true,
+        "note": "Pose statique issue de l’animation et des maillages fournis. Les autres mouvements restent disponibles dans le fichier d’origine.",
+        "frames": [
+          {
+            "sourceFile": "M4 - FPS Weapon Animations_animations.glb",
+            "frame": 44,
+            "frameRange": [
+              0.8000000715255737,
+              88.0
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [],
+            "excludedPresentationObjects": [
+              "Icosphere"
+            ]
+          }
+        ]
+      },
+      "classification": {
+        "family": "Animations",
+        "type": "Animations d’armes",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "M4 - FPS Weapon Animations_animations.glb"
+      ]
+    },
+    {
+      "id": "1IQo2Vdatpa6SxlYXV9KEytJo-WkWTl6J",
+      "name": "Custom sneakers LOD0",
+      "category": "Accessoires",
+      "subcategory": "Chaussures",
+      "folder": "Props/Clothing/Shoes/custom_sneakers_lod0",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Shoes/custom_sneakers_lod0/sm_custom_sneakers_lod0.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1IQo2Vdatpa6SxlYXV9KEytJo-WkWTl6J",
+          "name": "sm_custom_sneakers_lod0.fbx",
+          "path": "Props/Clothing/Shoes/custom_sneakers_lod0/sm_custom_sneakers_lod0.fbx",
+          "sizeBytes": 1214780,
+          "driveUrl": "https://drive.google.com/file/d/1IQo2Vdatpa6SxlYXV9KEytJo-WkWTl6J/view"
+        },
+        {
+          "id": "1B_V5o5GnL5vd_jVDn5rIqRR1v2C-wmXC",
+          "name": "sm_custom_sneakers_lod0.glb",
+          "path": "Props/Clothing/Shoes/custom_sneakers_lod0/sm_custom_sneakers_lod0.glb",
+          "sizeBytes": 1784648,
+          "driveUrl": "https://drive.google.com/file/d/1B_V5o5GnL5vd_jVDn5rIqRR1v2C-wmXC/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "sm_custom_sneakers_lod0.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Chaussures",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "sm_custom_sneakers_lod0.fbx",
+        "sm_custom_sneakers_lod0.glb"
+      ]
+    },
+    {
+      "id": "1lH6FK66HLT4UUmrMYU-KTkh6r6bKoJQm",
+      "name": "Custom gloves LOD0",
+      "category": "Accessoires",
+      "subcategory": "Gants",
+      "folder": "Props/Clothing/Gloves/custom_gloves_lod0",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Gloves/custom_gloves_lod0/sm_custom_gloves_lod0.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1lH6FK66HLT4UUmrMYU-KTkh6r6bKoJQm",
+          "name": "sm_custom_gloves_lod0.fbx",
+          "path": "Props/Clothing/Gloves/custom_gloves_lod0/sm_custom_gloves_lod0.fbx",
+          "sizeBytes": 619020,
+          "driveUrl": "https://drive.google.com/file/d/1lH6FK66HLT4UUmrMYU-KTkh6r6bKoJQm/view"
+        },
+        {
+          "id": "109RnYvUmxZqcsvmazW1NxegPnQHzUlQ_",
+          "name": "sm_custom_gloves_lod0.glb",
+          "path": "Props/Clothing/Gloves/custom_gloves_lod0/sm_custom_gloves_lod0.glb",
+          "sizeBytes": 750968,
+          "driveUrl": "https://drive.google.com/file/d/109RnYvUmxZqcsvmazW1NxegPnQHzUlQ_/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "sm_custom_gloves_lod0.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Gants",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "sm_custom_gloves_lod0.fbx",
+        "sm_custom_gloves_lod0.glb"
+      ]
+    },
+    {
+      "id": "1f7EEfB8qvLMrbKFNnSdE1By_LbVFjVKm",
+      "name": "Custom cap LOD0 — FBX",
+      "category": "Accessoires",
+      "subcategory": "Casquettes",
+      "folder": "Props/Clothing/Headgear/custom_cap_lod0_fbx",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Headgear/custom_cap_lod0_fbx/sm_custom_cap_lod0.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1f7EEfB8qvLMrbKFNnSdE1By_LbVFjVKm",
+          "name": "sm_custom_cap_lod0.fbx",
+          "path": "Props/Clothing/Headgear/custom_cap_lod0_fbx/sm_custom_cap_lod0.fbx",
+          "sizeBytes": 278316,
+          "driveUrl": "https://drive.google.com/file/d/1f7EEfB8qvLMrbKFNnSdE1By_LbVFjVKm/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "sm_custom_cap_lod0.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Casquettes",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "sm_custom_cap_lod0.fbx"
+      ]
+    },
+    {
+      "id": "1F-XmGaklBIkYmWKkIAqGse6PM4dWQ4yG",
+      "name": "Custom cap — GLB",
+      "category": "Accessoires",
+      "subcategory": "Casquettes",
+      "folder": "Props/Clothing/Headgear/custom_cap_glb",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Headgear/custom_cap_glb/custom_cap.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1F-XmGaklBIkYmWKkIAqGse6PM4dWQ4yG",
+          "name": "custom_cap.glb",
+          "path": "Props/Clothing/Headgear/custom_cap_glb/custom_cap.glb",
+          "sizeBytes": 275072,
+          "driveUrl": "https://drive.google.com/file/d/1F-XmGaklBIkYmWKkIAqGse6PM4dWQ4yG/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "custom_cap.glb",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Casquettes",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "custom_cap.glb"
+      ]
+    },
+    {
+      "id": "197GikDgFpAUhZY8FLZ-BnFtbufZVSN7p",
+      "name": "Handcuffs",
+      "category": "Accessoires",
+      "subcategory": "Menottes",
+      "folder": "Props/Tactical/Restraints/handcuffs",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Tactical/Restraints/handcuffs/handcuffs_high.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "197GikDgFpAUhZY8FLZ-BnFtbufZVSN7p",
+          "name": "handcuffs_high.fbx",
+          "path": "Props/Tactical/Restraints/handcuffs/handcuffs_high.fbx",
+          "sizeBytes": 4143980,
+          "driveUrl": "https://drive.google.com/file/d/197GikDgFpAUhZY8FLZ-BnFtbufZVSN7p/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "handcuffs_high.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Menottes",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "handcuffs_high.fbx"
+      ]
+    },
+    {
+      "id": "1vSPqFbrB02IuPuCJ17eDShkHtdPT1OK4",
+      "name": "Sci-fi robot",
+      "category": "Personnages",
+      "subcategory": "Robots",
+      "folder": "Characters/Robots/sci_fi_robot",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Characters/Robots/sci_fi_robot/Character___Sci-Fi___Sci-fi robot.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1vSPqFbrB02IuPuCJ17eDShkHtdPT1OK4",
+          "name": "Character___Sci-Fi___Sci-fi robot.fbx",
+          "path": "Characters/Robots/sci_fi_robot/Character___Sci-Fi___Sci-fi robot.fbx",
+          "sizeBytes": 2267324,
+          "driveUrl": "https://drive.google.com/file/d/1vSPqFbrB02IuPuCJ17eDShkHtdPT1OK4/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées. Certaines textures référencées sont absentes : les surfaces concernées sont affichées sans ces textures.",
+        "frames": [
+          {
+            "sourceFile": "Character___Sci-Fi___Sci-fi robot.fbx",
+            "frame": 2,
+            "frameRange": [
+              1.0,
+              2.0
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [
+              "BaseColor.png",
+              "Emissive.png",
+              "Metallic.png",
+              "Normal.png",
+              "Roughness.png"
+            ]
+          }
+        ]
+      },
+      "classification": {
+        "family": "Personnages",
+        "type": "Robots",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Character___Sci-Fi___Sci-fi robot.fbx"
+      ]
+    },
+    {
+      "id": "18w_2Qn6BUoelHqxycFHYZRO9BTPT17bn",
+      "name": "M249 gun set",
+      "category": "Armes",
+      "subcategory": "Mitrailleuses",
+      "folder": "Weapons/Firearms/MachineGuns/m249_gun_set",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Weapons/Firearms/MachineGuns/m249_gun_set/M249+gun+set.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "18w_2Qn6BUoelHqxycFHYZRO9BTPT17bn",
+          "name": "M249+gun+set.fbx",
+          "path": "Weapons/Firearms/MachineGuns/m249_gun_set/M249+gun+set.fbx",
+          "sizeBytes": 781372,
+          "driveUrl": "https://drive.google.com/file/d/18w_2Qn6BUoelHqxycFHYZRO9BTPT17bn/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées. Certaines textures référencées sont absentes : les surfaces concernées sont affichées sans ces textures. Le socle de présentation « Circle » est masqué pour cadrer les armes.",
+        "frames": [
+          {
+            "sourceFile": "M249+gun+set.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [
+              "FNMinimi_albedo.jpeg",
+              "FNMinimi_metallic.jpeg",
+              "FNMinimi_normal.png",
+              "FNMinimi_roughness.jpeg"
+            ],
+            "excludedPresentationObjects": [
+              "Circle"
+            ]
+          }
+        ]
+      },
+      "classification": {
+        "family": "Armes",
+        "type": "Mitrailleuses",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "M249+gun+set.fbx"
+      ]
+    },
+    {
+      "id": "1oK2eUJVGeFTIqXKM53l3487shubQvvAI",
+      "name": "Grenade 1",
+      "category": "Armes",
+      "subcategory": "Grenades",
+      "folder": "Weapons/Explosives/Grenades/grenade_1",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Weapons/Explosives/Grenades/grenade_1/granade1.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1oK2eUJVGeFTIqXKM53l3487shubQvvAI",
+          "name": "granade1.fbx",
+          "path": "Weapons/Explosives/Grenades/grenade_1/granade1.fbx",
+          "sizeBytes": 1389452,
+          "driveUrl": "https://drive.google.com/file/d/1oK2eUJVGeFTIqXKM53l3487shubQvvAI/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées. Certaines textures référencées sont absentes : les surfaces concernées sont affichées sans ces textures.",
+        "frames": [
+          {
+            "sourceFile": "granade1.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [
+              "1E1E1E12E1.PNG",
+              "Material.002_Base_Color.png",
+              "Material.002_Metallic.png",
+              "Material.002_Normal_OpenGL.png",
+              "Material.002_Roughness.png"
+            ]
+          }
+        ]
+      },
+      "classification": {
+        "family": "Armes",
+        "type": "Grenades",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "granade1.fbx"
+      ]
+    },
+    {
+      "id": "13UfrxgXOQRmGIu278xq5HwPYDXwi1qtL",
+      "name": "Foldable iron sight",
+      "category": "Armes",
+      "subcategory": "Visées",
+      "folder": "Weapons/Attachments/Sights/foldable_iron_sight",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Weapons/Attachments/Sights/foldable_iron_sight/Gun___Foldable Iron Sight.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "13UfrxgXOQRmGIu278xq5HwPYDXwi1qtL",
+          "name": "Gun___Foldable Iron Sight.rar",
+          "path": "Weapons/Attachments/Sights/foldable_iron_sight/Gun___Foldable Iron Sight.rar",
+          "sizeBytes": 716984,
+          "driveUrl": "https://drive.google.com/file/d/13UfrxgXOQRmGIu278xq5HwPYDXwi1qtL/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées. Certaines textures référencées sont absentes : les surfaces concernées sont affichées sans ces textures.",
+        "frames": [
+          {
+            "sourceFile": "IRON SIGHT F T.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [
+              "M17_AA1_BaseColor.jpg",
+              "M17_AA1_Metallic.jpg",
+              "M17_AA1_Normal.jpg",
+              "M17_AA1_Roughness.jpg",
+              "M17_AA2_BaseColor.jpg",
+              "M17_AA2_Metallic.jpg",
+              "M17_AA2_Normal.jpg",
+              "M17_AA2_Roughness.jpg",
+              "M17_AA3_BaseColor.jpg",
+              "M17_AA3_Metallic.jpg",
+              "M17_AA3_Normal.jpg",
+              "M17_AA3_Roughness.jpg",
+              "M17_AA4_BaseColor.jpg",
+              "M17_AA4_Metallic.jpg",
+              "M17_AA4_Normal.jpg",
+              "M17_AA4_Roughness.jpg"
+            ]
+          }
+        ]
+      },
+      "classification": {
+        "family": "Armes",
+        "type": "Visées",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Gun___Foldable Iron Sight.rar"
+      ],
+      "contents": {
+        "modelFiles": [
+          "IRON SIGHT F T.fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "1KsVm7XlW-caxXWZB5xM8XXCPpZsebKFf",
+      "name": "Tactical vest and mask",
+      "category": "Accessoires",
+      "subcategory": "Gilets de protection",
+      "folder": "Props/Clothing/Armor/tactical_vest_and_mask",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Props/Clothing/Armor/tactical_vest_and_mask/Tactile+Vest+And+Mask.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1KsVm7XlW-caxXWZB5xM8XXCPpZsebKFf",
+          "name": "Tactile+Vest+And+Mask.obj",
+          "path": "Props/Clothing/Armor/tactical_vest_and_mask/Tactile+Vest+And+Mask.obj",
+          "sizeBytes": 2490133,
+          "driveUrl": "https://drive.google.com/file/d/1KsVm7XlW-caxXWZB5xM8XXCPpZsebKFf/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "Tactile+Vest+And+Mask.obj",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Accessoires",
+        "type": "Gilets de protection",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Tactile+Vest+And+Mask.obj"
+      ]
+    },
+    {
+      "id": "1Xl8iYDqsmjtsb63xrhcY3_6nC58SYCFm",
+      "name": "Bren 2 assault rifle",
+      "category": "Armes",
+      "subcategory": "Fusils et kits",
+      "folder": "Weapons/Firearms/Rifles/bren_2_assault_rifle",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Weapons/Firearms/Rifles/bren_2_assault_rifle/Gun___Bren 2 assault rifle.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1Xl8iYDqsmjtsb63xrhcY3_6nC58SYCFm",
+          "name": "Gun___Bren 2 assault rifle.fbx",
+          "path": "Weapons/Firearms/Rifles/bren_2_assault_rifle/Gun___Bren 2 assault rifle.fbx",
+          "sizeBytes": 3391008,
+          "driveUrl": "https://drive.google.com/file/d/1Xl8iYDqsmjtsb63xrhcY3_6nC58SYCFm/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "Gun___Bren 2 assault rifle.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Armes",
+        "type": "Fusils et kits",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Gun___Bren 2 assault rifle.fbx"
+      ]
+    },
+    {
+      "id": "1Jvvr746pOquosoCZkzU1Fxi_jqNf5OqK",
+      "name": "Gun compensator",
+      "category": "Armes",
+      "subcategory": "Compensateurs",
+      "folder": "Weapons/Attachments/MuzzleDevices/gun_compensator",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Weapons/Attachments/MuzzleDevices/gun_compensator/Gun Compensator free low-poly 3d.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1Jvvr746pOquosoCZkzU1Fxi_jqNf5OqK",
+          "name": "Gun Compensator free low-poly 3d.zip",
+          "path": "Weapons/Attachments/MuzzleDevices/gun_compensator/Gun Compensator free low-poly 3d.zip",
+          "sizeBytes": 66401,
+          "driveUrl": "https://drive.google.com/file/d/1Jvvr746pOquosoCZkzU1Fxi_jqNf5OqK/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées. Certaines textures référencées sont absentes : les surfaces concernées sont affichées sans ces textures.",
+        "frames": [
+          {
+            "sourceFile": "FBX/compansetor.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [
+              "compansetor_DefaultMaterial_BaseColor.png",
+              "compansetor_DefaultMaterial_Metallic.png",
+              "compansetor_DefaultMaterial_Normal.png",
+              "compansetor_DefaultMaterial_Roughness.png"
+            ]
+          }
+        ]
+      },
+      "classification": {
+        "family": "Armes",
+        "type": "Compensateurs",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Gun Compensator free low-poly 3d.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "FBX/compansetor.fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "18mbVhvcorJs8X78lVzwozu_cYR4jZn0K",
+      "name": "Dead Air Nomad suppressor",
+      "category": "Armes",
+      "subcategory": "Silencieux",
+      "folder": "Weapons/Attachments/Suppressors/dead_air_nomad_suppressor",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Weapons/Attachments/Suppressors/dead_air_nomad_suppressor/Silenser+Dead+Air+Nomad.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "18mbVhvcorJs8X78lVzwozu_cYR4jZn0K",
+          "name": "Silenser+Dead+Air+Nomad.fbx",
+          "path": "Weapons/Attachments/Suppressors/dead_air_nomad_suppressor/Silenser+Dead+Air+Nomad.fbx",
+          "sizeBytes": 256380,
+          "driveUrl": "https://drive.google.com/file/d/18mbVhvcorJs8X78lVzwozu_cYR4jZn0K/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "Silenser+Dead+Air+Nomad.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Armes",
+        "type": "Silencieux",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Silenser+Dead+Air+Nomad.fbx"
+      ]
+    },
+    {
+      "id": "19vs3RHJ1gHJlrIRDS1K3LFXXYwN2EOi6",
+      "name": "Low poly weapons — 3 armes",
+      "category": "Armes",
+      "subcategory": "Packs d’armes",
+      "folder": "Weapons/Packs/low_poly_weapons_3_armes",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Weapons/Packs/low_poly_weapons_3_armes/Gun___Weapons free low-poly.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "19vs3RHJ1gHJlrIRDS1K3LFXXYwN2EOi6",
+          "name": "Gun___Weapons free low-poly.zip",
+          "path": "Weapons/Packs/low_poly_weapons_3_armes/Gun___Weapons free low-poly.zip",
+          "sizeBytes": 143870,
+          "driveUrl": "https://drive.google.com/file/d/19vs3RHJ1gHJlrIRDS1K3LFXXYwN2EOi6/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "source-contact-sheet",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées. La planche montre les 3 fichiers modèle sélectionnés dans cette archive.",
+        "frames": [
+          {
+            "sourceFile": "Separate_assets_fbx/TacticalPistol_01.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          },
+          {
+            "sourceFile": "Separate_assets_fbx/PumpShotgun_01.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          },
+          {
+            "sourceFile": "Separate_assets_fbx/AssaultRifle_01.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Armes",
+        "type": "Packs d’armes",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Gun___Weapons free low-poly.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "Separate_assets_fbx/AssaultRifle_01.fbx",
+          "Separate_assets_fbx/PumpShotgun_01.fbx",
+          "Separate_assets_fbx/TacticalPistol_01.fbx"
+        ],
+        "previewedFiles": 3
+      }
+    },
+    {
+      "id": "1j9e6ltyA7MEtZE4mx1LxwW4vPl8_aVRk",
+      "name": "MAC 10 submachine gun",
+      "category": "Armes",
+      "subcategory": "Pistolets-mitrailleurs",
+      "folder": "Weapons/Firearms/SubmachineGuns/mac_10_submachine_gun",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Weapons/Firearms/SubmachineGuns/mac_10_submachine_gun/MAC 10 Submachine gun free+FBX.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1j9e6ltyA7MEtZE4mx1LxwW4vPl8_aVRk",
+          "name": "MAC 10 Submachine gun free+FBX.rar",
+          "path": "Weapons/Firearms/SubmachineGuns/mac_10_submachine_gun/MAC 10 Submachine gun free+FBX.rar",
+          "sizeBytes": 1529987,
+          "driveUrl": "https://drive.google.com/file/d/1j9e6ltyA7MEtZE4mx1LxwW4vPl8_aVRk/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées. Certaines textures référencées sont absentes : les surfaces concernées sont affichées sans ces textures.",
+        "frames": [
+          {
+            "sourceFile": "MAC10 2021.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [
+              "MAC BODY_Albedo.jpg",
+              "MAC BODY_Metalness.jpg",
+              "MAC BODY_Roughness.jpg",
+              "MAC BODY_Specular.jpg",
+              "MAC MAG_Albedo.jpg",
+              "MAC MAG_Metalness.jpg",
+              "MAC MAG_Normal.jpg",
+              "MAC MAG_Roughness.jpg",
+              "MAC MAG_Specular.jpg",
+              "MAC PLATE_Albedo.jpg",
+              "MAC PLATE_Metalness.jpg",
+              "MAC PLATE_Normal.jpg",
+              "MAC PLATE_Roughness.jpg",
+              "MAC PLATE_Specular.jpg",
+              "MAC SILENCER_Albedo.jpg",
+              "MAC SILENCER_Metalness.jpg",
+              "MAC SILENCER_Normal.jpg",
+              "MAC SILENCER_Roughness.jpg",
+              "MAC SILENCER_Specular.jpg",
+              "MAC STRAP 1_Albedo.jpg",
+              "MAC STRAP 1_Metalness.jpg",
+              "MAC STRAP 1_Normal.jpg",
+              "MAC STRAP 1_Roughness.jpg",
+              "MAC STRAP 1_Specular.jpg",
+              "MAC STRAP 2_Albedo.jpg",
+              "MAC STRAP 2_Metalness.jpg",
+              "MAC STRAP 2_Normal.jpg",
+              "MAC STRAP 2_Roughness.jpg",
+              "MAC STRAP 2_Specular.jpg",
+              "MAC STRAP 3_Albedo.jpg",
+              "MAC STRAP 3_Metalness.jpg",
+              "MAC STRAP 3_Normal.jpg",
+              "MAC STRAP 3_Roughness.jpg",
+              "MAC STRAP 3_Specular.jpg",
+              "MAC STRAP 4_Albedo.jpg",
+              "MAC STRAP 4_Metalness.jpg",
+              "MAC STRAP 4_Normal.jpg",
+              "MAC STRAP 4_Roughness.jpg",
+              "MAC STRAP 4_Specular.jpg"
+            ]
+          }
+        ]
+      },
+      "classification": {
+        "family": "Armes",
+        "type": "Pistolets-mitrailleurs",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "MAC 10 Submachine gun free+FBX.rar"
+      ],
+      "contents": {
+        "modelFiles": [
+          "MAC10 2021.fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "13AFx1rWLzct8T99RUBnvXQJ7EMWnfbMA",
+      "name": "Gun suppressor",
+      "category": "Armes",
+      "subcategory": "Silencieux",
+      "folder": "Weapons/Attachments/Suppressors/gun_suppressor",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Weapons/Attachments/Suppressors/gun_suppressor/Gun _ Supressor.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "13AFx1rWLzct8T99RUBnvXQJ7EMWnfbMA",
+          "name": "Gun _ Supressor.fbx",
+          "path": "Weapons/Attachments/Suppressors/gun_suppressor/Gun _ Supressor.fbx",
+          "sizeBytes": 273564,
+          "driveUrl": "https://drive.google.com/file/d/13AFx1rWLzct8T99RUBnvXQJ7EMWnfbMA/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées. Certaines textures référencées sont absentes : les surfaces concernées sont affichées sans ces textures.",
+        "frames": [
+          {
+            "sourceFile": "Gun _ Supressor.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": [
+              "SilcencerMetallic.png",
+              "SilencerNormal.png",
+              "SilencerRoughnes.png",
+              "SilencerSpecular.png"
+            ]
+          }
+        ]
+      },
+      "classification": {
+        "family": "Armes",
+        "type": "Silencieux",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Gun _ Supressor.fbx"
+      ]
+    },
+    {
+      "id": "1Glr5-mCZXP6raP2u3gxU5ugXGhmXfkhz",
+      "name": "M4-2000 suppressor",
+      "category": "Armes",
+      "subcategory": "Silencieux",
+      "folder": "Weapons/Attachments/Suppressors/m4_2000_suppressor",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Weapons/Attachments/Suppressors/m4_2000_suppressor/Gun M4-2000 suppressor.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "1Glr5-mCZXP6raP2u3gxU5ugXGhmXfkhz",
+          "name": "Gun M4-2000 suppressor.zip",
+          "path": "Weapons/Attachments/Suppressors/m4_2000_suppressor/Gun M4-2000 suppressor.zip",
+          "sizeBytes": 102456,
+          "driveUrl": "https://drive.google.com/file/d/1Glr5-mCZXP6raP2u3gxU5ugXGhmXfkhz/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "FBX/M4_2000.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Armes",
+        "type": "Silencieux",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "Gun M4-2000 suppressor.zip"
+      ],
+      "contents": {
+        "modelFiles": [
+          "FBX/M4_2000.fbx"
+        ],
+        "previewedFiles": 1
+      }
+    },
+    {
+      "id": "19-2N-kZgpe00cXvWDXJI9MPquka8j3aC",
+      "name": "AWC Thundertrap 308 suppressor",
+      "category": "Armes",
+      "subcategory": "Silencieux",
+      "folder": "Weapons/Attachments/Suppressors/awc_thundertrap_308_suppressor",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "thumbnail": "Weapons/Attachments/Suppressors/awc_thundertrap_308_suppressor/AWC_Thundertrap_308_suppressor.jpg",
+      "previewStatus": "available",
+      "files": [
+        {
+          "id": "19-2N-kZgpe00cXvWDXJI9MPquka8j3aC",
+          "name": "AWC_Thundertrap_308_suppressor.fbx",
+          "path": "Weapons/Attachments/Suppressors/awc_thundertrap_308_suppressor/AWC_Thundertrap_308_suppressor.fbx",
+          "sizeBytes": 79276,
+          "driveUrl": "https://drive.google.com/file/d/19-2N-kZgpe00cXvWDXJI9MPquka8j3aC/view"
+        }
+      ],
+      "thumbnailInfo": {
+        "kind": "model-render",
+        "representativeOnly": false,
+        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
+        "frames": [
+          {
+            "sourceFile": "AWC_Thundertrap_308_suppressor.fbx",
+            "frame": 1,
+            "frameRange": [
+              1,
+              1
+            ],
+            "representation": "provided-mesh",
+            "missingTextures": []
+          }
+        ]
+      },
+      "classification": {
+        "family": "Armes",
+        "type": "Silencieux",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      },
+      "originalPaths": [
+        "AWC_Thundertrap_308_suppressor.fbx"
       ]
     }
   ],

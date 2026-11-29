@@ -83,7 +83,7 @@ def main(manifest_path, branch):
     report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     subprocess.run(['git', 'add', '--all'], check=True)
     if subprocess.run(['git', 'diff', '--cached', '--quiet']).returncode:
-        subprocess.run(['git', '-c', 'user.name=github-actions[bot]', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com', 'commit', '-m', 'Import verified Todo models into the review branch'], check=True)
+        subprocess.run(['git', '-c', 'user.name=github-actions[bot]', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com', 'commit', '-m', 'Import verified Drive models into the review branch'], check=True)
         subprocess.run(['git', 'push', 'origin', 'HEAD:refs/heads/' + branch], check=True)
     if errors:
         raise SystemExit(f'{len(errors)} batch files could not be copied; see import-report.json')
