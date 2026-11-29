@@ -1,12 +1,25 @@
 """Keep production and PR previews together in the Pages publishing branch."""
 import argparse
+import base64
+import os
 import pathlib
 import shutil
 import subprocess
 
 
 def git(*args, cwd=None, check=True):
-    return subprocess.run(['git', *args], cwd=cwd, check=check, text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    env = os.environ.copy()
+    env.setdefault('GIT_LFS_SKIP_SMUDGE', '1')
+    # A worktree may not match checkout's credential includeIf configuration.
+    # Supply the existing job token only in the child process environment.
+    if env.get('GH_TOKEN'):
+        start = int(env.get('GIT_CONFIG_COUNT', '0'))
+        header = 'AUTHORIZATION: basic ' + base64.b64encode(('x-access-token:' + env['GH_TOKEN']).encode()).decode()
+        for i, value in enumerate(('', header), start):
+            env[f'GIT_CONFIG_KEY_{i}'] = 'http.https://github.com/.extraheader'
+            env[f'GIT_CONFIG_VALUE_{i}'] = value
+        env['GIT_CONFIG_COUNT'] = str(start + 2)
+    return subprocess.run(['git', *args], cwd=cwd, check=check, text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, env=env)
 
 
 def prepare(site, output, preview, remove):
