@@ -15836,6 +15836,363 @@
           "sizeBytes": 43330
         }
       ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/granite_rock_pkeem_mid",
+      "name": "granite_rock_pkeem_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "granite_rock_pkeem_mid.zip",
+          "path": "Environments/Nature/Rocks/granite_rock_pkeem_mid.zip",
+          "sizeBytes": 14461305
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/granite_rock_pkeem_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/granite_rock_pkeem_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Rocher de granite moussu (Megascans), qualité moyenne, environ 1,45 × 1,2 × 0,95 m : FBX et textures 2K.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Granite_Rock_pkeeM_Mid.fbx",
+          "sizeBytes": 77584
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_AO.jpg",
+          "sizeBytes": 1373794
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 2463927
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_Bump.jpg",
+          "sizeBytes": 729215
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_Cavity.jpg",
+          "sizeBytes": 1578778
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_Fuzz.jpg",
+          "sizeBytes": 1068463
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_Gloss.jpg",
+          "sizeBytes": 754470
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_Normal.jpg",
+          "sizeBytes": 4838965
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_Roughness.jpg",
+          "sizeBytes": 790118
+        },
+        {
+          "path": "Granite_Rock_pkeeM_Mid_2K_Specular.jpg",
+          "sizeBytes": 755569
+        },
+        {
+          "path": "pkeeM.json",
+          "sizeBytes": 26606
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/nordic_forest_cluster_medium_xisgcic_mid",
+      "name": "nordic_forest_cluster_medium_xisgcic_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "nordic_forest_cluster_medium_xisgcic_mid.zip",
+          "path": "Environments/Nature/Rocks/nordic_forest_cluster_medium_xisgcic_mid.zip",
+          "sizeBytes": 18318523
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/nordic_forest_cluster_medium_xisgcic_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/nordic_forest_cluster_medium_xisgcic_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Amas de rochers moussus de forêt nordique (Megascans), qualité moyenne, environ 2,1 × 1,6 × 1,1 m : FBX et textures 2K.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid.fbx",
+          "sizeBytes": 149680
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_AO.jpg",
+          "sizeBytes": 1942325
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 2068381
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_Bump.jpg",
+          "sizeBytes": 1642661
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_Cavity.jpg",
+          "sizeBytes": 2241682
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_Fuzz.jpg",
+          "sizeBytes": 720880
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_Gloss.jpg",
+          "sizeBytes": 721720
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_Normal.jpg",
+          "sizeBytes": 6788051
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_Roughness.jpg",
+          "sizeBytes": 766434
+        },
+        {
+          "path": "Nordic_Forest_Cluster_Medium_xisgcic_Mid_2K_Specular.jpg",
+          "sizeBytes": 1239538
+        },
+        {
+          "path": "xisgcic.json",
+          "sizeBytes": 32406
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/mossy_rock_formation_plfhy_mid",
+      "name": "mossy_rock_formation_plfhy_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "mossy_rock_formation_plfhy_mid.zip",
+          "path": "Environments/Nature/Rocks/mossy_rock_formation_plfhy_mid.zip",
+          "sizeBytes": 16109224
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/mossy_rock_formation_plfhy_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/mossy_rock_formation_plfhy_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Formation rocheuse moussue (Megascans), qualité moyenne, environ 3,3 × 1,6 × 1,4 m : FBX et textures 2K.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid.fbx",
+          "sizeBytes": 213840
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_AO.jpg",
+          "sizeBytes": 1436403
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 2606873
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_Bump.jpg",
+          "sizeBytes": 876774
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_Cavity.jpg",
+          "sizeBytes": 1970056
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_Fuzz.jpg",
+          "sizeBytes": 678184
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_Gloss.jpg",
+          "sizeBytes": 994092
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_Normal.jpg",
+          "sizeBytes": 5362372
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_Roughness.jpg",
+          "sizeBytes": 1010684
+        },
+        {
+          "path": "Mossy_Rock_Formation_plFhY_Mid_2K_Specular.jpg",
+          "sizeBytes": 928998
+        },
+        {
+          "path": "plFhY.json",
+          "sizeBytes": 26732
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/sharp_cliff_rcygn_mid",
+      "name": "sharp_cliff_rcygn_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "sharp_cliff_rcygn_mid.zip",
+          "path": "Environments/Nature/Rocks/sharp_cliff_rcygn_mid.zip",
+          "sizeBytes": 15318193
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/sharp_cliff_rcygn_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/sharp_cliff_rcygn_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Falaise rocheuse découpée (Megascans), qualité moyenne, environ 19 × 11 × 4,6 m : FBX et textures 2K.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Sharp_Cliff_rcygn_Mid.fbx",
+          "sizeBytes": 347520
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_AO.jpg",
+          "sizeBytes": 1361513
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 1762571
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_Bump.jpg",
+          "sizeBytes": 1469100
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_Cavity.jpg",
+          "sizeBytes": 1779025
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_Gloss.jpg",
+          "sizeBytes": 995520
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_Normal.jpg",
+          "sizeBytes": 5816877
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_Roughness.jpg",
+          "sizeBytes": 958809
+        },
+        {
+          "path": "Sharp_Cliff_rcygn_Mid_2K_Specular.jpg",
+          "sizeBytes": 796851
+        },
+        {
+          "path": "rcygn.json",
+          "sizeBytes": 26633
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Trees/highpoly_tree_model",
+      "name": "highpoly_tree_model",
+      "folder": "Environments/Nature/Trees",
+      "files": [
+        {
+          "name": "highpoly_tree_model.zip",
+          "path": "Environments/Nature/Trees/highpoly_tree_model.zip",
+          "sizeBytes": 25714556
+        }
+      ],
+      "thumbnail": "Environments/Nature/Trees/highpoly_tree_model.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Trees/highpoly_tree_model.zip",
+        "note": "Rendu du modèle avec les textures fournies, redressé (axe Z vers le haut dans le fichier)."
+      },
+      "description": "Arbre feuillu haute définition : FBX (SM_HP_Tree, axe Z vers le haut), textures PNG du tronc (couleur et normale) et des feuilles (avec transparence), notice PDF.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "HighPoly Tree Packs",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "HighPoly Tree Packs"
+      },
+      "packageContents": [
+        {
+          "path": "HighPoly Tree Model/HighPoly Tree Packs.pdf",
+          "sizeBytes": 1907010
+        },
+        {
+          "path": "HighPoly Tree Model/Model/SM_HP_Tree.FBX",
+          "sizeBytes": 5133184
+        },
+        {
+          "path": "HighPoly Tree Model/Textures/T_HP_Tree_Leaf.PNG",
+          "sizeBytes": 4524728
+        },
+        {
+          "path": "HighPoly Tree Model/Textures/T_HP_Tree_Trunk.PNG",
+          "sizeBytes": 8720787
+        },
+        {
+          "path": "HighPoly Tree Model/Textures/T_HP_Tree_Trunk_normal.PNG",
+          "sizeBytes": 5512434
+        }
+      ]
     }
   ],
   "folders": [
