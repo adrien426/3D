@@ -18222,21 +18222,11 @@
         }
       ],
       "thumbnailInfo": {
-        "kind": "model-render",
+        "kind": "archive-preview",
         "representativeOnly": false,
-        "note": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
-        "frames": [
-          {
-            "sourceFile": "Gloves_Qa/Gloves_Qa.obj",
-            "frame": 1,
-            "frameRange": [
-              1,
-              1
-            ],
-            "representation": "provided-mesh",
-            "missingTextures": []
-          }
-        ]
+        "note": "Aperçu fourni dans l’archive, conservé sans modification : Gloves_Qa/Render_Gloves_Qa/4.jpg.",
+        "frames": [],
+        "sourceFile": "Gloves_Qa/Render_Gloves_Qa/4.jpg"
       },
       "classification": {
         "family": "Accessoires",

@@ -84,7 +84,7 @@ def import_model(path, use_animation=True):
 def fix_textures(directory):
     bpy.ops.file.find_missing_files(directory=str(directory))
     images = [p for p in directory.rglob('*') if p.is_file() and p.suffix.lower() in {'.png','.jpg','.jpeg'}]
-    base = [p for p in images if 'basecolor' in p.stem.lower().replace('_','')]
+    base = [p for p in images if any(term in p.stem.lower().replace('_','') for term in ['basecolor', 'bcolor'])]
     if not base:
         base = [p for p in images if 'diffuse' in p.stem.lower() or 'albedo' in p.stem.lower()]
     missing = []
@@ -105,7 +105,8 @@ def fix_textures(directory):
                         links.remove(link)
         if valid:
             continue
-        if len(base) == 1:
+        has_uv = any(o.type == 'MESH' and o.data.uv_layers and mat.name in o.data.materials for o in bpy.context.scene.objects)
+        if len(base) == 1 and has_uv:
             def texture(path, noncolor=False):
                 node = nodes.new('ShaderNodeTexImage')
                 node.image = bpy.data.images.load(str(path), check_existing=True)
@@ -113,8 +114,8 @@ def fix_textures(directory):
                     node.image.colorspace_settings.name = 'Non-Color'
                 return node
             links.new(texture(base[0]).outputs['Color'], shader.inputs['Base Color'])
-            for term, socket in [('roughness','Roughness'),('metalness','Metallic'),('metallic','Metallic')]:
-                matches = [p for p in images if term in p.stem.lower()]
+            for terms, socket in [(['roughness','_rough'],'Roughness'),(['metalness','metallic','_matal'],'Metallic')]:
+                matches = [p for p in images if any(term in p.stem.lower() for term in terms)]
                 if len(matches) == 1:
                     links.new(texture(matches[0], True).outputs['Color'], shader.inputs[socket])
             packed = [p for p in images if 'orm' in p.stem.lower() and 'normal' not in p.stem.lower() or 'occlusionroughnessmetallic' in p.stem.lower()]
@@ -123,7 +124,7 @@ def fix_textures(directory):
                 links.new(texture(packed[0], True).outputs['Color'], separate.inputs['Color'])
                 links.new(separate.outputs['Green'], shader.inputs['Roughness'])
                 links.new(separate.outputs['Blue'], shader.inputs['Metallic'])
-            normal = [p for p in images if 'normal' in p.stem.lower()]
+            normal = [p for p in images if 'normal' in p.stem.lower() or '_norm' in p.stem.lower()]
             if len(normal) == 1:
                 normal_node = nodes.new('ShaderNodeNormalMap')
                 links.new(texture(normal[0], True).outputs['Color'], normal_node.inputs['Color'])

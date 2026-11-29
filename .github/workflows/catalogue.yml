@@ -25,6 +25,7 @@ jobs:
       pages: write
       id-token: write
       deployments: write
+      pull-requests: read
     environment:
       name: github-pages
       url: ${{ steps.address.outputs.url }}

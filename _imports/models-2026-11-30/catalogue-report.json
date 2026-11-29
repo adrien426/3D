@@ -524,19 +524,9 @@
         "Props/Clothing/Gloves/gloves_qa/gloves_qa.zip"
       ],
       "thumbnail": "Props/Clothing/Gloves/gloves_qa/gloves_qa.jpg",
-      "previewNote": "Rendu de la géométrie fournie. Les textures disponibles dans les fichiers ont été conservées.",
-      "renders": [
-        {
-          "sourceFile": "Gloves_Qa/Gloves_Qa.obj",
-          "frame": 1,
-          "frameRange": [
-            1,
-            1
-          ],
-          "representation": "provided-mesh",
-          "missingTextures": []
-        }
-      ],
+      "previewNote": "Aperçu fourni dans l’archive, conservé sans modification : Gloves_Qa/Render_Gloves_Qa/4.jpg.",
+      "renders": [],
+      "sourceImage": "Gloves_Qa/Render_Gloves_Qa/4.jpg",
       "archiveMembers": [
         {
           "name": "Gloves_Qa/",
