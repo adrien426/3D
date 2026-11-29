@@ -242,6 +242,13 @@
       "repairVersion": null
     },
     {
+      "id": "1_8YXfyPfwC0HiH9eiB1W-j4iKowVmxeT",
+      "path": "Animations/Course.jpg",
+      "sizeBytes": 4464,
+      "sha256": "01fdc417890793789573be5d450a7430e0b6a18c98a76ea625cfcca4b275d714",
+      "repairVersion": null
+    },
+    {
       "id": "1wcH96-LYcSNiIIdyRUTBQgGMVnpEVc10",
       "path": "Animations/Cover To Stand.fbx",
       "sizeBytes": 415040,
@@ -302,6 +309,13 @@
       "path": "Animations/Dodging Right.jpg",
       "sizeBytes": 13208,
       "sha256": "b51aa43f4703193bf4e410c7f5f0f7bd4b2959a3a0213621c245af729b5b54b0",
+      "repairVersion": null
+    },
+    {
+      "id": "11MufK86_6sL525SmzS3JoDvWBAtty7L0",
+      "path": "Animations/Dribble.jpg",
+      "sizeBytes": 4464,
+      "sha256": "b746889d76d18b80f1ee8762323347228ae26cce3ad392df3604440c393ee761",
       "repairVersion": null
     },
     {
@@ -431,6 +445,27 @@
       "repairVersion": null
     },
     {
+      "id": "1duvyoTMEYfv-ZmJ7m68wTVtGsjFB0HoG",
+      "path": "Animations/GoalkeeperDivingSave.jpg",
+      "sizeBytes": 3754,
+      "sha256": "9de580e3178be5f7c3abe7bd88e82379243d611815c5201cc29d392f8ab912d9",
+      "repairVersion": null
+    },
+    {
+      "id": "1SOyp4Xo-gT4j7k0qK6ILc7Xh1Rq0w_2q",
+      "path": "Animations/GoalkeeperDropKick.jpg",
+      "sizeBytes": 4593,
+      "sha256": "bd87347e048e39fdf16916e5738a4f93f2a788e90cfca6485c2df4ac27868b82",
+      "repairVersion": null
+    },
+    {
+      "id": "1kTpR74iUB-od3WpgcMw0LvoCAymELYUe",
+      "path": "Animations/GoalkeeperIdle.gltf.json",
+      "sizeBytes": 178634,
+      "sha256": "f30bff4cd59ab2f40cfb4b304fef4cb6f7679e6c27b4578cc97f5234f08377a5",
+      "repairVersion": null
+    },
+    {
       "id": "17roUL1YIRExJQu24Ivo2Vn4ylB02hPIM",
       "path": "Animations/GoalkeeperIdle.jpg",
       "sizeBytes": 21313,
@@ -438,10 +473,45 @@
       "repairVersion": null
     },
     {
+      "id": "1iBgYjhpXy_S_B2Sv9xR_H6pKcx3nmTQM",
+      "path": "Animations/GoalkeeperMiss.gltf.json",
+      "sizeBytes": 132231,
+      "sha256": "42a83551ea1f1f44cf5b04cecd68b9ba5bcc7e512b82ccf598d45303181275df",
+      "repairVersion": null
+    },
+    {
+      "id": "1yK1USmL7cYf1pc2mBa8phhZbWSy0GKxY",
+      "path": "Animations/GoalkeeperMiss.jpg",
+      "sizeBytes": 4300,
+      "sha256": "ecfcbfc6b04dfbd7782ab99f2734536c982b002e0874f8ef0a538238ba5c6151",
+      "repairVersion": null
+    },
+    {
+      "id": "1BFTn4EUGV4-ObFFJZKpR1URekC5wC3Bc",
+      "path": "Animations/GoalkeeperPlacingBall.gltf.json",
+      "sizeBytes": 269120,
+      "sha256": "96b9814ad54cb9665839730812d44c0bcb90999d551a361bffaee4bf25712931",
+      "repairVersion": null
+    },
+    {
       "id": "1tYcJe1KS7ygSSufFBwBPi8ajreTadpRi",
       "path": "Animations/GoalkeeperPlacingBall.jpg",
       "sizeBytes": 19281,
       "sha256": "b0921755d6d0d657615a4244b3b4a54f83517dae966bd995bf7173d0df17eb39",
+      "repairVersion": null
+    },
+    {
+      "id": "1WUa4jLBj82ugNbADw-hpxc8YK4hVooJb",
+      "path": "Animations/GoalkeeperSidestep.gltf.json",
+      "sizeBytes": 66540,
+      "sha256": "87cd1993ffcbbfc3a258fb836ecf38564493fab2a01320a240f9a28aacca28d4",
+      "repairVersion": null
+    },
+    {
+      "id": "1RWzFVaoaWRxpT-XqID45bL4EsMaB2gal",
+      "path": "Animations/GoalkeeperSidestep.jpg",
+      "sizeBytes": 5156,
+      "sha256": "4b7234d9c6a61c554afff162ebf080249cdffbf6cabe48171fb59e070de3d489",
       "repairVersion": null
     },
     {
@@ -529,6 +599,34 @@
       "repairVersion": null
     },
     {
+      "id": "1vw3FcuAMBP9oK8EPBjilxDOdHFT_BRWO",
+      "path": "Animations/Header.gltf.json",
+      "sizeBytes": 91465,
+      "sha256": "6c6484808370fb6a14a8a90bf88eeb75c95cc0f7cf96e8bed37b3d6b261fd8ab",
+      "repairVersion": null
+    },
+    {
+      "id": "15ecwON34j-CMZmf0FM_u7i9upC-RAsg5",
+      "path": "Animations/Header.jpg",
+      "sizeBytes": 4775,
+      "sha256": "24ac5198c7468a597080950bc11e93fde9a1a81b8873d680740885491eb6cb17",
+      "repairVersion": null
+    },
+    {
+      "id": "1V0IWkyH8n29J68dz9PMAOFdEgIsvOJrP",
+      "path": "Animations/HeaderSoccerball.gltf.json",
+      "sizeBytes": 103894,
+      "sha256": "4003b3f70a280eb9e18f2990e287880d3c2347c340b854981bb0ef24b1db9a6e",
+      "repairVersion": null
+    },
+    {
+      "id": "1p8fPvdMxee6Nl0DS8ARXlbFenfC7IgYP",
+      "path": "Animations/HeaderSoccerball.jpg",
+      "sizeBytes": 4976,
+      "sha256": "935d3501a1ee9cc6f9991f5f0a8e2e06da9b94fb316fa395687d4cae7eca321c",
+      "repairVersion": null
+    },
+    {
       "id": "1ClxYI50x2cKgFGOv9A_vSnEptZR0TSJS",
       "path": "Animations/Hip Hop Dancing.fbx",
       "sizeBytes": 549360,
@@ -543,6 +641,20 @@
       "repairVersion": null
     },
     {
+      "id": "1GnITKnwgYVMM63DJgQICGutpzy26F4Ci",
+      "path": "Animations/HouseDancing.gltf.json",
+      "sizeBytes": 763304,
+      "sha256": "09864e5d1c0efea9d73a012abe96c6ca8907472548f188e1c4657060df99622f",
+      "repairVersion": null
+    },
+    {
+      "id": "1R9FbhuI6DXGxlSICHGn1TsoNbqKyWeFk",
+      "path": "Animations/HouseDancing.jpg",
+      "sizeBytes": 4827,
+      "sha256": "c0a1c55992b6419cdeeeafc5911dd281153888b09fc7b61060455987e10602d5",
+      "repairVersion": null
+    },
+    {
       "id": "1qR9_RmgztC7DFaybXNvniPbYPhzAVK4d",
       "path": "Animations/Idle.fbx",
       "sizeBytes": 787184,
@@ -554,6 +666,20 @@
       "path": "Animations/Idle.jpg",
       "sizeBytes": 9730,
       "sha256": "a0be9bbda7d0f1eb97926c31757d65f0473b33243d74bde5c8243510772a1c01",
+      "repairVersion": null
+    },
+    {
+      "id": "1QxoG5G05vqJGpJQsnTPfDWaqz9KJxF0U",
+      "path": "Animations/Idle1.gltf.json",
+      "sizeBytes": 279297,
+      "sha256": "c2e336dfd2e6105c1cfb92d7ead61b30cae59d409457957ec93496223a8ec0cb",
+      "repairVersion": null
+    },
+    {
+      "id": "1bxalZHLsJMTQRvxsEd_pLJ7rTGQYO6vn",
+      "path": "Animations/Idle1.jpg",
+      "sizeBytes": 4603,
+      "sha256": "f0feadf8de1e8b7b4f1bdc6a941256b32bf01620819961c004e16c05e4b90afd",
       "repairVersion": null
     },
     {
@@ -575,6 +701,62 @@
       "path": "Animations/Jab Cross.jpg",
       "sizeBytes": 10823,
       "sha256": "0a70e7e70e9b465f3f508195f0f64b2756bcebfc47b43c292c5897d0a1ed04da",
+      "repairVersion": null
+    },
+    {
+      "id": "1ZAyp15ZtKy3jj2Vt0ampg32TrPaEIRgl",
+      "path": "Animations/JogBackward.gltf.json",
+      "sizeBytes": 74488,
+      "sha256": "3e15e4452c252647bfadcceb3d240f23e1da99244dc166bd367e37c30937b3f9",
+      "repairVersion": null
+    },
+    {
+      "id": "1V9GuUaFsN5BVqh_LSKsyBerdYjVLYftF",
+      "path": "Animations/JogBackward.jpg",
+      "sizeBytes": 4790,
+      "sha256": "75b2c44760a6c1a9d4d40891c3dbb9a6a06de60d2f0b7503aefd1636240912fb",
+      "repairVersion": null
+    },
+    {
+      "id": "13tjCeB3N7heBrtmXLRKipoohOlS7eZNg",
+      "path": "Animations/JogForward.gltf.json",
+      "sizeBytes": 75619,
+      "sha256": "5bb702673a749fa9f6da69b40c6dc82f9348ea51b7ed071bdd1becc86559ddf7",
+      "repairVersion": null
+    },
+    {
+      "id": "1YmRnj4fgO9_wDwhPOvqqpkfU0PLWCu0Z",
+      "path": "Animations/JogForward.jpg",
+      "sizeBytes": 4464,
+      "sha256": "01fdc417890793789573be5d450a7430e0b6a18c98a76ea625cfcca4b275d714",
+      "repairVersion": null
+    },
+    {
+      "id": "1PgMIe7I4JkNM0RH5d-LNZYI1thnE7jcB",
+      "path": "Animations/JogStrafeLeft.gltf.json",
+      "sizeBytes": 71091,
+      "sha256": "4afdf549c8dcff420daf8c34bbc8197500e4830bf80afe59ae297281ed5eee5f",
+      "repairVersion": null
+    },
+    {
+      "id": "1UEA0r2-7iMZf8pzmzgcRNhmobF0R1zgy",
+      "path": "Animations/JogStrafeLeft.jpg",
+      "sizeBytes": 4774,
+      "sha256": "d918daf7040eb9fe9da00cefc4a9eb2563a2a9b996870869af60b1a211fc9f4f",
+      "repairVersion": null
+    },
+    {
+      "id": "1ZwJkS4qcxZ7JwBAN5wWK01tGNFO8qCl2",
+      "path": "Animations/JogStrafeRight.gltf.json",
+      "sizeBytes": 72221,
+      "sha256": "63e086a24416ade165db9438b335d56170bb2a2319b2c6d75a72db7f44f404c4",
+      "repairVersion": null
+    },
+    {
+      "id": "1OP5eUqt6XO2IrLllZkR1zoPd2ouL6Yel",
+      "path": "Animations/JogStrafeRight.jpg",
+      "sizeBytes": 5051,
+      "sha256": "9e105581ca3d6d4668670114d308010fbb42e77fcaa98e191c38c34def38fb87",
       "repairVersion": null
     },
     {
@@ -676,6 +858,34 @@
       "repairVersion": null
     },
     {
+      "id": "1GvY-xdb5y40Q07MLMNuhRzKm6aLn1w0l",
+      "path": "Animations/KickSoccerball.gltf.json",
+      "sizeBytes": 66540,
+      "sha256": "7597aef09464a16f46a2df1bdb8d968bfcea873f4b63501a7d45570ed9aff3ce",
+      "repairVersion": null
+    },
+    {
+      "id": "1uqsbq7Sr5R0xXap_TR1fANgPtfWvYYTG",
+      "path": "Animations/KickSoccerball.jpg",
+      "sizeBytes": 4775,
+      "sha256": "e86421f022aee860fecf0859963a46ad8b48a83d2162e2cee9c91b4b1697abaa",
+      "repairVersion": null
+    },
+    {
+      "id": "1xmOEEQHrsAU1PTyvr1Mc5dinaxtvxit-",
+      "path": "Animations/KickUpSoccerball.gltf.json",
+      "sizeBytes": 89200,
+      "sha256": "dd36499fe2b63556880f8bf90c15d4b2ebcb764d94c241c01686ec155f835cbd",
+      "repairVersion": null
+    },
+    {
+      "id": "1HI0TLbby_SbkhrQHWe3li3ELjAXeL2Oo",
+      "path": "Animations/KickUpSoccerball.jpg",
+      "sizeBytes": 4660,
+      "sha256": "65f5c2098d9457d358000de1e98b0cc859ac63d581656ab5610c4de3eadff0f4",
+      "repairVersion": null
+    },
+    {
       "id": "1SHJoKA91OkCYJ9qn2VqD9rzuAol-Q2-n",
       "path": "Animations/Kiss.fbx",
       "sizeBytes": 889568,
@@ -694,6 +904,13 @@
       "path": "Animations/Knee Jab.fbx",
       "sizeBytes": 802912,
       "sha256": "94736de430814c97d7e16e0eafccc4ab66bc809b662ca884ab53618f8ca18924",
+      "repairVersion": null
+    },
+    {
+      "id": "14Q4cpNj_TgvxUBCIKwNgPwveHjht1TVF",
+      "path": "Animations/KneeingSoccerball.gltf.json",
+      "sizeBytes": 76740,
+      "sha256": "3e04b266b24ebb97f61c282afbb5d4f273320d7641fda42be2f8ebc08c3b3704",
       "repairVersion": null
     },
     {
@@ -1453,6 +1670,20 @@
       "repairVersion": null
     },
     {
+      "id": "17JJWv7hyv0ryStiYNkkxTwWvsPPE72CR",
+      "path": "Animations/OffensiveIdle.gltf.json",
+      "sizeBytes": 339235,
+      "sha256": "b2ba640c02c6077d8445d7735d1cf381a543230f6f451387be5737d8032166c0",
+      "repairVersion": null
+    },
+    {
+      "id": "1dQs80wjuwtuzpCoS9CdXzwpQbdjOc5Bx",
+      "path": "Animations/OffensiveIdle.jpg",
+      "sizeBytes": 5162,
+      "sha256": "49bd4033865a8857007424cb3ae1779a1e56c6d8993d3565793ea9281394b2ca",
+      "repairVersion": null
+    },
+    {
       "id": "1fOQoN9ZiU4ydr0fS0ORIBJcjML35gQye",
       "path": "Animations/Old Man Idle.fbx",
       "sizeBytes": 927920,
@@ -1555,6 +1786,20 @@
       "path": "Animations/Reaction.jpg",
       "sizeBytes": 9973,
       "sha256": "11dc4105f003aaa0b32a7733e6d11791ae3398f16ba40ef213c78ad0b99f2b85",
+      "repairVersion": null
+    },
+    {
+      "id": "11SUaxjN-NNozJj7ddheXnjcjJSKRUEWd",
+      "path": "Animations/ReceiveSoccerball.gltf.json",
+      "sizeBytes": 192205,
+      "sha256": "dd431c17a467222c6154deedc0762d7568b7eb8fb9ee259aa86db2eaf0514208",
+      "repairVersion": null
+    },
+    {
+      "id": "1r1o6c4XqXpBliZxKHc0oyegSKeMg5qFe",
+      "path": "Animations/ReceiveSoccerball.jpg",
+      "sizeBytes": 4572,
+      "sha256": "c318ecad7d16f843dceab04c603134fe86fbc732ad8a96b876aa21f476b5819c",
       "repairVersion": null
     },
     {
@@ -1782,10 +2027,108 @@
       "repairVersion": null
     },
     {
+      "id": "1VsGU2jL7QGL3CJ0qigzshY6Xm0kuIS0K",
+      "path": "Animations/SittingClap.gltf.json",
+      "sizeBytes": 206922,
+      "sha256": "51f18eb296776a84675a87eb016fbc65c00da38a274c1b18ec099d4a7afc6159",
+      "repairVersion": null
+    },
+    {
+      "id": "1ux5LVN9fdScIXdBteG0O9ON--eWOQt6p",
+      "path": "Animations/SittingClap.jpg",
+      "sizeBytes": 4225,
+      "sha256": "028f61b09156c5c49ae41a55ff3e9ba3f7f7fed845e449989be4008c99f07392",
+      "repairVersion": null
+    },
+    {
       "id": "1wzNKs1ON_fNixx-eTHv7IIi1rSPW74NS",
       "path": "Animations/Soccer Header_AVEC_PERSONNAGE.jpg",
       "sizeBytes": 29276,
       "sha256": "ba1d5fbffb94c5e15c99d311475d53f96a937f4e1047eaf1fea8c96d1ddadbe0",
+      "repairVersion": null
+    },
+    {
+      "id": "1zYsQrszLHAGXuxL9w55dJU7b1pQraPOi",
+      "path": "Animations/SoccerHeader.gltf.json",
+      "sizeBytes": 3222736,
+      "sha256": "d3581822b93fdd76e05a70a66ba298228356a20e18b8f2e2762ab41d417e644c",
+      "repairVersion": null
+    },
+    {
+      "id": "1xO_54KNINH7jp8U1fFZ8hhNaX56z6P3e",
+      "path": "Animations/SoccerHeader.jpg",
+      "sizeBytes": 4803,
+      "sha256": "f256c61d4416568c0e71155d98d72cd3cc87ef687ea735200a06ea65e2637f62",
+      "repairVersion": null
+    },
+    {
+      "id": "1_LEkJ0ojYbb6k8ZzBh5ngIOp_D0AaQM0",
+      "path": "Animations/SoccerPass.gltf.json",
+      "sizeBytes": 95466,
+      "sha256": "c5d994e425628c29e43806a06bfca47009bdf4410701e587743b16dc5a588c59",
+      "repairVersion": null
+    },
+    {
+      "id": "1kbpVR9FzdRAE7VqqSrXxbpWxnmaUgWxz",
+      "path": "Animations/SoccerPass.jpg",
+      "sizeBytes": 4476,
+      "sha256": "6be314d98d2581fa6f703c9027a2ab1ac7f33582dc8b6929ef2336ccf71a11c8",
+      "repairVersion": null
+    },
+    {
+      "id": "1sFzaJnQqJ2GkCbnnktjD9xU91WT5TuoM",
+      "path": "Animations/SoccerPass1.gltf.json",
+      "sizeBytes": 95986,
+      "sha256": "0b9559a085c116dfab9b8ad0d410ecc4bab46b80a7ee3987f1bbff38152aa6de",
+      "repairVersion": null
+    },
+    {
+      "id": "1HSSBy055WBbhRqsdbqu1XGe5Z7ugNoEm",
+      "path": "Animations/SoccerPass1.jpg",
+      "sizeBytes": 4436,
+      "sha256": "3c41afcab7edc60ed21502000b3d1fe3587c7b48568e9fba43f554a4fa9fe80d",
+      "repairVersion": null
+    },
+    {
+      "id": "11N47Fhvw_x4Dw4o1rwXI0B0fLfqIzKXc",
+      "path": "Animations/SoccerPenaltyKick.gltf.json",
+      "sizeBytes": 93713,
+      "sha256": "644df81263f1e8c8af261b915a024b7f72cabb79ca886635f32c8e9d4e2a7e11",
+      "repairVersion": null
+    },
+    {
+      "id": "1aFLNxqh0sRPBvDqG9s3xGke0UtzMiuag",
+      "path": "Animations/SoccerPenaltyKick.jpg",
+      "sizeBytes": 4519,
+      "sha256": "1e48d2eb61585ad85c666a4a82b857af543c11fe667c1f66187bf5900bfc69a9",
+      "repairVersion": null
+    },
+    {
+      "id": "196MgNoMDjsnYqZJ7xJGyvZrqSR75PoBa",
+      "path": "Animations/SoccerSpin.gltf.json",
+      "sizeBytes": 86925,
+      "sha256": "6d207e2ec01e5c4031f8b495c60d0cae7aeac2bba96012bd3a0cca3e4641f8a8",
+      "repairVersion": null
+    },
+    {
+      "id": "1LymeIjV-HmDYxIZsuPsuE65ME1_SHV9J",
+      "path": "Animations/SoccerSpin.jpg",
+      "sizeBytes": 4353,
+      "sha256": "8575d16953af541c67e33310d28c72f91195c1ab75565da5acf5227eb27737e7",
+      "repairVersion": null
+    },
+    {
+      "id": "1tANpnm0wav6rbvSX-YLIso38lSeMeVNK",
+      "path": "Animations/SoccerTackle.gltf.json",
+      "sizeBytes": 99980,
+      "sha256": "fdb19f55aef66446f0fdd6c97bba8c76d8b9471837f327ceb4c9797e15d577d0",
+      "repairVersion": null
+    },
+    {
+      "id": "1rhEdgD1WThU4Q7N5oTvJ2rSqvvyRtplP",
+      "path": "Animations/SoccerTackle.jpg",
+      "sizeBytes": 3913,
+      "sha256": "6fc9fb79becd5cba2138f2d3517a5853502c9c8b568a430082aeca16527824e8",
       "repairVersion": null
     },
     {
@@ -1796,10 +2139,38 @@
       "repairVersion": null
     },
     {
+      "id": "1li2SqZAqfir1ycvllw7VPr2IPglYBGId",
+      "path": "Animations/Sprint.gltf.json",
+      "sizeBytes": 265727,
+      "sha256": "a3d5222bc9f389856d9dd7fc6d55753e411985848f20eed2ed6e1b1c71733d99",
+      "repairVersion": null
+    },
+    {
       "id": "1x41LEqsSD-Xe5T77wwNepeZKBuafKuRk",
       "path": "Animations/Sprint.jpg",
       "sizeBytes": 4643,
       "sha256": "0962d0439df6b069d57bb5e247c4094426ae875d2ee3d62bf6702c0c8f43b099",
+      "repairVersion": null
+    },
+    {
+      "id": "1QBWvdDTd_Sv2ZLlHxNLg-A_R8VG4Gi72",
+      "path": "Animations/StallSoccerball.gltf.json",
+      "sizeBytes": 110679,
+      "sha256": "6f06e08ec9971a48777da355a4817cf0050e17098b2a86bdc71b73f63f7fd672",
+      "repairVersion": null
+    },
+    {
+      "id": "1yNq0tqvHBEKf3C_CBh8RXb8Z9rOvrnj7",
+      "path": "Animations/StallSoccerball.jpg",
+      "sizeBytes": 4747,
+      "sha256": "8c90c842c9ae142b352784e1a009d38e972e1148ba0337c656b57e35d043fe15",
+      "repairVersion": null
+    },
+    {
+      "id": "1483-du-x87hzeffZLt2RldM9yOPMyDMP",
+      "path": "Animations/Stand.gltf.json",
+      "sizeBytes": 136751,
+      "sha256": "808d4eed8821aeb4b30359ad176f6c57f12bc0aaeda06b700a882c35e5778081",
       "repairVersion": null
     },
     {
@@ -1821,6 +2192,13 @@
       "path": "Animations/Standard Walk.jpg",
       "sizeBytes": 11339,
       "sha256": "bad92a047a656c1fb036dc413c49de3ed2c6d6cf3ac2f6df17bb8571b053f5d6",
+      "repairVersion": null
+    },
+    {
+      "id": "1KfqGJBOt1tSmBGBwSSPaLiWolmNv0jG2",
+      "path": "Animations/StandardWalk.gltf.json",
+      "sizeBytes": 84676,
+      "sha256": "6c246b268c58e2db73e673d1ce16c40a64cc558099d867f75c23f5079c78c131",
       "repairVersion": null
     },
     {
@@ -1929,10 +2307,24 @@
       "repairVersion": null
     },
     {
+      "id": "1lG4YlLEmB3-hwm3Fs6P8r4D5dBTH2_sP",
+      "path": "Animations/StrikeFowardJog.gltf.json",
+      "sizeBytes": 88071,
+      "sha256": "c397d12b46989a833a7ea4776949a8bb22c95b15468978d316056e458bebe0fb",
+      "repairVersion": null
+    },
+    {
       "id": "13SbHe30PzZdMTLWZvt_2X-syoJ4WozJt",
       "path": "Animations/StrikeFowardJog.jpg",
       "sizeBytes": 3920,
       "sha256": "4b84f6183a20ba2a90ea5720d2fb125d6836d97da54eabd349cd105aa827b98c",
+      "repairVersion": null
+    },
+    {
+      "id": "1X6A-9hJB3dtTRJgupEYUoSmyvq3YAh85",
+      "path": "Animations/StrikeFowardJog1.gltf.json",
+      "sizeBytes": 88071,
+      "sha256": "c397d12b46989a833a7ea4776949a8bb22c95b15468978d316056e458bebe0fb",
       "repairVersion": null
     },
     {
@@ -1999,6 +2391,13 @@
       "repairVersion": null
     },
     {
+      "id": "1tBA8FuVy1_y0BKT-dFdsCX-8ZBYO3T2H",
+      "path": "Animations/Talking.gltf.json",
+      "sizeBytes": 154834,
+      "sha256": "4c25791e40846922b2aa8123dd7edd2a208ad97997dd1cd2b474d22d50c8b48e",
+      "repairVersion": null
+    },
+    {
       "id": "1yuk3jEjINfo-ZOjMMZDQtcMkGoYo_pXK",
       "path": "Animations/Talking.jpg",
       "sizeBytes": 4920,
@@ -2055,6 +2454,13 @@
       "repairVersion": null
     },
     {
+      "id": "17MiN1cZQb0_tGal9KANKtdvFdgu3CSdQ",
+      "path": "Animations/TreadmillRunning.gltf.json",
+      "sizeBytes": 265727,
+      "sha256": "a3d5222bc9f389856d9dd7fc6d55753e411985848f20eed2ed6e1b1c71733d99",
+      "repairVersion": null
+    },
+    {
       "id": "1ZGj5L7CI6hmZd-CmQmgMRBFt2Tnlofbp",
       "path": "Animations/TreadmillRunning.jpg",
       "sizeBytes": 4643,
@@ -2090,10 +2496,24 @@
       "repairVersion": null
     },
     {
+      "id": "15ZCTgR8F15TmrP7QJTNspDsjZf-P89p5",
+      "path": "Animations/Victory.gltf.json",
+      "sizeBytes": 283289,
+      "sha256": "40a87e5437ada4a9fe0a557cbc6ec4a5ce9a3d951d3516aaefe010fede9869ac",
+      "repairVersion": null
+    },
+    {
       "id": "1H4K0GMCPYTn9n2wXhoYDpI41i26jXz_Y",
       "path": "Animations/Victory.jpg",
       "sizeBytes": 5109,
       "sha256": "b19bfbb6942e7b8f14586995217be3d73864c6c943c762690603ff8064260e3c",
+      "repairVersion": null
+    },
+    {
+      "id": "1l8Gim18WgCK9dm7xzYAiKPGubiqtadwM",
+      "path": "Animations/Victory1.gltf.json",
+      "sizeBytes": 175240,
+      "sha256": "13b964a2ce4838840ec7c4ed77e6e2c7d060d329e8c4a6f670528465ffced6aa",
       "repairVersion": null
     },
     {
@@ -2181,6 +2601,13 @@
       "repairVersion": null
     },
     {
+      "id": "18rgx8Yb0YjldFx_pwVuW3CDPlpJyIdSE",
+      "path": "Animations/animations.json",
+      "sizeBytes": 5634,
+      "sha256": "4105f689b5283a861314ffc2932ae15d37a444b0c0f8d5f5db940e5f9e03e1d7",
+      "repairVersion": null
+    },
+    {
       "id": "1pPmYmF8N5oI76H9t2Ob69MEMYgUcRmor",
       "path": "Animations/dead_bodies_sitting_lying_poses_mocap_pack_fbx.glb",
       "sizeBytes": 1792256,
@@ -2234,6 +2661,20 @@
       "path": "Animations/right_hook_v1.fbx",
       "sizeBytes": 12330112,
       "sha256": "23acfbf3ddf019a6f982f0af14f5f8ec762827fb6b254972ed97ffd26bd006ec",
+      "repairVersion": null
+    },
+    {
+      "id": "1Fdq5j7BFBJDGkhu6RZ8L7fis7uQW7XqB",
+      "path": "Animations/soccerkick.gltf.json",
+      "sizeBytes": 88071,
+      "sha256": "c397d12b46989a833a7ea4776949a8bb22c95b15468978d316056e458bebe0fb",
+      "repairVersion": null
+    },
+    {
+      "id": "1zR1MTEBBaUYC-ioa_we5qL0-D-qvLExj",
+      "path": "Animations/soccerkick.jpg",
+      "sizeBytes": 3920,
+      "sha256": "4b84f6183a20ba2a90ea5720d2fb125d6836d97da54eabd349cd105aa827b98c",
       "repairVersion": null
     },
     {
@@ -2580,6 +3021,20 @@
       "repairVersion": null
     },
     {
+      "id": "18aVebirja8Yz4c4RveWxDtiIArrEOkHA",
+      "path": "Environments/Nature/Trees/tree_black_alder_01_usd.jpg",
+      "sizeBytes": 31091,
+      "sha256": "97778abff57524934728545f12f171a16cf339ba1b93f1e140c465ab0b6aa565",
+      "repairVersion": null
+    },
+    {
+      "id": "1FE554bVNetsahr6wR07x2-JLYrDps9nh",
+      "path": "Environments/Nature/Trees/tree_black_alder_01_usd.zip",
+      "sizeBytes": 44759812,
+      "sha256": "0aa34303eccbd177265d1cbe2779e6a21d3c8928633c5b20e223af502582e506",
+      "repairVersion": null
+    },
+    {
       "id": "1U_pu1pf3UBKNhcisXg1HLDl7mVQ5op7A",
       "path": "Environments/Stadiums/Euro_Arena_Soccer_Stadium_Euro_2020.jpg",
       "sizeBytes": 16670,
@@ -2647,6 +3102,76 @@
       "path": "Packs/Soccer Game Pack.zip",
       "sizeBytes": 7502498,
       "sha256": "157bc5c15a271da39a83dc39a8975212532e858e1b7bd81bc39e3c6fa5d6c3ba",
+      "repairVersion": null
+    },
+    {
+      "id": "1O7-MLGGYyh_fj6_mf2DyIMxFWuOEeFXc",
+      "path": "Props/Sports/Balls/AS_Free_Model_Balls.jpg",
+      "sizeBytes": 18824,
+      "sha256": "e00fa6ac762f1a19d56b89e8bc71b5491b472265c9d510633ff2131101763dc6",
+      "repairVersion": null
+    },
+    {
+      "id": "1shAeESaWsHNyUR5XnXux3_WGpZgbB-2h",
+      "path": "Props/Sports/Balls/AS_Free_Model_Balls.rar",
+      "sizeBytes": 48721754,
+      "sha256": "4ce507eb38a2fbb284c55cd49037f6fb62f6cc8e8f5763c5222aeaf714a0a3e0",
+      "repairVersion": null
+    },
+    {
+      "id": "16qPNyeejrYkyS2sIt3S207iZYuMa9T7E",
+      "path": "Props/Sports/Balls/Ball+Euro+CUP+2020.jpg",
+      "sizeBytes": 16546,
+      "sha256": "dfdd60b2cbd83daa788af28e913a193a1b5bb57a171e5b29a5863e65b0b5508e",
+      "repairVersion": null
+    },
+    {
+      "id": "1dIOLjcGrlrbsQ0IQ_sxoxn3WARsGakSU",
+      "path": "Props/Sports/Balls/Ball+Euro+CUP+2020.rar",
+      "sizeBytes": 90244608,
+      "sha256": "c647b2c5d2881591dc6ebcfac4ddf5d985bbca1c5ec27de0e6ef8d830960a226",
+      "repairVersion": null
+    },
+    {
+      "id": "1VNSeDrRr2FNDQ2CzgP2Ex_ZfSv6avQA6",
+      "path": "Props/Sports/Balls/laliga-puma-ball.jpg",
+      "sizeBytes": 14929,
+      "sha256": "438019bb64cd8ba80b465fa130094760e5bdfbb1eb18b2738ac7e37b3c58b876",
+      "repairVersion": null
+    },
+    {
+      "id": "1kdmGSUeht9-aD7KgMKD0eUAWtZSRU36G",
+      "path": "Props/Sports/Balls/laliga-puma-ball.zip",
+      "sizeBytes": 2552379,
+      "sha256": "502c7869005a8e8bcd92325270dc47fbe82501a3d9d851df6c072413ebafbd46",
+      "repairVersion": null
+    },
+    {
+      "id": "1k6gBa1PIX67C9smba4z8DqtMLWXcvr6B",
+      "path": "Props/Sports/Balls/star_football.glb",
+      "sizeBytes": 557724,
+      "sha256": "9b464b819b9fdc7f3082016fa9a54a6776a94deb15dca8e604323cfa39f2053a",
+      "repairVersion": null
+    },
+    {
+      "id": "1p9goPEYbse3Acutd65pkUHfb9rmjgtaU",
+      "path": "Props/Sports/Balls/star_football.jpg",
+      "sizeBytes": 53786,
+      "sha256": "1fe02f7a9fc2cf67582b9f409572ee96236668ca79c849d22846d3be6d24ac0c",
+      "repairVersion": null
+    },
+    {
+      "id": "1WSMLgFMJNm5n-T9L05yRoxVeGE2t0vJB",
+      "path": "Props/Sports/Trophies/world-cup-trophy.jpg",
+      "sizeBytes": 12794,
+      "sha256": "6d7185d4e6826c856fa4b7068d913ef37fc250937f7061908abeb5a1becb9c5f",
+      "repairVersion": null
+    },
+    {
+      "id": "15vdG3_vu-8batiocgIbmKVnYVzlLGAyP",
+      "path": "Props/Sports/Trophies/world-cup-trophy.zip",
+      "sizeBytes": 15306489,
+      "sha256": "339ebd5866ddaedbf51d30ad359be9adef0393c58a38c77f61d03b88a820afb8",
       "repairVersion": null
     },
     {
@@ -2878,6 +3403,41 @@
       "path": "Vehicles/Cars/Mondeo_PACK.rar",
       "sizeBytes": 38994407,
       "sha256": "51613f6aa0de35f059a67cc5a54ad84513856b1530f1d7d996828b66808f5bad",
+      "repairVersion": null
+    },
+    {
+      "id": "1LeeDzEcga-mZre3S2YwJXNwFuYBeTQsq",
+      "path": "Vehicles/Cars/Police/Ford_F150_Raptor_Police__2026_UPDATE.usdz",
+      "sizeBytes": 22076389,
+      "sha256": "519dc86f36d23d735148ed80dd9bf4c2afbead7d3309308681f31d27deb37eb3",
+      "repairVersion": null
+    },
+    {
+      "id": "1RtslN3VtWpq66wJ_QBRzMR0jExdWTRMG",
+      "path": "Vehicles/Cars/Police/Hummer_H3_Police.usdz",
+      "sizeBytes": 3679186,
+      "sha256": "6108f11c6b6b7a04b49930d1b08be3aeda9bef3445bc1a2f5bd1a12c9bd2d93d",
+      "repairVersion": null
+    },
+    {
+      "id": "1Fhjue27XtE3df0d7UAGjeZw3sGntiA0S",
+      "path": "Vehicles/Cars/Police/Mitsubishi_Lancer_Evolution_Police_Detroit.usdz",
+      "sizeBytes": 4578011,
+      "sha256": "dda2b2c7aa0888cbb33f1fadbe969e72bb0de067439816881419e88db9d76bf7",
+      "repairVersion": null
+    },
+    {
+      "id": "15JtAmeid0pOFEhvF30cHNNXwYkwEXgHK",
+      "path": "Vehicles/Cars/Police/Police_Car.usdz",
+      "sizeBytes": 539038,
+      "sha256": "c7c47300fb77339db1282fd1dd6fefee69c039908833f37dd616a0974235e0a5",
+      "repairVersion": null
+    },
+    {
+      "id": "11_QXe5jhYdbbreDfzOEiJPALtt0-cU_o",
+      "path": "Vehicles/Cars/Police/calgary-police-ford-explorer.zip",
+      "sizeBytes": 7775950,
+      "sha256": "9335788751991bb63f599311007c27e2e2d0b58a3ba74f5e9de5702d0a33d1db",
       "repairVersion": null
     },
     {
@@ -3319,6 +3879,146 @@
       "path": "Vehicles/Scooters/trotineta.jpg",
       "sizeBytes": 27229,
       "sha256": "2901232375069f48d3f85dd1fb9e612472a6fc60c9e4827b27a4b76ba912dad7",
+      "repairVersion": null
+    },
+    {
+      "id": "1jWyMxkOwxaj1BY9F2puuD_7urFfoTBaC",
+      "path": "Vehicles/Watercraft/Boats/Boat.fbx",
+      "sizeBytes": 168064,
+      "sha256": "f08cef55fe1543e53d499068d54bf4d9f5b100d8887b17c36c98859c3d09a0ba",
+      "repairVersion": null
+    },
+    {
+      "id": "1iSfMuXLx3yRIe0EAXlXxLmh1fD6hX8Ld",
+      "path": "Vehicles/Watercraft/Boats/Boat.jpg",
+      "sizeBytes": 20908,
+      "sha256": "eec1659cc544fd5ef7fb026e37df0cd6e2d633a2ccea3682bcbd1b5df67fd2d2",
+      "repairVersion": null
+    },
+    {
+      "id": "1SPSHQh3juKcerVGkKjt1AJJ9QPrvENNT",
+      "path": "Vehicles/Watercraft/Boats/Renderings(220).jpg",
+      "sizeBytes": 73118,
+      "sha256": "58252b36d5de93b56d8bf7b0de4948541ea9ac3a3ecabcf5f675fae0d70ef51e",
+      "repairVersion": null
+    },
+    {
+      "id": "1n-MwSaqSyIz04SkxrSy8duMCuhYYE5GL",
+      "path": "Vehicles/Watercraft/Boats/Renderings(220).zip",
+      "sizeBytes": 11006949,
+      "sha256": "c99fea7d63c23d898254869d3a5b2b74581cbfe809e1cc90a4e22781ec29b1ab",
+      "repairVersion": null
+    },
+    {
+      "id": "1Obtay20ITGDx50ZSZy16GV6NG3-FyBjO",
+      "path": "Vehicles/Watercraft/Boats/Superyacht (1).fbx",
+      "sizeBytes": 2927196,
+      "sha256": "00f74c8a2cff1384b5412963c303116d2e79ad805663416e4a07d849fa347bb2",
+      "repairVersion": null
+    },
+    {
+      "id": "1GjeqzUT6r3V8xqqwzeAR_Z8QaqbGaE29",
+      "path": "Vehicles/Watercraft/Boats/Superyacht (1).jpg",
+      "sizeBytes": 25641,
+      "sha256": "b97fa5d181afd36a110cab04e07f705690cfc56bc6a43e93eae7608fcc9c70b5",
+      "repairVersion": null
+    },
+    {
+      "id": "19iscfR0dbcqQ5LaKpXse0SQw53wQZcaa",
+      "path": "Vehicles/Watercraft/Boats/Superyacht.fbx",
+      "sizeBytes": 2927196,
+      "sha256": "00f74c8a2cff1384b5412963c303116d2e79ad805663416e4a07d849fa347bb2",
+      "repairVersion": null
+    },
+    {
+      "id": "1_VbSwm9amfA4NIulWxqDULAU8UxKPsDi",
+      "path": "Vehicles/Watercraft/Boats/Superyacht.jpg",
+      "sizeBytes": 25641,
+      "sha256": "a7d8f99a7a7d298e61a0c3741e0dfcc34b0b525c878858227cf5c67f4481ffca",
+      "repairVersion": null
+    },
+    {
+      "id": "1Wd0W4gt-DryhH1e6bfbnnwfxtzK4qJ-9",
+      "path": "Vehicles/Watercraft/Boats/bateau_RIVA_boat.jpg",
+      "sizeBytes": 27716,
+      "sha256": "c32a8df69e9ea299c796a588f4dc6e2cfb3fafb08687250c0a3f4c9b8e68e12c",
+      "repairVersion": null
+    },
+    {
+      "id": "1M5ciQXvTSwAiyJ9UMdtvHoo_CyVb2uIS",
+      "path": "Vehicles/Watercraft/Boats/bateau_RIVA_boat.usdz",
+      "sizeBytes": 10505147,
+      "sha256": "a3198135c507d181e4f373dde3d4dfcb69d879aeceebb6ad18177c40bb55e982",
+      "repairVersion": null
+    },
+    {
+      "id": "1AcmVWD_MBJXcGOHyYVC0EUbUHt8QdjgX",
+      "path": "Vehicles/Watercraft/Boats/speedboat-n1.jpg",
+      "sizeBytes": 25342,
+      "sha256": "e3c7df15d3a6e490bfd087181f25f39009b8c1193ca7a6162a9d8ec927aaa27e",
+      "repairVersion": null
+    },
+    {
+      "id": "1hkry7HvSu5U0mIzEfntuN41uPJi2VnIA",
+      "path": "Vehicles/Watercraft/Boats/speedboat-n1.zip",
+      "sizeBytes": 1915523,
+      "sha256": "aaddb9265bbc3b80abf76d2b083366ea9ae1b8445a6f7771e4770d16826e79bd",
+      "repairVersion": null
+    },
+    {
+      "id": "1hlCGAj7MvnRxGHWJVuoFcORXRYeDDOjB",
+      "path": "Vehicles/Watercraft/Boats/speedboat-n2.jpg",
+      "sizeBytes": 21530,
+      "sha256": "521fbcdfe8d53ec22ad7dcd65ef0e4553f11ed9e125cbfe5dfc328a36a317ba9",
+      "repairVersion": null
+    },
+    {
+      "id": "1sG9hFGkITH2UXxImDKujL3SlF2f80Ofl",
+      "path": "Vehicles/Watercraft/Boats/speedboat-n2.zip",
+      "sizeBytes": 2686385,
+      "sha256": "9d3010c725f6cd4da2987f70bd74774ad58957ba20888daab3b8ff43599a25b5",
+      "repairVersion": null
+    },
+    {
+      "id": "1M2uv7lXECLiDmCOtZ92scRDBrUDa_7R2",
+      "path": "Vehicles/Watercraft/Boats/yatch.fbx",
+      "sizeBytes": 4416992,
+      "sha256": "f52190cec725a60cf51c7950351af80db60012cfef8e8a33934ce928abc88e11",
+      "repairVersion": null
+    },
+    {
+      "id": "1UUrq2v8oqevgsRSLeyMI4Khihk2KtDQv",
+      "path": "Vehicles/Watercraft/Boats/yatch.jpg",
+      "sizeBytes": 23295,
+      "sha256": "9d704b5c0e2a026ebc4a869009e4ef3e87e5d0d3c732f65c7be62e01c80017e5",
+      "repairVersion": null
+    },
+    {
+      "id": "1pEtFcK37XvJEdOGz8-C5XiHzzh1l-wTg",
+      "path": "Vehicles/Watercraft/Submarines/Submarine.jpg",
+      "sizeBytes": 15842,
+      "sha256": "ebad017e93ca45e68171b268bea616909031fd0807bda80cf2f9becfcafed574",
+      "repairVersion": null
+    },
+    {
+      "id": "1gNnM6bsm97Z7CXtfrd6qd3oTV1rF1_JB",
+      "path": "Vehicles/Watercraft/Submarines/Submarine.usdz",
+      "sizeBytes": 4053717,
+      "sha256": "1181c5cd3248c79dd2be175c007e47e21e2f4fe5c184d5b6453a28193e21f35e",
+      "repairVersion": null
+    },
+    {
+      "id": "13UWEDgcpV5ZTzZE7zQek8HGWQt3H1-Yx",
+      "path": "Vehicles/Watercraft/Submarines/cgt_personal_submersible_003.jpg",
+      "sizeBytes": 47895,
+      "sha256": "cbeaa6ef19a95968fe7b4095687ca90a8f3135bd37024cfc4c16ada287372727",
+      "repairVersion": null
+    },
+    {
+      "id": "1d6UEGC65g3ezqPc7k7U8b29aZADRYiWI",
+      "path": "Vehicles/Watercraft/Submarines/cgt_personal_submersible_003.usdz",
+      "sizeBytes": 13737833,
+      "sha256": "bc618f81bc8274ac167731eef71bfb430c99c4918e391fb181c7880156a30667",
       "repairVersion": null
     },
     {

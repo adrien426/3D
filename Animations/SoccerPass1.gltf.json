@@ -1,0 +1,2811 @@
+{
+  "accessors": [
+    {
+      "bufferView": 0,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "SCALAR",
+      "max": [
+        1.58333337306976
+      ],
+      "min": [
+        0.0
+      ]
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 7,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 8,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 9,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 10,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 11,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 12,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 13,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 14,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 15,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 16,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 17,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 18,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 19,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 20,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 21,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 22,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 23,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 24,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 25,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 26,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 27,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 28,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 29,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 30,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 31,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 32,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 33,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 34,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 35,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 36,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 37,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 38,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 39,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 40,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 41,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 42,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 43,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 44,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 45,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 46,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 47,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 48,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 49,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 50,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 51,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 52,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 53,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 39,
+      "type": "VEC4"
+    }
+  ],
+  "animations": [
+    {
+      "name": "mixamo.com",
+      "channels": [
+        {
+          "sampler": 0,
+          "target": {
+            "node": 1,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 1,
+          "target": {
+            "node": 1,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 2,
+          "target": {
+            "node": 2,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 3,
+          "target": {
+            "node": 3,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 4,
+          "target": {
+            "node": 4,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 5,
+          "target": {
+            "node": 5,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 6,
+          "target": {
+            "node": 6,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 7,
+          "target": {
+            "node": 8,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 8,
+          "target": {
+            "node": 9,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 9,
+          "target": {
+            "node": 10,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 10,
+          "target": {
+            "node": 11,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 11,
+          "target": {
+            "node": 12,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 12,
+          "target": {
+            "node": 13,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 13,
+          "target": {
+            "node": 14,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 14,
+          "target": {
+            "node": 16,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 15,
+          "target": {
+            "node": 17,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 16,
+          "target": {
+            "node": 18,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 17,
+          "target": {
+            "node": 20,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 18,
+          "target": {
+            "node": 21,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 19,
+          "target": {
+            "node": 22,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 20,
+          "target": {
+            "node": 24,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 21,
+          "target": {
+            "node": 25,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 22,
+          "target": {
+            "node": 26,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 23,
+          "target": {
+            "node": 28,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 24,
+          "target": {
+            "node": 29,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 25,
+          "target": {
+            "node": 30,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 26,
+          "target": {
+            "node": 32,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 27,
+          "target": {
+            "node": 33,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 28,
+          "target": {
+            "node": 34,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 29,
+          "target": {
+            "node": 35,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 30,
+          "target": {
+            "node": 36,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 31,
+          "target": {
+            "node": 37,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 32,
+          "target": {
+            "node": 38,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 33,
+          "target": {
+            "node": 40,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 34,
+          "target": {
+            "node": 41,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 35,
+          "target": {
+            "node": 42,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 36,
+          "target": {
+            "node": 44,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 37,
+          "target": {
+            "node": 45,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 38,
+          "target": {
+            "node": 46,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 39,
+          "target": {
+            "node": 48,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 40,
+          "target": {
+            "node": 49,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 41,
+          "target": {
+            "node": 50,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 42,
+          "target": {
+            "node": 52,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 43,
+          "target": {
+            "node": 53,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 44,
+          "target": {
+            "node": 54,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 45,
+          "target": {
+            "node": 56,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 46,
+          "target": {
+            "node": 57,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 47,
+          "target": {
+            "node": 58,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 48,
+          "target": {
+            "node": 59,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 49,
+          "target": {
+            "node": 61,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 50,
+          "target": {
+            "node": 62,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 51,
+          "target": {
+            "node": 63,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 52,
+          "target": {
+            "node": 64,
+            "path": "rotation"
+          }
+        }
+      ],
+      "samplers": [
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 1
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 2
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 3
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 4
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 5
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 6
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 7
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 8
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 9
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 10
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 11
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 12
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 13
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 14
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 15
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 16
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 17
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 18
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 19
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 20
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 21
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 22
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 23
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 24
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 25
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 26
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 27
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 28
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 29
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 30
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 31
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 32
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 33
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 34
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 35
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 36
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 37
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 38
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 39
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 40
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 41
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 42
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 43
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 44
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 45
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 46
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 47
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 48
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 49
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 50
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 51
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 52
+        },
+        {
+          "input": 0,
+          "interpolation": "LINEAR",
+          "output": 53
+        }
+      ]
+    }
+  ],
+  "asset": {
+    "generator": "FBX2glTF v0.9.7",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 156
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 156,
+      "byteLength": 468
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 624,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1248,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1872,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2496,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3120,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3744,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4368,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4992,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5616,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6240,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6864,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7488,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8112,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8736,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9360,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9984,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10608,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11232,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11856,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12480,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13104,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13728,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14352,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14976,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 15600,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 16224,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 16848,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 17472,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18096,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18720,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19344,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19968,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20592,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21216,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21840,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22464,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23088,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23712,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24336,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24960,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 25584,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 26208,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 26832,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 27456,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 28080,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 28704,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 29328,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 29952,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 30576,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 31200,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 31824,
+      "byteLength": 624
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32448,
+      "byteLength": 624
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "data:application/octet-stream;base64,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",
+      "byteLength": 33072
+    }
+  ],
+  "nodes": [
+    {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        1
+      ],
+      "name": "RootNode"
+    },
+    {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.930147230625153,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        2,
+        56,
+        61
+      ],
+      "name": "mixamorig5:Hips"
+    },
+    {
+      "rotation": [
+        -0.0528326854109764,
+        -0.0,
+        0.0,
+        0.998603403568268
+      ],
+      "translation": [
+        0.0,
+        0.150527998805046,
+        0.0039879996329546
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        3
+      ],
+      "name": "mixamorig5:Spine"
+    },
+    {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.117495000362396,
+        0.0115699991583824
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        4
+      ],
+      "name": "mixamorig5:Spine1"
+    },
+    {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.136790990829468,
+        -0.0104379998520017
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        5,
+        8,
+        32
+      ],
+      "name": "mixamorig5:Spine2"
+    },
+    {
+      "rotation": [
+        0.0528326854109764,
+        0.0,
+        0.0,
+        0.998603403568268
+      ],
+      "translation": [
+        0.0,
+        0.154316991567612,
+        -0.0157759990543127
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        6
+      ],
+      "name": "mixamorig5:Neck"
+    },
+    {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0603819973766804,
+        0.0139409992843866
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        7
+      ],
+      "name": "mixamorig5:Head"
+    },
+    {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.237707987427711,
+        0.054882001131773
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "name": "mixamorig5:HeadTop_End"
+    },
+    {
+      "rotation": [
+        -0.55817037820816,
+        -0.428936243057251,
+        0.576485335826874,
+        -0.414878487586975
+      ],
+      "translation": [
+        0.064752995967865,
+        0.1355289965868,
+        -0.0178269986063242
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        9
+      ],
+      "name": "mixamorig5:LeftShoulder"
+    },
+    {
+      "rotation": [
+        -0.145468011498451,
+        0.00507171172648668,
+        0.0157536081969738,
+        0.989224553108215
+      ],
+      "translation": [
+        0.0,
+        0.132966995239258,
+        2.84217087951293e-16
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        10
+      ],
+      "name": "mixamorig5:LeftArm"
+    },
+    {
+      "rotation": [
+        2.22071895267801e-16,
+        -0.00154520513024181,
+        3.40861340136947e-18,
+        0.999998807907104
+      ],
+      "translation": [
+        1.77635679969558e-17,
+        0.277218997478485,
+        2.84217087951293e-16
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        11
+      ],
+      "name": "mixamorig5:LeftForeArm"
+    },
+    {
+      "rotation": [
+        0.00682203890755773,
+        0.0391996689140797,
+        -0.0466069094836712,
+        0.998120546340942
+      ],
+      "translation": [
+        1.77635679969558e-17,
+        0.212558001279831,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "name": "mixamorig5:LeftHand"
+    },
+    {
+      "rotation": [
+        0.215949282050133,
+        0.074982576072216,
+        0.223645806312561,
+        0.947484076023102
+      ],
+      "translation": [
+        -0.0288759991526604,
+        0.037737999111414,
+        0.0119129996746778
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        13
+      ],
+      "name": "mixamorig5:LeftHandThumb1"
+    },
+    {
+      "rotation": [
+        0.000494151492603123,
+        -0.00641689309850335,
+        0.0567528605461121,
+        0.998367488384247
+      ],
+      "translation": [
+        -0.00522199971601367,
+        0.038842000067234,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        14
+      ],
+      "name": "mixamorig5:LeftHandThumb2"
+    },
+    {
+      "rotation": [
+        -0.000383860635338351,
+        -0.00441902875900269,
+        0.106516055762768,
+        0.994301080703735
+      ],
+      "translation": [
+        -0.000717999995686114,
+        0.0357670001685619,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        15
+      ],
+      "name": "mixamorig5:LeftHandThumb3"
+    },
+    {
+      "rotation": [
+        -2.08166817117217e-17,
+        1.38777878078145e-17,
+        2.77555756156289e-17,
+        1.0
+      ],
+      "translation": [
+        0.0059409998357296,
+        0.0303399991244078,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "name": "mixamorig5:LeftHandThumb4"
+    },
+    {
+      "rotation": [
+        -0.00863162986934185,
+        -0.000299197301501408,
+        0.0496594198048115,
+        0.99872887134552
+      ],
+      "translation": [
+        -0.0352320000529289,
+        0.112729996442795,
+        0.00153300003148615
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        17
+      ],
+      "name": "mixamorig5:LeftHandIndex1"
+    },
+    {
+      "rotation": [
+        4.81048232359171e-07,
+        0.000173922337125987,
+        -0.00394868804141879,
+        0.999992191791534
+      ],
+      "translation": [
+        0.000220999994780868,
+        0.0329129993915558,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        18
+      ],
+      "name": "mixamorig5:LeftHandIndex2"
+    },
+    {
+      "rotation": [
+        7.79261711159052e-07,
+        -0.000190477687283419,
+        -0.00290823890827596,
+        0.999995768070221
+      ],
+      "translation": [
+        -3.69999979739077e-05,
+        0.0312809981405735,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        19
+      ],
+      "name": "mixamorig5:LeftHandIndex3"
+    },
+    {
+      "rotation": [
+        1.35525271560688e-20,
+        -3.46944695195361e-18,
+        -1.30104260698261e-18,
+        1.0
+      ],
+      "translation": [
+        -0.000182999996468425,
+        0.0261450000107288,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "name": "mixamorig5:LeftHandIndex4"
+    },
+    {
+      "rotation": [
+        -0.00863668881356716,
+        -0.000184970660484396,
+        0.0488789156079292,
+        0.998767375946045
+      ],
+      "translation": [
+        -0.0108289998024702,
+        0.116545997560024,
+        -0.00202199979685247
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        21
+      ],
+      "name": "mixamorig5:LeftHandMiddle1"
+    },
+    {
+      "rotation": [
+        6.9903975941088e-08,
+        7.91098573245108e-05,
+        -0.00427005346864462,
+        0.999990880489349
+      ],
+      "translation": [
+        0.000177999987499788,
+        0.034537997096777,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        22
+      ],
+      "name": "mixamorig5:LeftHandMiddle2"
+    },
+    {
+      "rotation": [
+        -8.43243412873562e-08,
+        2.93137618427863e-05,
+        0.000509830308146775,
+        0.99999988079071
+      ],
+      "translation": [
+        -0.000111999994260259,
+        0.0330730006098747,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        23
+      ],
+      "name": "mixamorig5:LeftHandMiddle3"
+    },
+    {
+      "rotation": [
+        3.3881317890172e-21,
+        -7.3468396926393e-40,
+        -2.16840434497101e-19,
+        1.0
+      ],
+      "translation": [
+        -6.6000000515487e-05,
+        0.0278859995305538,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "name": "mixamorig5:LeftHandMiddle4"
+    },
+    {
+      "rotation": [
+        -0.0083237998187542,
+        -0.00691326148808002,
+        0.0461599193513393,
+        0.998875439167023
+      ],
+      "translation": [
+        0.0122479991987348,
+        0.114762999117374,
+        -0.00259599997662008
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        25
+      ],
+      "name": "mixamorig5:LeftHandRing1"
+    },
+    {
+      "rotation": [
+        2.60686672248767e-08,
+        -2.19450830627466e-05,
+        -0.000783277966547757,
+        0.999999701976776
+      ],
+      "translation": [
+        -1.20000004244503e-05,
+        0.0296569988131523,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        26
+      ],
+      "name": "mixamorig5:LeftHandRing2"
+    },
+    {
+      "rotation": [
+        -9.10172204271475e-09,
+        -2.27043601626065e-05,
+        0.00237205997109413,
+        0.999997198581696
+      ],
+      "translation": [
+        -5.49999967915937e-05,
+        0.0279019996523857,
+        2.84217087951293e-16
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        27
+      ],
+      "name": "mixamorig5:LeftHandRing3"
+    },
+    {
+      "rotation": [
+        -1.35525271560688e-20,
+        -3.46944695195361e-18,
+        2.16840434497101e-19,
+        1.0
+      ],
+      "translation": [
+        6.69999935780652e-05,
+        0.0241619981825352,
+        2.84217087951293e-16
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "name": "mixamorig5:LeftHandRing4"
+    },
+    {
+      "rotation": [
+        -0.00840758346021175,
+        -0.00536592211574316,
+        0.0484841614961624,
+        0.998774170875549
+      ],
+      "translation": [
+        0.0338129997253418,
+        0.10461699962616,
+        0.000114000002213288
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        29
+      ],
+      "name": "mixamorig5:LeftHandPinky1"
+    },
+    {
+      "rotation": [
+        6.75779929792952e-08,
+        6.87231222400442e-05,
+        -0.00329156522639096,
+        0.999994575977325
+      ],
+      "translation": [
+        0.000114999995275866,
+        0.0269009992480278,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        30
+      ],
+      "name": "mixamorig5:LeftHandPinky2"
+    },
+    {
+      "rotation": [
+        7.2868317602115e-08,
+        -2.65261296590324e-05,
+        -0.000438797695096582,
+        0.99999988079071
+      ],
+      "translation": [
+        -5.19999994139653e-05,
+        0.0225280001759529,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        31
+      ],
+      "name": "mixamorig5:LeftHandPinky3"
+    },
+    {
+      "rotation": [
+        -7.52316384526264e-37,
+        -3.46944695195361e-18,
+        -2.16840434497101e-19,
+        1.0
+      ],
+      "translation": [
+        -6.29999994998798e-05,
+        0.0197749994695187,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "name": "mixamorig5:LeftHandPinky4"
+    },
+    {
+      "rotation": [
+        0.558723092079163,
+        -0.428506880998611,
+        0.576029121875763,
+        0.415211826562881
+      ],
+      "translation": [
+        -0.064752995967865,
+        0.135516986250877,
+        -0.0177129991352558
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        33
+      ],
+      "name": "mixamorig5:RightShoulder"
+    },
+    {
+      "rotation": [
+        -0.14557521045208,
+        -0.005857914686203,
+        -0.0147337382659316,
+        0.989220142364502
+      ],
+      "translation": [
+        3.55271359939116e-17,
+        0.132966995239258,
+        -2.84217087951293e-16
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        34
+      ],
+      "name": "mixamorig5:RightArm"
+    },
+    {
+      "rotation": [
+        -3.46921666487108e-16,
+        0.00175808276981115,
+        -1.84255225908738e-17,
+        0.999998450279236
+      ],
+      "translation": [
+        0.0,
+        0.277287989854813,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        35
+      ],
+      "name": "mixamorig5:RightForeArm"
+    },
+    {
+      "rotation": [
+        0.00984083209186792,
+        -0.0436525791883469,
+        0.0427517704665661,
+        0.998083114624023
+      ],
+      "translation": [
+        0.0,
+        0.212616994976997,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        36,
+        40,
+        44,
+        48,
+        52
+      ],
+      "name": "mixamorig5:RightHand"
+    },
+    {
+      "rotation": [
+        0.210510194301605,
+        -0.0750392600893974,
+        -0.234857261180878,
+        0.945989787578583
+      ],
+      "translation": [
+        0.0291910003870726,
+        0.0371129997074604,
+        0.0126750003546476
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        37
+      ],
+      "name": "mixamorig5:RightHandThumb1"
+    },
+    {
+      "rotation": [
+        6.77958742016926e-05,
+        0.00221939384937286,
+        -0.0775962173938751,
+        0.996982395648956
+      ],
+      "translation": [
+        0.00422400003299117,
+        0.0388819985091686,
+        2.84217087951293e-16
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        38
+      ],
+      "name": "mixamorig5:RightHandThumb2"
+    },
+    {
+      "rotation": [
+        -4.32453707617242e-05,
+        0.000667961721774191,
+        -0.0175141878426075,
+        0.999846398830414
+      ],
+      "translation": [
+        -0.0016979998908937,
+        0.035996001213789,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        39
+      ],
+      "name": "mixamorig5:RightHandThumb3"
+    },
+    {
+      "rotation": [
+        3.46944695195361e-17,
+        -1.38777878078145e-17,
+        2.77555756156289e-17,
+        1.0
+      ],
+      "translation": [
+        -0.00252600014209747,
+        0.0306730009615421,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "name": "mixamorig5:RightHandThumb4"
+    },
+    {
+      "rotation": [
+        -0.0116770509630442,
+        0.000531276920810342,
+        -0.0439906790852547,
+        0.998963534832001
+      ],
+      "translation": [
+        0.0360419973731041,
+        0.113781996071339,
+        0.00132899999152869
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        41
+      ],
+      "name": "mixamorig5:RightHandIndex1"
+    },
+    {
+      "rotation": [
+        9.34616473102778e-09,
+        -2.4000557459658e-05,
+        0.00302055012434721,
+        0.999995410442352
+      ],
+      "translation": [
+        -0.000113000001874752,
+        0.0331379994750023,
+        -2.84217087951293e-16
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        42
+      ],
+      "name": "mixamorig5:RightHandIndex2"
+    },
+    {
+      "rotation": [
+        -5.2233566805171e-08,
+        -2.66831939370604e-05,
+        -0.000673596980050206,
+        0.999999761581421
+      ],
+      "translation": [
+        8.00000052549876e-05,
+        0.0304049979895353,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        43
+      ],
+      "name": "mixamorig5:RightHandIndex3"
+    },
+    {
+      "rotation": [
+        1.6940658945086e-21,
+        1.73472347597681e-18,
+        -2.93873587705572e-39,
+        1.0
+      ],
+      "translation": [
+        3.30000002577435e-05,
+        0.0257019996643066,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "name": "mixamorig5:RightHandIndex4"
+    },
+    {
+      "rotation": [
+        -0.0116761270910501,
+        0.000553243444301188,
+        -0.043576255440712,
+        0.998981714248657
+      ],
+      "translation": [
+        0.0097070001065731,
+        0.114459998905659,
+        -0.00268599973060191
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        45
+      ],
+      "name": "mixamorig5:RightHandMiddle1"
+    },
+    {
+      "rotation": [
+        9.39286763923519e-08,
+        8.97315258043818e-05,
+        0.00362663739360869,
+        0.999993443489075
+      ],
+      "translation": [
+        -9.10000017029233e-05,
+        0.0352729968726635,
+        2.84217087951293e-16
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        46
+      ],
+      "name": "mixamorig5:RightHandMiddle2"
+    },
+    {
+      "rotation": [
+        -1.20161885774905e-07,
+        -9.93413268588483e-05,
+        -0.00346382707357407,
+        0.999993979930878
+      ],
+      "translation": [
+        0.000156999987666495,
+        0.0335940010845661,
+        -2.84217087951293e-16
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        47
+      ],
+      "name": "mixamorig5:RightHandMiddle3"
+    },
+    {
+      "rotation": [
+        -3.3881317890172e-21,
+        -1.46936793852786e-39,
+        4.33680868994202e-19,
+        1.0
+      ],
+      "translation": [
+        -6.6000000515487e-05,
+        0.0292779989540577,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "name": "mixamorig5:RightHandMiddle4"
+    },
+    {
+      "rotation": [
+        -0.0114811444655061,
+        0.00518131721764803,
+        -0.0425807125866413,
+        0.999013602733612
+      ],
+      "translation": [
+        -0.0124670006334782,
+        0.11710199713707,
+        -0.00201199995353818
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        49
+      ],
+      "name": "mixamorig5:RightHandRing1"
+    },
+    {
+      "rotation": [
+        1.25698846886735e-08,
+        2.04102852876531e-05,
+        0.00109557481482625,
+        0.999999403953552
+      ],
+      "translation": [
+        -1.39999992825324e-05,
+        0.0291840005666018,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        50
+      ],
+      "name": "mixamorig5:RightHandRing2"
+    },
+    {
+      "rotation": [
+        -1.05805475492105e-09,
+        -7.29445673641749e-06,
+        -0.00156638538464904,
+        0.99999874830246
+      ],
+      "translation": [
+        4.60000010207295e-05,
+        0.0268779993057251,
+        -2.84217087951293e-16
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        51
+      ],
+      "name": "mixamorig5:RightHandRing3"
+    },
+    {
+      "rotation": [
+        6.7762635780344e-21,
+        -1.73472347597681e-18,
+        1.17549435082229e-38,
+        1.0
+      ],
+      "translation": [
+        -3.19999999192078e-05,
+        0.0225139986723661,
+        -2.84217087951293e-16
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "name": "mixamorig5:RightHandRing4"
+    },
+    {
+      "rotation": [
+        -0.0115751903504133,
+        0.00310603785328567,
+        -0.0450666174292564,
+        0.99891209602356
+      ],
+      "translation": [
+        -0.0332829989492893,
+        0.10274900496006,
+        0.000432999979238957
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        53
+      ],
+      "name": "mixamorig5:RightHandPinky1"
+    },
+    {
+      "rotation": [
+        2.77889000699361e-07,
+        -0.000149410800077021,
+        0.00364400818943977,
+        0.999993324279785
+      ],
+      "translation": [
+        -0.000146999998833053,
+        0.0267079994082451,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        54
+      ],
+      "name": "mixamorig5:RightHandPinky2"
+    },
+    {
+      "rotation": [
+        5.77378102661896e-07,
+        0.000166923520737328,
+        0.00167480413801968,
+        0.999998569488525
+      ],
+      "translation": [
+        4.19999960286077e-05,
+        0.0235409997403622,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        55
+      ],
+      "name": "mixamorig5:RightHandPinky3"
+    },
+    {
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "translation": [
+        0.000103999998827931,
+        0.0202580001205206,
+        2.84217087951293e-16
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "name": "mixamorig5:RightHandPinky4"
+    },
+    {
+      "rotation": [
+        -0.00205486034974456,
+        -0.0263396818190813,
+        0.99963504076004,
+        -0.00563742686063051
+      ],
+      "translation": [
+        0.0914409980177879,
+        -0.0526879951357841,
+        -0.00604499969631433
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        57
+      ],
+      "name": "mixamorig5:LeftUpLeg"
+    },
+    {
+      "rotation": [
+        -0.0167898572981358,
+        0.000261645764112473,
+        -0.0155794722959399,
+        0.999737620353699
+      ],
+      "translation": [
+        -0.00380899989977479,
+        0.35835599899292,
+        -0.00241600000299513
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        58
+      ],
+      "name": "mixamorig5:LeftLeg"
+    },
+    {
+      "rotation": [
+        0.527637243270874,
+        -0.0422449260950089,
+        0.0684503242373466,
+        0.845652937889099
+      ],
+      "translation": [
+        0.0,
+        0.401922971010208,
+        8.88178399847791e-18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        59
+      ],
+      "name": "mixamorig5:LeftFoot"
+    },
+    {
+      "rotation": [
+        0.28564864397049,
+        -0.0220567379146814,
+        0.00657630013301969,
+        0.958057999610901
+      ],
+      "translation": [
+        0.0,
+        0.163922995328903,
+        8.88178399847791e-18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        60
+      ],
+      "name": "mixamorig5:LeftToeBase"
+    },
+    {
+      "rotation": [
+        0.0,
+        4.33680868994202e-19,
+        0.0,
+        1.0
+      ],
+      "translation": [
+        -1.77635679969558e-17,
+        0.0671389997005463,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "name": "mixamorig5:LeftToe_End"
+    },
+    {
+      "rotation": [
+        0.00174256460741162,
+        -0.0223318748176098,
+        0.999733090400696,
+        0.00565429730340838
+      ],
+      "translation": [
+        -0.0914409980177879,
+        -0.0526879951357841,
+        -0.00981499999761581
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        62
+      ],
+      "name": "mixamorig5:RightUpLeg"
+    },
+    {
+      "rotation": [
+        -0.024615004658699,
+        -0.000384019134799019,
+        0.0155943920835853,
+        0.999575316905975
+      ],
+      "translation": [
+        0.00381199968978763,
+        0.358180999755859,
+        -0.00204900000244379
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        63
+      ],
+      "name": "mixamorig5:RightLeg"
+    },
+    {
+      "rotation": [
+        0.535714626312256,
+        0.0400418937206268,
+        -0.0678455084562302,
+        0.840716063976288
+      ],
+      "translation": [
+        -1.77635679969558e-17,
+        0.402197986841202,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        64
+      ],
+      "name": "mixamorig5:RightFoot"
+    },
+    {
+      "rotation": [
+        0.280470132827759,
+        0.0286887679249048,
+        -0.00838687270879745,
+        0.959397256374359
+      ],
+      "translation": [
+        1.77635679969558e-17,
+        0.16712199151516,
+        -3.55271359939116e-17
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "children": [
+        65
+      ],
+      "name": "mixamorig5:RightToeBase"
+    },
+    {
+      "rotation": [
+        0.0,
+        1.73472347597681e-18,
+        0.0,
+        1.0
+      ],
+      "translation": [
+        -1.77635679969558e-17,
+        0.0658899992704391,
+        4.44089199923895e-18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "name": "mixamorig5:RightToe_End"
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Root Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ]
+}
