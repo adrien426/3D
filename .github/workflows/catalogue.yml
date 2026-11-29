@@ -18,7 +18,7 @@ jobs:
   publish:
     if: github.event_name != 'pull_request_target' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
     permissions:
       contents: write
       pages: write
@@ -48,7 +48,7 @@ jobs:
         continue-on-error: true
         run: |
           git lfs install --local
-          python scripts/import_drive.py
+          python scripts/import_drive.py --checkpoint-every 100
       - name: Save imported files and report
         if: github.event_name != 'pull_request_target' && always() && steps.import.outcome != 'skipped'
         run: |
