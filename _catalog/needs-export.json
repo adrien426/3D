@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1OcLh8Spd6QRBaJ8IcaF_s6U39SUjJN8G",
+    "name": "haracter",
+    "path": "Characters/Unclassified/haracter.mb",
+    "reason": "Format natif Maya/Cinema 4D : aucun aperçu intégré exploitable ; export FBX/GLB requis."
+  },
+  {
+    "id": "1xgWXoXJcXkQ8uiNBgtpp81mzvfoMakry",
+    "name": "Simple Katana",
+    "path": "Weapons/Melee/Katanas/Simple Katana.mb",
+    "reason": "Format natif Maya/Cinema 4D : aucun aperçu intégré exploitable ; export FBX/GLB requis."
+  },
+  {
+    "id": "19x5ok9-2RD8lLfrTQSr0e5PHNbwsvBbH",
+    "name": "Ninja_Katana_2x",
+    "path": "Weapons/Melee/Katanas/Ninja_Katana_2x.c4d",
+    "reason": "Format natif Cinema 4D : la vignette intégrée montre un matériau, pas le modèle. Export FBX/GLB requis."
+  }
+]

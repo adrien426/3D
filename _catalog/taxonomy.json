@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "categories": {
+    "Accessoires": [
+      "Ballons",
+      "Mobilier urbain",
+      "Trophées"
+    ],
+    "Animations": [
+      "Armes",
+      "Arts martiaux",
+      "Football",
+      "Mouvements et actions"
+    ],
+    "Armes": [
+      "Armes à feu",
+      "Battes",
+      "Couteaux",
+      "Katanas"
+    ],
+    "Environnements": [
+      "Arènes et rings",
+      "Intérieurs",
+      "Stades",
+      "Villes et villages",
+      "Végétation"
+    ],
+    "Packs": [
+      "Militaire",
+      "Packs de jeu"
+    ],
+    "Personnages": [
+      "Créatures",
+      "Femmes",
+      "Hommes",
+      "Packs de personnages",
+      "Robots",
+      "À classer"
+    ],
+    "Transports": [
+      "Avions",
+      "Bateaux",
+      "Hélicoptères",
+      "Jet-skis",
+      "Motos",
+      "Packs de véhicules",
+      "Sous-marins",
+      "Trottinettes",
+      "Voitures",
+      "Véhicules militaires",
+      "Vélos"
+    ]
+  },
+  "primaryKey": "Drive file ID",
+  "pathsRelativeTo": "3D",
+  "preservePackageDependencies": true
+}
