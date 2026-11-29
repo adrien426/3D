@@ -22,7 +22,7 @@ Dans **Settings → Pages → Build and deployment → Source**, sélectionner *
 2. Ajouter le modèle et ses dépendances dans la catégorie appropriée ; ajouter une image JPG/PNG/WebP avec le même nom de base. Utiliser Git LFS pour les formats définis dans `.gitattributes`.
 3. Ouvrir une pull request dans ce dépôt. Les contributions provenant de forks ne sont pas publiées automatiquement.
 4. Le workflow crée une URL de prévisualisation dans `pr-preview/pr-N/`. Elle apparaît dans le résumé du workflow et les déploiements de la PR.
-5. Vérifier le catalogue puis fusionner la PR dans `main` : la version principale est publiée et la prévisualisation est supprimée.
+5. Présenter le lien de prévisualisation à Adrien et attendre sa validation explicite avant toute fusion dans `main` : la version principale est ensuite publiée et la prévisualisation est supprimée.
 
 Le catalogue associe les nouveaux modèles à l'image de même nom et les indexe automatiquement. Les métadonnées détaillées, sources, licences et regroupements de formats restent éditables dans `catalogue-3d.json`. Les formats natifs sans aperçu sont signalés ; aucune image inventée n'est présentée comme un rendu du modèle.
 
@@ -41,3 +41,5 @@ Les scripts de construction sont pris dans `main`. Le workflow de prévisualisat
 Le site Pages contient les pages, les images et les métadonnées. Les liens de téléchargement des modèles pointent vers GitHub/LFS et conservent un lien vers leur source Drive. La somme du site principal et des prévisualisations doit rester sous 1 Go ; la construction s'arrête avant 900 Mo. Les usages Git LFS restent soumis au quota du compte GitHub.
 
 Cette importation est un instantané : ajouter un fichier dans Drive après le 29 novembre 2026 ne le synchronise pas automatiquement. Pour les prochaines mises à jour du catalogue, utiliser les branches et pull requests GitHub.
+
+Les imports Drive supplémentaires utilisent une branche `imports/<lot>` et un manifeste `_imports/<lot>/manifest.json`. Le workflow d’import vérifie les tailles et SHA-256, puis pousse les modèles avec Git LFS uniquement dans cette branche. Ouvrir la PR après cet import permet de prévisualiser aussi les nouveaux fichiers binaires. Les doublons identiques sont réutilisés et les aperçus de packs précisent les animations représentées.

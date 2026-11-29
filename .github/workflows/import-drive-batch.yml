@@ -1,0 +1,38 @@
+name: Import Drive batch into review branch
+
+on:
+  push:
+    branches: ['imports/**']
+    paths:
+      - '_imports/**/manifest.json'
+      - 'scripts/import_drive_batch.py'
+      - '.github/workflows/import-drive-batch.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: drive-batch-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: startsWith(github.ref, 'refs/heads/imports/')
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }}
+          lfs: false
+      - name: Install transfer client
+        run: python -m pip install 'gdown>=5.2,<6'
+      - name: Import the batch on its review branch
+        env:
+          IMPORT_BRANCH: ${{ github.ref_name }}
+        run: |
+          git lfs install --local
+          python scripts/import_drive_batch.py --manifest "_imports/${IMPORT_BRANCH#imports/}/manifest.json" --branch "$IMPORT_BRANCH"
