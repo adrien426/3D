@@ -15439,6 +15439,83 @@
           "sizeBytes": 72678
         }
       ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/granite_rock_pjer1_mid",
+      "name": "granite_rock_pjer1_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "granite_rock_pjer1_mid.zip",
+          "path": "Environments/Nature/Rocks/granite_rock_pjer1_mid.zip",
+          "sizeBytes": 13434285
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/granite_rock_pjer1_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/granite_rock_pjer1_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Rocher de granite Megascans (Quixel), qualité moyenne, environ 1,2 × 0,7 × 0,65 m : FBX et textures 2K (couleur, normale, rugosité, AO…).",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Granite_Rock_pjEr1_Mid.fbx",
+          "sizeBytes": 102960
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_AO.jpg",
+          "sizeBytes": 1291507
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 2357024
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_Bump.jpg",
+          "sizeBytes": 726521
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_Cavity.jpg",
+          "sizeBytes": 1272827
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_Fuzz.jpg",
+          "sizeBytes": 1286828
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_Gloss.jpg",
+          "sizeBytes": 449802
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_Normal.jpg",
+          "sizeBytes": 4866429
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_Roughness.jpg",
+          "sizeBytes": 559262
+        },
+        {
+          "path": "Granite_Rock_pjEr1_Mid_2K_Specular.jpg",
+          "sizeBytes": 491086
+        },
+        {
+          "path": "pjEr1.json",
+          "sizeBytes": 26388
+        }
+      ]
     }
   ],
   "folders": [
