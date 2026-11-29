@@ -52,6 +52,9 @@ def build(source, output, repository, revision, preview):
             asset['thumbnail'] = drive_paths[thumbnail_id[1]]
         asset['files'] = [f for f in asset['files'] if safe_file(source, f['path'])]
         if asset['files']:
+            parents = {str(pathlib.PurePosixPath(f['path']).parent) for f in asset['files']}
+            if len(parents) == 1:
+                asset['folder'] = parents.pop()
             assets.append(asset)
             known.update(f['path'] for f in asset['files'])
     image_map = {p.with_suffix('').as_posix(): p.as_posix() for p in source.rglob('*') if p.is_file() and not p.is_symlink() and p.suffix.lower() in IMAGES and p.relative_to(source).parts[0] in FAMILIES}
@@ -100,6 +103,8 @@ def build(source, output, repository, revision, preview):
     for path in source.rglob('*'):
         relative = path.relative_to(source)
         if not path.is_file() or path.is_symlink() or relative.parts[0].startswith(('.', '_')) or relative.parts[0] in {'scripts', 'docs'}:
+            continue
+        if path.name.lower().endswith('.gltf.json'):
             continue
         if path.suffix.lower() in IMAGES | {'.html', '.json'} and path.stat().st_size < 20_000_000:
             target = output / relative
