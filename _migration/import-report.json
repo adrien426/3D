@@ -1,7 +1,7 @@
 {
   "sourceFolder": "https://drive.google.com/drive/folders/19dPhVueicT1_x6pDKD75dzXYlbtsg268",
   "capturedAt": "2026-11-29",
-  "complete": false,
+  "complete": true,
   "files": [
     {
       "id": "1WUY5U18EW5vjsnSkRgmqsHWnKUeVJoyM",
@@ -239,6 +239,13 @@
       "path": "Animations/Climbing.jpg",
       "sizeBytes": 11800,
       "sha256": "2ab1c285bfaeb0ecc5a4e95d0fb0dc1fe6b8b7041ec77f951ff763b909184592",
+      "repairVersion": null
+    },
+    {
+      "id": "11_7cuc_I0-OWbvphQ2dnFrGFVxwmg_vf",
+      "path": "Animations/Course.fbx",
+      "sizeBytes": 356592,
+      "sha256": "2d7b18e857cfeefc621e065d2a4bc2a3230ce86c55ee64d2f597c00f4cf84898",
       "repairVersion": null
     },
     {
@@ -5884,11 +5891,5 @@
       "repairVersion": null
     }
   ],
-  "errors": [
-    {
-      "id": "11_7cuc_I0-OWbvphQ2dnFrGFVxwmg_vf",
-      "path": "Animations/Course.fbx",
-      "errorType": "FileURLRetrievalError"
-    }
-  ]
+  "errors": []
 }
