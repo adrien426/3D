@@ -16224,6 +16224,91 @@
         "gender": "Unknown",
         "source": "Non renseignée"
       }
+    },
+    {
+      "id": "path:Packs/Nature/nature_et_decor_pack",
+      "name": "nature_et_decor_pack",
+      "folder": "Packs/Nature",
+      "files": [
+        {
+          "name": "nature_et_decor_pack.zip",
+          "path": "Packs/Nature/nature_et_decor_pack.zip",
+          "sizeBytes": 236345134
+        }
+      ],
+      "thumbnail": "Packs/Nature/nature_et_decor_pack.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": true,
+        "sourceFile": "Packs/Nature/nature_et_decor_pack.zip",
+        "note": "Mosaïque des rendus des modèles du pack."
+      },
+      "description": "Pack complet des 13 modèles nature et décor, rangés dans Herbes, Rochers, Arbres et Maisons : herbes de toundra (basse et moyenne qualité), touffes d'herbe, 8 rochers et une falaise Megascans, un arbre feuillu et une maison de jardin en bois.",
+      "category": "Packs",
+      "subcategory": "Packs de jeu",
+      "gender": "Unknown",
+      "source": "Quixel Megascans et autres",
+      "classification": {
+        "family": "Packs",
+        "type": "Packs de jeu",
+        "gender": "Unknown",
+        "source": "Quixel Megascans et autres"
+      },
+      "packageContents": [
+        {
+          "path": "Nature_et_decor/Arbres/highpoly_tree_model.zip",
+          "sizeBytes": 25714556
+        },
+        {
+          "path": "Nature_et_decor/Herbes/tundra_grass_wk2oaeyqx_mid.zip",
+          "sizeBytes": 22489887
+        },
+        {
+          "path": "Nature_et_decor/Herbes/grass_clumps_rbdoo_raw.zip",
+          "sizeBytes": 31318197
+        },
+        {
+          "path": "Nature_et_decor/Herbes/tundra_grass_wk2oaeyqx_low.zip",
+          "sizeBytes": 7617095
+        },
+        {
+          "path": "Nature_et_decor/Rochers/mossy_rock_formation_plfhy_mid.zip",
+          "sizeBytes": 16109224
+        },
+        {
+          "path": "Nature_et_decor/Rochers/sharp_cliff_rcygn_mid.zip",
+          "sizeBytes": 15318193
+        },
+        {
+          "path": "Nature_et_decor/Rochers/granite_rock_pkeem_mid.zip",
+          "sizeBytes": 14461305
+        },
+        {
+          "path": "Nature_et_decor/Rochers/granite_rock_pjer1_mid.zip",
+          "sizeBytes": 13434285
+        },
+        {
+          "path": "Nature_et_decor/Rochers/cement_rubble_rkcty_mid.zip",
+          "sizeBytes": 18139802
+        },
+        {
+          "path": "Nature_et_decor/Rochers/canyon_sandstone_rocky_ground_uk5ocf2_mid.zip",
+          "sizeBytes": 16248962
+        },
+        {
+          "path": "Nature_et_decor/Rochers/desert_western_cluster_rock_medium_05_uldubik_mid.zip",
+          "sizeBytes": 15111145
+        },
+        {
+          "path": "Nature_et_decor/Rochers/nordic_forest_cluster_medium_xisgcic_mid.zip",
+          "sizeBytes": 18318523
+        },
+        {
+          "path": "Nature_et_decor/Maisons/realistic_wooden_cottage_garden_house_3d_model.fbx",
+          "sizeBytes": 22059920
+        }
+      ]
     }
   ],
   "folders": [
