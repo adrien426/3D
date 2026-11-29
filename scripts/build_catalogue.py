@@ -117,6 +117,7 @@ def build(source, output, repository, revision, preview):
     if images_replaced != 1 or data_replaced != 1:
         raise ValueError('Expected embedded catalogue and image JSON blocks')
     html = html.replace('Asset library / 15 novembre 2026', 'Asset library / GitHub')
+    html = html.replace('href="README.md"', f'href="https://github.com/{repository}#readme" target="_blank" rel="noopener"')
     marker = "const link=el('a','Ouvrir dans Drive');"
     replacement = "const gh=el('a','Télécharger depuis GitHub');if(f.downloadUrl){gh.href=f.downloadUrl;gh.target='_blank';gh.rel='noopener';li.append(gh,el('br'))}const link=el('a','Source Drive');"
     if marker in html:
