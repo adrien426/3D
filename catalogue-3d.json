@@ -15516,6 +15516,326 @@
           "sizeBytes": 26388
         }
       ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/desert_western_cluster_rock_medium_05_uldubik_mid",
+      "name": "desert_western_cluster_rock_medium_05_uldubik_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "desert_western_cluster_rock_medium_05_uldubik_mid.zip",
+          "path": "Environments/Nature/Rocks/desert_western_cluster_rock_medium_05_uldubik_mid.zip",
+          "sizeBytes": 15111145
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/desert_western_cluster_rock_medium_05_uldubik_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/desert_western_cluster_rock_medium_05_uldubik_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Amas de rochers de désert de l'Ouest américain (Megascans), qualité moyenne, environ 3 × 2,4 × 0,7 m : FBX et textures 2K.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid.fbx",
+          "sizeBytes": 268096
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_AO.jpg",
+          "sizeBytes": 1875473
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 1292647
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_Bump.jpg",
+          "sizeBytes": 1368917
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_Cavity.jpg",
+          "sizeBytes": 2099962
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_Gloss.jpg",
+          "sizeBytes": 486246
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_Normal.jpg",
+          "sizeBytes": 6139586
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_Roughness.jpg",
+          "sizeBytes": 468163
+        },
+        {
+          "path": "Desert_Western_Cluster_Rock_Medium_05_uldubik_Mid_2K_Specular.jpg",
+          "sizeBytes": 1077476
+        },
+        {
+          "path": "uldubik.json",
+          "sizeBytes": 30327
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/canyon_sandstone_rocky_ground_uk5ocf2_mid",
+      "name": "canyon_sandstone_rocky_ground_uk5ocf2_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "canyon_sandstone_rocky_ground_uk5ocf2_mid.zip",
+          "path": "Environments/Nature/Rocks/canyon_sandstone_rocky_ground_uk5ocf2_mid.zip",
+          "sizeBytes": 16248962
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/canyon_sandstone_rocky_ground_uk5ocf2_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/canyon_sandstone_rocky_ground_uk5ocf2_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Sol rocheux de canyon en grès (Megascans), qualité moyenne, environ 3,1 × 2,1 × 0,2 m : FBX et textures 2K.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid.fbx",
+          "sizeBytes": 176560
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_AO.jpg",
+          "sizeBytes": 1907772
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 1763160
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_Bump.jpg",
+          "sizeBytes": 1741522
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_Cavity.jpg",
+          "sizeBytes": 2083231
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_Gloss.jpg",
+          "sizeBytes": 602279
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_Normal.jpg",
+          "sizeBytes": 6274103
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_Roughness.jpg",
+          "sizeBytes": 576937
+        },
+        {
+          "path": "Canyon_Sandstone_Rocky_Ground_uk5ocf2_Mid_2K_Specular.jpg",
+          "sizeBytes": 1088686
+        },
+        {
+          "path": "uk5ocf2.json",
+          "sizeBytes": 30429
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Rocks/cement_rubble_rkcty_mid",
+      "name": "cement_rubble_rkcty_mid",
+      "folder": "Environments/Nature/Rocks",
+      "files": [
+        {
+          "name": "cement_rubble_rkcty_mid.zip",
+          "path": "Environments/Nature/Rocks/cement_rubble_rkcty_mid.zip",
+          "sizeBytes": 18139802
+        }
+      ],
+      "thumbnail": "Environments/Nature/Rocks/cement_rubble_rkcty_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Rocks/cement_rubble_rkcty_mid.zip",
+        "note": "Rendu du modèle avec les textures 2K fournies."
+      },
+      "description": "Tas de gravats de ciment (Megascans), qualité moyenne, environ 1,3 × 0,9 × 0,2 m : FBX et textures 2K.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Cement_Rubble_rkCty_Mid.fbx",
+          "sizeBytes": 887824
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_AO.jpg",
+          "sizeBytes": 2323723
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 2268360
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_Bump.jpg",
+          "sizeBytes": 1549054
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_Cavity.jpg",
+          "sizeBytes": 1720190
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_Gloss.jpg",
+          "sizeBytes": 810660
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_Normal.jpg",
+          "sizeBytes": 6927564
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_Roughness.jpg",
+          "sizeBytes": 768639
+        },
+        {
+          "path": "Cement_Rubble_rkCty_Mid_2K_Specular.jpg",
+          "sizeBytes": 854571
+        },
+        {
+          "path": "rkCty.json",
+          "sizeBytes": 24972
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Grass/grass_clumps_rbdoo_raw",
+      "name": "grass_clumps_rbdoo_raw",
+      "folder": "Environments/Nature/Grass",
+      "files": [
+        {
+          "name": "grass_clumps_rbdoo_raw.zip",
+          "path": "Environments/Nature/Grass/grass_clumps_rbdoo_raw.zip",
+          "sizeBytes": 31318197
+        }
+      ],
+      "thumbnail": "Environments/Nature/Grass/grass_clumps_rbdoo_raw.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Grass/grass_clumps_rbdoo_raw.zip",
+        "note": "Rendu des 3 variantes avec les textures 4K fournies."
+      },
+      "description": "Touffes d'herbe Megascans, 3 variantes A à C, qualité maximale (Raw) : FBX LOD0, textures 4K (couleur, normale, opacité…) et billboards.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_rbdoo_VarA_LOD0.fbx",
+          "sizeBytes": 5190848
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_rbdoo_VarB_LOD0.fbx",
+          "sizeBytes": 734576
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_rbdoo_VarC_LOD0.fbx",
+          "sizeBytes": 811552
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Cavity.jpg",
+          "sizeBytes": 995413
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_BaseColor.jpg",
+          "sizeBytes": 1354608
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Normal.jpg",
+          "sizeBytes": 1061420
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Specular.jpg",
+          "sizeBytes": 265618
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Opacity.jpg",
+          "sizeBytes": 784958
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Bump.jpg",
+          "sizeBytes": 734832
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Translucency.jpg",
+          "sizeBytes": 1388721
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Roughness.jpg",
+          "sizeBytes": 764038
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Displacement.jpg",
+          "sizeBytes": 456017
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Billboard_Opacity.jpg",
+          "sizeBytes": 2981249
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Billboard_Normal.jpg",
+          "sizeBytes": 9019245
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Billboard_Translucency.jpg",
+          "sizeBytes": 2130124
+        },
+        {
+          "path": "Grass_Clumps_rbdoo_Raw_4K_Billboard_BaseColor.jpg",
+          "sizeBytes": 2594163
+        },
+        {
+          "path": "rbdoo.json",
+          "sizeBytes": 43330
+        }
+      ]
     }
   ],
   "folders": [
