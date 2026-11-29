@@ -16193,6 +16193,37 @@
           "sizeBytes": 5512434
         }
       ]
+    },
+    {
+      "id": "path:Environments/Cities/realistic_wooden_cottage_garden_house_3d_model",
+      "name": "realistic_wooden_cottage_garden_house_3d_model",
+      "folder": "Environments/Cities",
+      "files": [
+        {
+          "name": "realistic_wooden_cottage_garden_house_3d_model.fbx",
+          "path": "Environments/Cities/realistic_wooden_cottage_garden_house_3d_model.fbx",
+          "sizeBytes": 22059920
+        }
+      ],
+      "thumbnail": "Environments/Cities/realistic_wooden_cottage_garden_house_3d_model.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Cities/realistic_wooden_cottage_garden_house_3d_model.fbx",
+        "note": "Rendu du modèle. Le FBX ne contient pas de textures : les matériaux restent neutres."
+      },
+      "description": "Maison de jardin en bois avec terrasse, porche et clôture, environ 17 × 13,7 × 6,4 m. FBX seul, sans textures (matériaux Roof, Rock, Fench…).",
+      "category": "Environnements",
+      "subcategory": "Villes et villages",
+      "gender": "Unknown",
+      "source": "Non renseignée",
+      "classification": {
+        "family": "Environments",
+        "type": "Villes et villages",
+        "gender": "Unknown",
+        "source": "Non renseignée"
+      }
     }
   ],
   "folders": [
