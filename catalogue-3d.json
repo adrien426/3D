@@ -14921,6 +14921,524 @@
         "gender": "Unknown",
         "source": "Non renseignée"
       }
+    },
+    {
+      "id": "path:Environments/Nature/Grass/tundra_grass_wk2oaeyqx_low",
+      "name": "tundra_grass_wk2oaeyqx_low",
+      "folder": "Environments/Nature/Grass",
+      "files": [
+        {
+          "name": "tundra_grass_wk2oaeyqx_low.zip",
+          "path": "Environments/Nature/Grass/tundra_grass_wk2oaeyqx_low.zip",
+          "sizeBytes": 7617095
+        }
+      ],
+      "thumbnail": "Environments/Nature/Grass/tundra_grass_wk2oaeyqx_low.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Grass/tundra_grass_wk2oaeyqx_low.zip",
+        "note": "Rendu des 9 variantes (LOD0) avec les textures 1K fournies."
+      },
+      "description": "Herbe de toundra Megascans (Quixel), 9 variantes A à I, qualité basse : FBX avec LOD, textures 1K (couleur, normale, opacité, rugosité…) et billboards.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarA_LOD0.fbx",
+          "sizeBytes": 66032
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarA_LOD1.fbx",
+          "sizeBytes": 57216
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarA_LOD2.fbx",
+          "sizeBytes": 47568
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarA_LOD3.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarB_LOD0.fbx",
+          "sizeBytes": 79824
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarB_LOD1.fbx",
+          "sizeBytes": 66656
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarB_LOD2.fbx",
+          "sizeBytes": 48928
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarB_LOD3.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarC_LOD0.fbx",
+          "sizeBytes": 86368
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarC_LOD1.fbx",
+          "sizeBytes": 71760
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarC_LOD2.fbx",
+          "sizeBytes": 45184
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarC_LOD3.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarD_LOD0.fbx",
+          "sizeBytes": 130960
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarD_LOD1.fbx",
+          "sizeBytes": 105776
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarD_LOD2.fbx",
+          "sizeBytes": 66704
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarD_LOD3.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarE_LOD0.fbx",
+          "sizeBytes": 116816
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarE_LOD1.fbx",
+          "sizeBytes": 93456
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarE_LOD2.fbx",
+          "sizeBytes": 62240
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarE_LOD3.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarF_LOD0.fbx",
+          "sizeBytes": 77248
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarF_LOD1.fbx",
+          "sizeBytes": 63264
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarF_LOD2.fbx",
+          "sizeBytes": 44016
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarF_LOD3.fbx",
+          "sizeBytes": 18704
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarG_LOD0.fbx",
+          "sizeBytes": 77168
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarG_LOD1.fbx",
+          "sizeBytes": 64224
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarG_LOD2.fbx",
+          "sizeBytes": 47184
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarG_LOD3.fbx",
+          "sizeBytes": 19104
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarH_LOD0.fbx",
+          "sizeBytes": 175424
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarH_LOD1.fbx",
+          "sizeBytes": 139008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarH_LOD2.fbx",
+          "sizeBytes": 84608
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarH_LOD3.fbx",
+          "sizeBytes": 19104
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarI_LOD0.fbx",
+          "sizeBytes": 155328
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarI_LOD1.fbx",
+          "sizeBytes": 121872
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarI_LOD2.fbx",
+          "sizeBytes": 77392
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_wk2oaeyqx_VarI_LOD3.fbx",
+          "sizeBytes": 18912
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Roughness.jpg",
+          "sizeBytes": 268063
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_AO.jpg",
+          "sizeBytes": 132192
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Displacement.jpg",
+          "sizeBytes": 243094
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_BaseColor.jpg",
+          "sizeBytes": 449805
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Bump.jpg",
+          "sizeBytes": 386191
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Gloss.jpg",
+          "sizeBytes": 268711
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Specular.jpg",
+          "sizeBytes": 85013
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Normal.jpg",
+          "sizeBytes": 465462
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Opacity.jpg",
+          "sizeBytes": 634393
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Translucency.jpg",
+          "sizeBytes": 424512
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Cavity.jpg",
+          "sizeBytes": 162891
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Billboard_Opacity.jpg",
+          "sizeBytes": 444555
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Billboard_Translucency.jpg",
+          "sizeBytes": 319826
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Billboard_BaseColor.jpg",
+          "sizeBytes": 341925
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Low_1K_Billboard_Normal.jpg",
+          "sizeBytes": 464476
+        },
+        {
+          "path": "wk2oaeyqx.json",
+          "sizeBytes": 72678
+        }
+      ]
+    },
+    {
+      "id": "path:Environments/Nature/Grass/tundra_grass_wk2oaeyqx_mid",
+      "name": "tundra_grass_wk2oaeyqx_mid",
+      "folder": "Environments/Nature/Grass",
+      "files": [
+        {
+          "name": "tundra_grass_wk2oaeyqx_mid.zip",
+          "path": "Environments/Nature/Grass/tundra_grass_wk2oaeyqx_mid.zip",
+          "sizeBytes": 22489887
+        }
+      ],
+      "thumbnail": "Environments/Nature/Grass/tundra_grass_wk2oaeyqx_mid.jpg",
+      "previewStatus": "available",
+      "thumbnailInfo": {
+        "kind": "model",
+        "representativeOnly": false,
+        "sourceFile": "Environments/Nature/Grass/tundra_grass_wk2oaeyqx_mid.zip",
+        "note": "Rendu des 9 variantes (LOD0) avec les textures 2K fournies."
+      },
+      "description": "Herbe de toundra Megascans (Quixel), 9 variantes A à I, qualité moyenne : FBX avec LOD, textures 2K (couleur, normale, opacité, rugosité…) et billboards.",
+      "category": "Environnements",
+      "subcategory": "Végétation",
+      "gender": "Unknown",
+      "source": "Quixel Megascans",
+      "classification": {
+        "family": "Environments",
+        "type": "Végétation",
+        "gender": "Unknown",
+        "source": "Quixel Megascans"
+      },
+      "packageContents": [
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarA_LOD0.fbx",
+          "sizeBytes": 198848
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarA_LOD1.fbx",
+          "sizeBytes": 87776
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarA_LOD2.fbx",
+          "sizeBytes": 57216
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarA_LOD3.fbx",
+          "sizeBytes": 47568
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarA_LOD4.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarB_LOD0.fbx",
+          "sizeBytes": 239936
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarB_LOD1.fbx",
+          "sizeBytes": 115664
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarB_LOD2.fbx",
+          "sizeBytes": 66656
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarB_LOD3.fbx",
+          "sizeBytes": 48928
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarB_LOD4.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarC_LOD0.fbx",
+          "sizeBytes": 176832
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarC_LOD1.fbx",
+          "sizeBytes": 106064
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarC_LOD2.fbx",
+          "sizeBytes": 71760
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarC_LOD3.fbx",
+          "sizeBytes": 45184
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarC_LOD4.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarD_LOD0.fbx",
+          "sizeBytes": 736080
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarD_LOD1.fbx",
+          "sizeBytes": 305872
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarD_LOD2.fbx",
+          "sizeBytes": 105776
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarD_LOD3.fbx",
+          "sizeBytes": 66704
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarD_LOD4.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarE_LOD0.fbx",
+          "sizeBytes": 635216
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarE_LOD1.fbx",
+          "sizeBytes": 274816
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarE_LOD2.fbx",
+          "sizeBytes": 93456
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarE_LOD3.fbx",
+          "sizeBytes": 62240
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarE_LOD4.fbx",
+          "sizeBytes": 19008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarF_LOD0.fbx",
+          "sizeBytes": 190960
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarF_LOD1.fbx",
+          "sizeBytes": 88128
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarF_LOD2.fbx",
+          "sizeBytes": 63264
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarF_LOD3.fbx",
+          "sizeBytes": 44016
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarF_LOD4.fbx",
+          "sizeBytes": 18704
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarG_LOD0.fbx",
+          "sizeBytes": 178800
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarG_LOD1.fbx",
+          "sizeBytes": 87952
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarG_LOD2.fbx",
+          "sizeBytes": 64224
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarG_LOD3.fbx",
+          "sizeBytes": 47184
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarG_LOD4.fbx",
+          "sizeBytes": 19104
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarH_LOD0.fbx",
+          "sizeBytes": 687968
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarH_LOD1.fbx",
+          "sizeBytes": 284832
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarH_LOD2.fbx",
+          "sizeBytes": 139008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarH_LOD3.fbx",
+          "sizeBytes": 84608
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarH_LOD4.fbx",
+          "sizeBytes": 19104
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarI_LOD0.fbx",
+          "sizeBytes": 597008
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarI_LOD1.fbx",
+          "sizeBytes": 257728
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarI_LOD2.fbx",
+          "sizeBytes": 121872
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarI_LOD3.fbx",
+          "sizeBytes": 77392
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_wk2oaeyqx_VarI_LOD4.fbx",
+          "sizeBytes": 18912
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Roughness.jpg",
+          "sizeBytes": 800017
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_AO.jpg",
+          "sizeBytes": 401300
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Displacement.jpg",
+          "sizeBytes": 726051
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_BaseColor.jpg",
+          "sizeBytes": 1307940
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Bump.jpg",
+          "sizeBytes": 1316902
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Gloss.jpg",
+          "sizeBytes": 802007
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Specular.jpg",
+          "sizeBytes": 305249
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Normal.jpg",
+          "sizeBytes": 1390694
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Opacity.jpg",
+          "sizeBytes": 1691859
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Translucency.jpg",
+          "sizeBytes": 1238570
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Cavity.jpg",
+          "sizeBytes": 559273
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Billboard_Opacity.jpg",
+          "sizeBytes": 1359479
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Billboard_Translucency.jpg",
+          "sizeBytes": 1079766
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Billboard_BaseColor.jpg",
+          "sizeBytes": 1145146
+        },
+        {
+          "path": "Tundra_Grass_wk2oaeyqx_Mid_2K_Billboard_Normal.jpg",
+          "sizeBytes": 1550462
+        },
+        {
+          "path": "wk2oaeyqx.json",
+          "sizeBytes": 72678
+        }
+      ]
     }
   ],
   "folders": [
