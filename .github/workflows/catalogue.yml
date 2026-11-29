@@ -1,0 +1,113 @@
+name: Catalogue and GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request_target:
+    types: [opened, synchronize, reopened, closed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalogue-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.event_name != 'pull_request_target' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+      deployments: write
+    environment:
+      name: github-pages
+      url: ${{ steps.address.outputs.url }}
+    env:
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      PR_HEAD: ${{ github.event.pull_request.head.sha }}
+      PR_ACTION: ${{ github.event.action }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 1
+          lfs: false
+      - name: Keep trusted build scripts outside PR source
+        run: cp -r scripts "$RUNNER_TEMP/catalogue-scripts"
+      - name: Install Drive importer
+        if: github.event_name != 'pull_request_target'
+        run: python -m pip install 'gdown>=5.2,<6'
+      - name: Import Drive files once
+        if: github.event_name != 'pull_request_target'
+        id: import
+        continue-on-error: true
+        run: |
+          git lfs install --local
+          python scripts/import_drive.py
+      - name: Save imported files and report
+        if: github.event_name != 'pull_request_target' && always() && steps.import.outcome != 'skipped'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          if ! git diff --cached --quiet; then
+            git commit -m 'Import Google Drive 3D collection with Git LFS'
+            git push origin HEAD:main
+          fi
+      - name: Require a complete transfer before publishing
+        if: github.event_name != 'pull_request_target'
+        run: python -c "import json; r=json.load(open('_migration/import-report.json')); assert r['complete'], 'Drive transfer incomplete; see import report and rerun this workflow'"
+      - name: Read PR files as data
+        if: github.event_name == 'pull_request_target' && github.event.action != 'closed'
+        env:
+          GIT_LFS_SKIP_SMUDGE: '1'
+        run: |
+          git fetch --depth=1 origin "$PR_HEAD"
+          git checkout --detach FETCH_HEAD
+      - name: Build catalogue
+        if: github.event.action != 'closed'
+        run: |
+          FLAGS=()
+          if [ -n "$PR_NUMBER" ]; then FLAGS+=(--preview); fi
+          python "$RUNNER_TEMP/catalogue-scripts/build_catalogue.py" --source "$GITHUB_WORKSPACE" --output "$RUNNER_TEMP/catalogue-site" --repository "$GITHUB_REPOSITORY" --revision "$(git rev-parse HEAD)" "${FLAGS[@]}"
+      - name: Restore trusted Git configuration
+        if: github.event_name == 'pull_request_target'
+        env:
+          GIT_LFS_SKIP_SMUDGE: '1'
+        run: git checkout --detach origin/main
+      - name: Prepare production and previews
+        run: |
+          FLAGS=()
+          if [ -n "$PR_NUMBER" ]; then FLAGS+=(--preview "$PR_NUMBER"); fi
+          if [ "$PR_ACTION" = closed ]; then FLAGS+=(--remove); fi
+          python "$RUNNER_TEMP/catalogue-scripts/prepare_pages.py" --site "$RUNNER_TEMP/catalogue-site" --output "$RUNNER_TEMP/published-pages" "${FLAGS[@]}"
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/published-pages
+      - name: Deploy Pages
+        id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Expose the correct review URL
+        id: address
+        env:
+          BASE_URL: ${{ steps.pages.outputs.base_url }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          URL="${BASE_URL%/}/"
+          if [ -n "$PR_NUMBER" ] && [ "$PR_ACTION" != closed ]; then URL="${URL}pr-preview/pr-${PR_NUMBER}/"; fi
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+          echo "### Catalogue" >> "$GITHUB_STEP_SUMMARY"
+          echo "[Ouvrir le catalogue]($URL)" >> "$GITHUB_STEP_SUMMARY"
+          if [ -n "$PR_NUMBER" ] && [ "$PR_ACTION" != closed ]; then
+            ID=$(gh api "repos/$GITHUB_REPOSITORY/deployments" -f ref="$PR_HEAD" -f environment="preview-pr-$PR_NUMBER" -F auto_merge=false -F required_contexts[] -F transient_environment=true -F production_environment=false --jq '.id')
+            gh api "repos/$GITHUB_REPOSITORY/deployments/$ID/statuses" -f state=success -f environment_url="$URL" -f description='Catalogue preview ready'
+          fi

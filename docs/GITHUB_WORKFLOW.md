@@ -1,0 +1,35 @@
+# Catalogue 3D sur GitHub
+
+## Première importation
+
+Le workflow **Catalogue and GitHub Pages** copie les 841 fichiers recensés le 29 novembre 2026 dans le dossier Drive 3D. Les chemins et catégories sont conservés. Le document Google natif est exporté en DOCX. Drive reste intact.
+
+Les binaires et archives sont suivis par Git LFS. Le rapport `_migration/import-report.json` donne pour chaque copie son chemin, sa taille et son SHA-256 calculé après téléchargement. La taille est contrôlée par rapport aux métadonnées Drive. Un échec conserve les fichiers déjà copiés ; relancer le workflow reprend les fichiers manquants. L'import utilise les fichiers Drive partagés accessibles sans connexion ; aucun jeton Drive n'est publié.
+
+Dans **Settings → Pages → Build and deployment → Source**, sélectionner **GitHub Actions**, puis relancer le workflow si la première publication s'est arrêtée à Configure Pages.
+
+## Ajouter ou modifier un modèle
+
+1. Créer une branche depuis `main`.
+2. Ajouter le modèle et ses dépendances dans la catégorie appropriée ; ajouter une image JPG/PNG/WebP avec le même nom de base. Utiliser Git LFS pour les formats définis dans `.gitattributes`.
+3. Ouvrir une pull request dans ce dépôt. Les contributions provenant de forks ne sont pas publiées automatiquement.
+4. Le workflow crée une URL de prévisualisation dans `pr-preview/pr-N/`. Elle apparaît dans le résumé du workflow et les déploiements de la PR.
+5. Vérifier le catalogue puis fusionner la PR dans `main` : la version principale est publiée et la prévisualisation est supprimée.
+
+Le catalogue associe les nouveaux modèles à l'image de même nom et les indexe automatiquement. Les métadonnées détaillées, sources, licences et regroupements de formats restent éditables dans `catalogue-3d.json`. Les formats natifs sans aperçu sont signalés ; aucune image inventée n'est présentée comme un rendu du modèle.
+
+Les scripts de construction sont pris dans `main`. Le workflow de prévisualisation lit les fichiers de la PR comme des données et n'exécute pas ses scripts. Les publications sont sérialisées afin de conserver le catalogue principal et les prévisualisations ouvertes.
+
+## Organisation
+
+- `Characters` : Male, Female, Robots, Creatures, Packs, Unclassified.
+- `Vehicles` : Cars, Motorcycles, Bicycles, Scooters, Military, Aircraft, Watercraft, Packs.
+- `Environments`, `Weapons`, `Props`, `Animations`, `Packs` : catégories existantes conservées.
+- `Inbox` : fichiers à classer.
+- `_catalog` : métadonnées, audits et sauvegardes Drive d'origine.
+- `_migration` : inventaire et rapport de transfert.
+- `gh-pages` : sortie générée ; ne pas la modifier manuellement.
+
+Le site Pages contient les pages, les images et les métadonnées. Les liens de téléchargement des modèles pointent vers GitHub/LFS et conservent un lien vers leur source Drive. La somme du site principal et des prévisualisations doit rester sous 1 Go ; la construction s'arrête avant 900 Mo. Les usages Git LFS restent soumis au quota du compte GitHub.
+
+Cette importation est un instantané : ajouter un fichier dans Drive après le 29 novembre 2026 ne le synchronise pas automatiquement. Pour les prochaines mises à jour du catalogue, utiliser les branches et pull requests GitHub.
