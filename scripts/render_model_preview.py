@@ -3,6 +3,7 @@ import argparse
 import json
 import math
 import pathlib
+import re
 import sys
 
 import bpy
@@ -67,13 +68,15 @@ def mannequin(rig):
         sphere(joints[name], scale * (.064 if name == 'head' else .025), mat)
 
 
-def import_model(path):
+def import_model(path, use_animation=True):
     if path.suffix.lower() == '.fbx':
-        bpy.ops.import_scene.fbx(filepath=str(path))
+        bpy.ops.import_scene.fbx(filepath=str(path), use_anim=use_animation)
     elif path.suffix.lower() in {'.glb', '.gltf'}:
         bpy.ops.import_scene.gltf(filepath=str(path))
     elif path.suffix.lower() == '.obj':
         bpy.ops.wm.obj_import(filepath=str(path))
+    elif path.suffix.lower() in {'.usd', '.usda', '.usdc', '.usdz'}:
+        bpy.ops.wm.usd_import(filepath=str(path))
     else:
         raise ValueError('Unsupported preview format: ' + path.suffix)
 
@@ -81,7 +84,7 @@ def import_model(path):
 def fix_textures(directory):
     bpy.ops.file.find_missing_files(directory=str(directory))
     images = [p for p in directory.rglob('*') if p.is_file() and p.suffix.lower() in {'.png','.jpg','.jpeg'}]
-    base = [p for p in images if 'basecolor' in p.stem.lower().replace('_','')]
+    base = [p for p in images if any(term in p.stem.lower().replace('_','') for term in ['basecolor', 'bcolor'])]
     if not base:
         base = [p for p in images if 'diffuse' in p.stem.lower() or 'albedo' in p.stem.lower()]
     missing = []
@@ -96,9 +99,14 @@ def fix_textures(directory):
         for node in textures:
             if node not in valid:
                 missing.append(pathlib.Path(node.image.filepath).name)
+                # Missing emission/roughness maps must not tint the preview pink.
+                for output in node.outputs:
+                    for link in list(output.links):
+                        links.remove(link)
         if valid:
             continue
-        if len(base) == 1:
+        has_uv = any(o.type == 'MESH' and o.data.uv_layers and mat.name in o.data.materials for o in bpy.context.scene.objects)
+        if len(base) == 1 and has_uv:
             def texture(path, noncolor=False):
                 node = nodes.new('ShaderNodeTexImage')
                 node.image = bpy.data.images.load(str(path), check_existing=True)
@@ -106,8 +114,8 @@ def fix_textures(directory):
                     node.image.colorspace_settings.name = 'Non-Color'
                 return node
             links.new(texture(base[0]).outputs['Color'], shader.inputs['Base Color'])
-            for term, socket in [('roughness','Roughness'),('metalness','Metallic'),('metallic','Metallic')]:
-                matches = [p for p in images if term in p.stem.lower()]
+            for terms, socket in [(['roughness','_rough'],'Roughness'),(['metalness','metallic','_matal'],'Metallic')]:
+                matches = [p for p in images if any(term in p.stem.lower() for term in terms)]
                 if len(matches) == 1:
                     links.new(texture(matches[0], True).outputs['Color'], shader.inputs[socket])
             packed = [p for p in images if 'orm' in p.stem.lower() and 'normal' not in p.stem.lower() or 'occlusionroughnessmetallic' in p.stem.lower()]
@@ -116,7 +124,7 @@ def fix_textures(directory):
                 links.new(texture(packed[0], True).outputs['Color'], separate.inputs['Color'])
                 links.new(separate.outputs['Green'], shader.inputs['Roughness'])
                 links.new(separate.outputs['Blue'], shader.inputs['Metallic'])
-            normal = [p for p in images if 'normal' in p.stem.lower()]
+            normal = [p for p in images if 'normal' in p.stem.lower() or '_norm' in p.stem.lower()]
             if len(normal) == 1:
                 normal_node = nodes.new('ShaderNodeNormalMap')
                 links.new(texture(normal[0], True).outputs['Color'], normal_node.inputs['Color'])
@@ -129,18 +137,74 @@ def fix_textures(directory):
     return sorted(set(missing))
 
 
+def import_usd_meshes(path):
+    """Read the source USD mesh bridge produced by prepare_usd_preview.py."""
+    data = json.loads(path.read_text())
+    materials = {}
+    for name, definition in data['materials'].items():
+        mat = material(name, definition.get('diffuseColor', [.5,.5,.5]), definition.get('metallic', 0))
+        shader = mat.node_tree.nodes.get('Principled BSDF')
+        shader.inputs['Roughness'].default_value = definition.get('roughness', .5)
+        shader.inputs['Alpha'].default_value = definition.get('opacity', 1)
+        for key, socket in [('diffuseColor','Base Color'),('metallic','Metallic'),('roughness','Roughness'),('opacity','Alpha'),('normal','Normal')]:
+            texture = definition.get(key + 'Texture')
+            if not texture or not pathlib.Path(texture['path']).is_file():
+                continue
+            node = mat.node_tree.nodes.new('ShaderNodeTexImage')
+            node.image = bpy.data.images.load(texture['path'], check_existing=True)
+            if key != 'diffuseColor':
+                node.image.colorspace_settings.name = 'Non-Color'
+            color = node.outputs['Color']
+            if key == 'normal':
+                normal = mat.node_tree.nodes.new('ShaderNodeNormalMap')
+                mat.node_tree.links.new(color, normal.inputs['Color'])
+                color = normal.outputs['Normal']
+            elif texture['channel'] in ['r','g','b']:
+                separate = mat.node_tree.nodes.new('ShaderNodeSeparateColor')
+                mat.node_tree.links.new(color, separate.inputs['Color'])
+                color = separate.outputs[{'r':'Red','g':'Green','b':'Blue'}[texture['channel']]]
+            mat.node_tree.links.new(color, shader.inputs[socket])
+        materials[name] = mat
+    for definition in data['meshes']:
+        mesh = bpy.data.meshes.new(definition['name'])
+        mesh.from_pydata(definition['vertices'], [], definition['faces'])
+        mesh.update()
+        obj = bpy.data.objects.new(definition['name'], mesh)
+        bpy.context.scene.collection.objects.link(obj)
+        if definition.get('material') in materials:
+            mesh.materials.append(materials[definition['material']])
+        if definition.get('uv'):
+            layer = mesh.uv_layers.new(name='st')
+            for i, loop in enumerate(mesh.loops):
+                index = loop.vertex_index if definition['uvInterpolation'] in ['vertex','varying'] else i
+                if index < len(definition['uv']):
+                    layer.data[i].uv = definition['uv'][index]
+        if definition.get('normals'):
+            normals = []
+            for i, loop in enumerate(mesh.loops):
+                index = loop.vertex_index if definition['normalsInterpolation'] in ['vertex','varying'] else i
+                normals.append(definition['normals'][index] if index < len(definition['normals']) else (0,0,0))
+            mesh.normals_split_custom_set(normals)
+
+
 def render(job):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     source = pathlib.Path(job['input'])
-    import_model(source)
+    if job.get('usdScene'):
+        import_usd_meshes(pathlib.Path(job['usdScene']))
+    else:
+        import_model(pathlib.Path(job.get('bindMesh', source)), use_animation=not job.get('bindMesh'))
     scene = bpy.context.scene
+    for obj in list(scene.objects):
+        if obj.name in job.get('excludeObjects', []):
+            bpy.data.objects.remove(obj, do_unlink=True)
     rigs = [o for o in scene.objects if o.type == 'ARMATURE']
     rig = rigs[0] if rigs else None
     action = rig.animation_data.action if rig and rig.animation_data else None
     limits = list(action.frame_range) if action else [1, 1]
     frame = round(limits[0] + (limits[1] - limits[0]) * job.get('fraction', .5))
     scene.frame_set(frame)
-    representation = 'provided-mesh'
+    representation = 'source-bind-mesh' if job.get('bindMesh') else 'provided-mesh'
     source_meshes = [o for o in scene.objects if o.type == 'MESH' and len(o.data.polygons)]
     if rig and source_meshes and all(o.name.startswith('Stickman') for o in source_meshes):
         for obj in source_meshes:
@@ -166,13 +230,18 @@ def render(job):
         if not [o for o in scene.objects if o.type == 'MESH' and len(o.data.polygons)]:
             mannequin(rig)
             representation = 'source-skeleton-mannequin'
+    for extra in job.get('extraInputs', []):
+        import_model(pathlib.Path(extra))
     missing = fix_textures(pathlib.Path(job.get('textureDirectory', source.parent)))
     bpy.context.view_layer.update()
     meshes = [o for o in scene.objects if o.type == 'MESH' and len(o.data.polygons) and not o.hide_render]
     if not meshes:
         raise ValueError('No renderable geometry')
     graph = bpy.context.evaluated_depsgraph_get()
-    points = [o.matrix_world @ Vector(corner) for o in meshes for corner in o.evaluated_get(graph).bound_box]
+    focused = [o for o in meshes if re.search(job['focusObjects'], o.name, re.I)] if job.get('focusObjects') else meshes
+    if not focused:
+        raise ValueError('No mesh matched the requested framing')
+    points = [o.matrix_world @ Vector(corner) for o in focused for corner in o.evaluated_get(graph).bound_box]
     minimum = Vector(tuple(min(p[i] for p in points) for i in range(3)))
     maximum = Vector(tuple(max(p[i] for p in points) for i in range(3)))
     factor = 2.4 / max(maximum - minimum)
@@ -187,7 +256,7 @@ def render(job):
     center = (minimum + maximum) / 2
     wrapper.location = (-center.x * factor, -center.y * factor, -minimum.z * factor + .04)
     bpy.context.view_layer.update()
-    points = [o.matrix_world @ Vector(c) for o in meshes for c in o.evaluated_get(graph).bound_box]
+    points = [o.matrix_world @ Vector(c) for o in focused for c in o.evaluated_get(graph).bound_box]
     minimum = Vector(tuple(min(p[i] for p in points) for i in range(3)))
     maximum = Vector(tuple(max(p[i] for p in points) for i in range(3)))
     center = (minimum + maximum) / 2
@@ -209,7 +278,7 @@ def render(job):
     camera.data.type = 'ORTHO'
     inverse = camera.rotation_euler.to_matrix().transposed()
     projected = [inverse @ (p - center) for p in points]
-    camera.data.ortho_scale = max(max(p[i] for p in projected) - min(p[i] for p in projected) for i in [0,1]) * 1.22
+    camera.data.ortho_scale = max(max(p[i] for p in projected) - min(p[i] for p in projected) for i in [0,1]) * job.get('padding', 1.22)
     scene.camera = camera
     scene.render.engine = 'CYCLES'
     scene.cycles.device = 'CPU'

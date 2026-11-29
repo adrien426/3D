@@ -43,3 +43,9 @@ Le site Pages contient les pages, les images et les métadonnées. Les liens de 
 Cette importation est un instantané : ajouter un fichier dans Drive après le 29 novembre 2026 ne le synchronise pas automatiquement. Pour les prochaines mises à jour du catalogue, utiliser les branches et pull requests GitHub.
 
 Les imports Drive supplémentaires utilisent une branche `imports/<lot>` et un manifeste `_imports/<lot>/manifest.json`. Le workflow d’import vérifie les tailles et SHA-256, puis pousse les modèles avec Git LFS uniquement dans cette branche. Ouvrir la PR après cet import permet de prévisualiser aussi les nouveaux fichiers binaires. Les doublons identiques sont réutilisés et les aperçus de packs précisent les animations représentées.
+
+### Publication après une fusion
+
+La fermeture d’une PR fusionnée ne crée plus un second déploiement concurrent : le push sur `main` publie la production et nettoie les previews des PR fermées. Une PR fermée sans fusion conserve son nettoyage habituel. Chaque tentative utilise un nom d’artefact Pages distinct, afin qu’une relance ne confonde pas deux artefacts du même run.
+
+Les aperçus USDZ peuvent être préparés avec `scripts/prepare_usd_preview.py` (Pixar `usd-core`) si Blender ne fournit pas l’import USD. Pour un FBX dont le skin ne s’importe pas correctement, `scripts/prepare_fbx_bind_preview.py` crée une copie temporaire du maillage en pose de référence. Les originaux restent intacts et le catalogue indique la représentation utilisée.
