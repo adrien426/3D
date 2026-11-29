@@ -12,13 +12,13 @@ permissions:
 
 concurrency:
   group: catalogue-pages
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[restart-import]') }}
 
 jobs:
   publish:
     if: github.event_name != 'pull_request_target' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
     permissions:
       contents: write
       pages: write
@@ -48,7 +48,7 @@ jobs:
         continue-on-error: true
         run: |
           git lfs install --local
-          python scripts/import_drive.py
+          python scripts/import_drive.py --checkpoint-every 100
       - name: Save imported files and report
         if: github.event_name != 'pull_request_target' && always() && steps.import.outcome != 'skipped'
         run: |
@@ -81,6 +81,8 @@ jobs:
           GIT_LFS_SKIP_SMUDGE: '1'
         run: git checkout --detach origin/main
       - name: Prepare production and previews
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           FLAGS=()
           if [ -n "$PR_NUMBER" ]; then FLAGS+=(--preview "$PR_NUMBER"); fi
@@ -110,4 +112,8 @@ jobs:
           if [ -n "$PR_NUMBER" ] && [ "$PR_ACTION" != closed ]; then
             ID=$(gh api "repos/$GITHUB_REPOSITORY/deployments" -f ref="$PR_HEAD" -f environment="preview-pr-$PR_NUMBER" -F auto_merge=false -F required_contexts[] -F transient_environment=true -F production_environment=false --jq '.id')
             gh api "repos/$GITHUB_REPOSITORY/deployments/$ID/statuses" -f state=success -f environment_url="$URL" -f description='Catalogue preview ready'
+          elif [ -n "$PR_NUMBER" ]; then
+            for ID in $(gh api "repos/$GITHUB_REPOSITORY/deployments?environment=preview-pr-$PR_NUMBER" --paginate --jq '.[].id'); do
+              gh api "repos/$GITHUB_REPOSITORY/deployments/$ID/statuses" -f state=inactive -f description='Pull request closed'
+            done
           fi

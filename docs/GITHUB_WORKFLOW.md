@@ -4,7 +4,15 @@
 
 Le workflow **Catalogue and GitHub Pages** copie les 841 fichiers recensés le 29 novembre 2026 dans le dossier Drive 3D. Les chemins et catégories sont conservés. Le document Google natif est exporté en DOCX. Drive reste intact.
 
+Les 78 sous-dossiers sont également conservés ; les dossiers vides reçoivent un fichier `.gitkeep` pour pouvoir exister dans Git.
+
 Les binaires et archives sont suivis par Git LFS. Le rapport `_migration/import-report.json` donne pour chaque copie son chemin, sa taille et son SHA-256 calculé après téléchargement. La taille est contrôlée par rapport aux métadonnées Drive. Un échec conserve les fichiers déjà copiés ; relancer le workflow reprend les fichiers manquants. L'import utilise les fichiers Drive partagés accessibles sans connexion ; aucun jeton Drive n'est publié.
+
+L'import du workflow utilise huit téléchargements en parallèle, borne les temps de connexion et d'inactivité réseau, et pousse un point de reprise tous les 100 fichiers traités. Le catalogue n'est publié que lorsque le rapport confirme une copie complète. Le README Drive est conservé dans `docs/DRIVE_README.md`, afin de garder l'introduction GitHub à la racine.
+
+Pour redémarrer volontairement un import actif, utiliser un commit contenant `[restart-import]` dans son message. Cette commande annule l'exécution précédente et reprend les fichiers restant à copier d'après le dernier point de reprise enregistré. Les publications ordinaires restent sérialisées.
+
+Drive permet plusieurs fichiers de même nom dans un dossier. Pour préserver les six collisions détectées, les copies supplémentaires portent le suffixe `__drive_<identifiant>`. Le manifeste garde leur nom d'origine et leur identifiant Drive ; aucun fichier n'est écrasé ou supprimé.
 
 Dans **Settings → Pages → Build and deployment → Source**, sélectionner **GitHub Actions**, puis relancer le workflow si la première publication s'est arrêtée à Configure Pages.
 

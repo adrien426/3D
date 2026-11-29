@@ -40,13 +40,21 @@ def build(source, output, repository, revision, preview):
         raise ValueError('Expected catalogue.assets array')
     assets, known = [], set()
     manifest_path = source / '_migration/drive-manifest.json'
-    drive_paths = {f['id']: f['path'] for f in json.loads(manifest_path.read_text())['files']} if manifest_path.exists() else {}
+    manifest_files = json.loads(manifest_path.read_text())['files'] if manifest_path.exists() else []
+    drive_paths = {f['id']: f['path'] for f in manifest_files}
+    original_paths = {f['path']: f.get('originalPath', f['path']) for f in manifest_files}
     for asset in catalog['assets']:
         for f in asset['files']:
-            if not safe_file(source, f['path']) and f.get('id') in drive_paths:
+            if f.get('id') in drive_paths and safe_file(source, drive_paths[f['id']]):
                 f['path'] = drive_paths[f['id']]
+        thumbnail_id = re.search(r'/d/([^/]+)', asset.get('thumbnailDriveUrl') or '')
+        if thumbnail_id and thumbnail_id[1] in drive_paths and safe_file(source, drive_paths[thumbnail_id[1]]):
+            asset['thumbnail'] = drive_paths[thumbnail_id[1]]
         asset['files'] = [f for f in asset['files'] if safe_file(source, f['path'])]
         if asset['files']:
+            parents = {str(pathlib.PurePosixPath(f['path']).parent) for f in asset['files']}
+            if len(parents) == 1:
+                asset['folder'] = parents.pop()
             assets.append(asset)
             known.update(f['path'] for f in asset['files'])
     image_map = {p.with_suffix('').as_posix(): p.as_posix() for p in source.rglob('*') if p.is_file() and not p.is_symlink() and p.suffix.lower() in IMAGES and p.relative_to(source).parts[0] in FAMILIES}
@@ -56,7 +64,8 @@ def build(source, output, repository, revision, preview):
         relative = path.relative_to(source).as_posix()
         if relative in known:
             continue
-        key = relative[:-10] if relative.lower().endswith('.gltf.json') else str(path.relative_to(source).with_suffix(''))
+        original = original_paths.get(relative, relative)
+        key = original[:-10] if original.lower().endswith('.gltf.json') else str(pathlib.PurePosixPath(original).with_suffix(''))
         groups.setdefault(key, []).append({'name': path.name, 'path': relative, 'sizeBytes': file_size(path)})
     for key, files in groups.items():
         path = pathlib.PurePosixPath(key)
@@ -95,6 +104,8 @@ def build(source, output, repository, revision, preview):
         relative = path.relative_to(source)
         if not path.is_file() or path.is_symlink() or relative.parts[0].startswith(('.', '_')) or relative.parts[0] in {'scripts', 'docs'}:
             continue
+        if path.name.lower().endswith('.gltf.json'):
+            continue
         if path.suffix.lower() in IMAGES | {'.html', '.json'} and path.stat().st_size < 20_000_000:
             target = output / relative
             target.parent.mkdir(parents=True, exist_ok=True)
@@ -116,6 +127,9 @@ def build(source, output, repository, revision, preview):
         html = html.replace('<header>', '<header><p class="notice">PRÉVISUALISATION — cette version n’est pas encore dans main.</p>', 1)
     (output / 'index.html').write_text(html)
     (output / 'catalogue-3d.html').write_text(html)
+    detailed = output / 'Characters/index.html'
+    if detailed.exists():
+        detailed.write_text(detailed.read_text().replace('href="catalogue-3d.html"', 'href="../catalogue-3d.html"'))
     dump(output / 'catalogue-3d.json', catalog)
     audit = {'entries': len(assets), 'modelFiles': len(models), 'newEntries': len(groups), 'missingPreviews': missing_models, 'siteBytes': sum(x.stat().st_size for x in output.rglob('*') if x.is_file())}
     dump(output / 'catalogue-audit.json', audit)
