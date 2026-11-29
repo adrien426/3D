@@ -284,6 +284,13 @@
       "repairVersion": null
     },
     {
+      "id": "1rPxcWuyvn8TVRF5pfbJcfzY_XTgAhJEh",
+      "path": "Animations/Defeat.fbx",
+      "sizeBytes": 568992,
+      "sha256": "f1e0f833a1568ba7d60367511f0e975ed2e462376f8c67f575aeef15e601650d",
+      "repairVersion": null
+    },
+    {
       "id": "17nwMLs-4HTpxXS7y7-_al82xhC0O5RGI",
       "path": "Animations/Defeat.gltf.json",
       "sizeBytes": 182025,
@@ -466,10 +473,45 @@
       "repairVersion": null
     },
     {
+      "id": "12H6wCpw7aun6ScZLtWw_Dm7mSI0rFP9p",
+      "path": "Animations/Goalkeeper Catch.fbx",
+      "sizeBytes": 405728,
+      "sha256": "8c2024ad8e1ebccc3e1603f0c06a1539378e42c715231d92b8cd28ea5cbd0e2c",
+      "repairVersion": null
+    },
+    {
+      "id": "1sBEZsMQXO_YbbCtxP2LYOHjfnu5oLsGW",
+      "path": "Animations/Goalkeeper Diving Save.fbx",
+      "sizeBytes": 646704,
+      "sha256": "7dbc56e46f4b980c3245e2b43952d9963c95af4463d3fd8aac1cf963b7b49cb9",
+      "repairVersion": null
+    },
+    {
+      "id": "1ss9JjmmDAvi9kRrv8U4DOW3ogZibtCYX",
+      "path": "Animations/Goalkeeper Drop Kick.fbx",
+      "sizeBytes": 703840,
+      "sha256": "d0af3982c0da84d7a4637340d244819ccf4818bb230019858b8e26a58ef64eee",
+      "repairVersion": null
+    },
+    {
       "id": "1TGMPyHKOiBeG5t8q4IudOfizLdZvX2wm",
       "path": "Animations/Goalkeeper Idle.fbx",
       "sizeBytes": 672144,
       "sha256": "4ad6c8536b5308a0d1792c3d940984b06d19080dffd6321707a94e1af07c1fdf",
+      "repairVersion": null
+    },
+    {
+      "id": "1TS1JY5ZylUuoutBXmn1Ly623LPQTP-Kl",
+      "path": "Animations/Goalkeeper Miss.fbx",
+      "sizeBytes": 594736,
+      "sha256": "0386e92c7fbe6f5bc181f0aad2190409bac01cfb5ea6940fdd5cf4ffb3cf919a",
+      "repairVersion": null
+    },
+    {
+      "id": "1h7BNBdu9zcthxJl20fn-anG0P5brbnmD",
+      "path": "Animations/Goalkeeper Placing Ball.fbx",
+      "sizeBytes": 967056,
+      "sha256": "af73f6a26a4512abe01e6adc909c0720c509754f674602b942f095a952e01186",
       "repairVersion": null
     },
     {
@@ -739,6 +781,13 @@
       "repairVersion": null
     },
     {
+      "id": "1pe7qe3_h-jie4KHw8GHDRngq6aIKRLfw",
+      "path": "Animations/Idle (1).fbx",
+      "sizeBytes": 788144,
+      "sha256": "b3e8e9ea6616d40b622b863b447803b230e42ee386df8b1f7b9d0f81a139f3ad",
+      "repairVersion": null
+    },
+    {
       "id": "1qR9_RmgztC7DFaybXNvniPbYPhzAVK4d",
       "path": "Animations/Idle.fbx",
       "sizeBytes": 787184,
@@ -799,6 +848,27 @@
       "path": "Animations/Jog Backward.fbx",
       "sizeBytes": 352816,
       "sha256": "dcb1eeb0d912c1caa179a31c7ce0ba949578fc2dac25afabff9d67fcf34d63b6",
+      "repairVersion": null
+    },
+    {
+      "id": "1IgYilUIG_CfU3Ia0BxI2iOfpD2Tk6H9B",
+      "path": "Animations/Jog Forward.fbx",
+      "sizeBytes": 356592,
+      "sha256": "ff36959e696184bf986298ea9169c791e2223b6fe61df1665117dafe5fa56f5b",
+      "repairVersion": null
+    },
+    {
+      "id": "14BfcWz_PeH05IU9AD3CtEGX-sNeGkfzO",
+      "path": "Animations/Jog Strafe Left.fbx",
+      "sizeBytes": 328624,
+      "sha256": "2c1586705d8872b539f839e9ec2f33e3ce6f362901747476858ef2889d46c8f8",
+      "repairVersion": null
+    },
+    {
+      "id": "16gAyIc6brS5S47vCiJLKv-4cLrUhasFp",
+      "path": "Animations/Jog Strafe Right.fbx",
+      "sizeBytes": 331792,
+      "sha256": "9557dcfcf521f700b62a38abd371f55af2e758b9bb892b137eed27ea9bbc4b13",
       "repairVersion": null
     },
     {
@@ -963,6 +1033,13 @@
       "repairVersion": null
     },
     {
+      "id": "1P7Qs2B7jPXMfGoLP75HDEijwJLYZzTRU",
+      "path": "Animations/Kick Up Soccerball.fbx",
+      "sizeBytes": 413296,
+      "sha256": "b089ea5731b9d6587f2c8f505a138e0fc0150d99f430fbb23cf8c02f6c875b74",
+      "repairVersion": null
+    },
+    {
       "id": "1GvY-xdb5y40Q07MLMNuhRzKm6aLn1w0l",
       "path": "Animations/KickSoccerball.gltf.json",
       "sizeBytes": 66540,
@@ -1009,6 +1086,13 @@
       "path": "Animations/Knee Jab.fbx",
       "sizeBytes": 802912,
       "sha256": "94736de430814c97d7e16e0eafccc4ab66bc809b662ca884ab53618f8ca18924",
+      "repairVersion": null
+    },
+    {
+      "id": "1g8daeCFexQ_DLq0waq7Gx3S6smMy-THq",
+      "path": "Animations/Kneeing Soccerball.fbx",
+      "sizeBytes": 361232,
+      "sha256": "e58b8f1be51abaf38b6286c7f5757611144a8af81649751e57216092e292b185",
       "repairVersion": null
     },
     {
@@ -2090,6 +2174,13 @@
       "repairVersion": null
     },
     {
+      "id": "1H2yoF6Ab45trdA0KT0yxO-kxOnZ7c9eo",
+      "path": "Animations/Sitting Clap.fbx",
+      "sizeBytes": 761744,
+      "sha256": "2ed997f4c669831f29e714766fd87091d6e30a9b980aabd527aa0174e6b9fd2d",
+      "repairVersion": null
+    },
+    {
       "id": "1cqmyEVPcGw_5WkqRcdhMFbQ68defdiWd",
       "path": "Animations/Sitting Laughing.fbx",
       "sizeBytes": 976560,
@@ -2171,6 +2262,41 @@
       "path": "Animations/Soccer Header_AVEC_PERSONNAGE.jpg",
       "sizeBytes": 29276,
       "sha256": "ba1d5fbffb94c5e15c99d311475d53f96a937f4e1047eaf1fea8c96d1ddadbe0",
+      "repairVersion": null
+    },
+    {
+      "id": "1E4fWlLJWZJpe7ZeFGhtZq1xvWQlgEFk4",
+      "path": "Animations/Soccer Pass (1).fbx",
+      "sizeBytes": 443536,
+      "sha256": "8d208f8d564a93b6ab7452d6349aa1601994828aac9d9d23fb59319777ddd0b4",
+      "repairVersion": null
+    },
+    {
+      "id": "1kUf4Gy-ukDdIdaRCAEYQ4fCjAXnydwAo",
+      "path": "Animations/Soccer Pass.fbx",
+      "sizeBytes": 442576,
+      "sha256": "6c3966a3b217866b49f4ea5e6f704a8c1bd9051b2398c02db90adc1e92c8fab2",
+      "repairVersion": null
+    },
+    {
+      "id": "1K3_j9-mvps13lDjY-ONwsfuIoJnLycTe",
+      "path": "Animations/Soccer Penalty Kick.fbx",
+      "sizeBytes": 383600,
+      "sha256": "19c35bf4ab95dcea72ce9a693ed0f5087c20e92d03e4c64026ccab720c51d3c8",
+      "repairVersion": null
+    },
+    {
+      "id": "1dchxCq8eQ_wLb8QNglsoBFmBUOwQwdK7",
+      "path": "Animations/Soccer Spin.fbx",
+      "sizeBytes": 407248,
+      "sha256": "c8a44ce08846ff976fa549657997238a48cf10d05265b65c5fb346877bcc041c",
+      "repairVersion": null
+    },
+    {
+      "id": "1dyZrrIkKqN1aaI9-u8lhbVgVYeO21pDt",
+      "path": "Animations/Soccer Tackle.fbx",
+      "sizeBytes": 461472,
+      "sha256": "bb16a93cc560ccee9f1771dd6b10e3132720129c7dd8339b2c2ac590999f66ca",
       "repairVersion": null
     },
     {
@@ -2265,6 +2391,13 @@
       "repairVersion": null
     },
     {
+      "id": "1vaG5rv9KFk03XlUiQmYDRa4Rnn3OyHcd",
+      "path": "Animations/Sprint.fbx",
+      "sizeBytes": 958240,
+      "sha256": "9dac508dc5ebc5bcdfea7149d5bb160ff728662f081cd8599926cd00cb1b495e",
+      "repairVersion": null
+    },
+    {
       "id": "1li2SqZAqfir1ycvllw7VPr2IPglYBGId",
       "path": "Animations/Sprint.gltf.json",
       "sizeBytes": 265727,
@@ -2333,6 +2466,13 @@
       "sizeBytes": 11339,
       "sha256": "bad92a047a656c1fb036dc413c49de3ed2c6d6cf3ac2f6df17bb8571b053f5d6",
       "repairVersion": null
+    },
+    {
+      "id": "1iH7NM84JZhtW9JF88Bg-nHM4IkXjLT8m",
+      "path": "Animations/Standard Walk__drive_IkXjLT8m.fbx",
+      "sizeBytes": 391872,
+      "sha256": "c5c48ca33990fac1e5fc315849a29eddb5d91cd2f473f3440dd274d126f725eb",
+      "repairVersion": 1
     },
     {
       "id": "1KfqGJBOt1tSmBGBwSSPaLiWolmNv0jG2",
@@ -2451,6 +2591,13 @@
       "path": "Animations/Strike Foward Jog (1).fbx",
       "sizeBytes": 409504,
       "sha256": "9fe84b09e522d9cfb7a4b3d9272faa22896f035f9c9e80aac774a3751abaa77f",
+      "repairVersion": null
+    },
+    {
+      "id": "1a4ALDDDl_iB8G4IFGqboBvE6AskNFhc1",
+      "path": "Animations/Strike Foward Jog.fbx",
+      "sizeBytes": 409520,
+      "sha256": "8eb030bbf459e9e587cff3672f53742d7f89145aba9b8b6fa4093a645c373829",
       "repairVersion": null
     },
     {
@@ -2608,6 +2755,13 @@
       "repairVersion": null
     },
     {
+      "id": "12q6QEBmo3BH5ib1eE381BZ1pPmg7XKQt",
+      "path": "Animations/Treadmill Running.fbx",
+      "sizeBytes": 958240,
+      "sha256": "9dac508dc5ebc5bcdfea7149d5bb160ff728662f081cd8599926cd00cb1b495e",
+      "repairVersion": null
+    },
+    {
       "id": "17MiN1cZQb0_tGal9KANKtdvFdgu3CSdQ",
       "path": "Animations/TreadmillRunning.gltf.json",
       "sizeBytes": 265727,
@@ -2654,6 +2808,13 @@
       "path": "Animations/Victory (1).fbx",
       "sizeBytes": 548480,
       "sha256": "e95479bf49ec0908def2baa7373d5217cc9345eb38096c696a99f153ce6567fe",
+      "repairVersion": null
+    },
+    {
+      "id": "1VEEIPE8p64dnWEqfs-18CAqDvY-FuV9T",
+      "path": "Animations/Victory.fbx",
+      "sizeBytes": 982752,
+      "sha256": "b574b40031e1b24c55ab564fceb593c3637bc03509bd502a914161bb03a159cb",
       "repairVersion": null
     },
     {
@@ -2829,6 +2990,13 @@
       "path": "Animations/right_hook_v1.fbx",
       "sizeBytes": 12330112,
       "sha256": "23acfbf3ddf019a6f982f0af14f5f8ec762827fb6b254972ed97ffd26bd006ec",
+      "repairVersion": null
+    },
+    {
+      "id": "1OIWuB1AbR_SKYL7oE4Ekl_NdohoG4MO8",
+      "path": "Animations/soccer kick.fbx",
+      "sizeBytes": 409520,
+      "sha256": "8eb030bbf459e9e587cff3672f53742d7f89145aba9b8b6fa4093a645c373829",
       "repairVersion": null
     },
     {
@@ -3980,6 +4148,34 @@
       "repairVersion": null
     },
     {
+      "id": "1GxqaC0vCN2ovEUGxKQCr3I7N2b4Dqqkp",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/akudaikan_v2/Akudaikan_v2.fbx",
+      "sizeBytes": 108636,
+      "sha256": "b77e16e83854df4aedc9a1ebba06a615e4b3340ed857989024974af59e0011cb",
+      "repairVersion": null
+    },
+    {
+      "id": "1c5iwuiJeCYTAqRlLfnG9B2_YXWdD0lHa",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/akudaikan_v2/Akudaikan_v2.jpg",
+      "sizeBytes": 20135,
+      "sha256": "64bd26f9ebbef5c7333360d6bcaca27deaf06a5dedefdd4425a0f46929a65f51",
+      "repairVersion": null
+    },
+    {
+      "id": "1HskZTRuS6gISsxBleuGFfIRRn1uoTUv2",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/ashigaru_v2/ashigaru_v2.fbx",
+      "sizeBytes": 111500,
+      "sha256": "1d0a9a42e704fc08f64a6f1cf997173d66459227b5b38fcad430cc991ef83e06",
+      "repairVersion": null
+    },
+    {
+      "id": "1kKz5vuPOdsnwA4gzmGE6GzXHJqkRXNWo",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/ashigaru_v2/ashigaru_v2.jpg",
+      "sizeBytes": 20231,
+      "sha256": "a4e54a41290eac0d1dbb2f5e2213c880543596c070bae926cb4a3b6615c89121",
+      "repairVersion": null
+    },
+    {
       "id": "1jJKvzJPcgZD0IDLYe1WflLgYfeC4NMn6",
       "path": "Characters/Packs/LowPolySamuraiStarterPack/lowpolysamuraistarterpack.blend",
       "sizeBytes": 7426045,
@@ -3998,6 +4194,90 @@
       "path": "Characters/Packs/LowPolySamuraiStarterPack/lowpolysamuraistarterpack.zip",
       "sizeBytes": 604576,
       "sha256": "6f840c643e5b931a9b4c24ddbe5b35dcfdd5709bfa88ea577c57d1ec2df73045",
+      "repairVersion": null
+    },
+    {
+      "id": "1s4PovRZquIqflAP7grhUGnDeM8DD0m5f",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/ninja_man_v2/ninja_v2.fbx",
+      "sizeBytes": 107452,
+      "sha256": "1c391f4179f1f51ac704283d0a2e8cbe1bba2567197b4bf2377bbda89434af4c",
+      "repairVersion": null
+    },
+    {
+      "id": "1V2V4-o3Pv4597ScuxMGOhVyVItoxvmht",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/ninja_man_v2/ninja_v2.jpg",
+      "sizeBytes": 14807,
+      "sha256": "e99f361c14da975edbd1850123fef1c932f64070a8df6d48c9c02f10e1f2d085",
+      "repairVersion": null
+    },
+    {
+      "id": "1IhjnkfHl-fQD6y_V1JMW7hYfo_MJrTJP",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/samurai_man_v2/Samurai_v2.fbx",
+      "sizeBytes": 110652,
+      "sha256": "21cebc1de7cc9ada2b2a672452d24a3ab2581fda72c148043dfb292761458148",
+      "repairVersion": null
+    },
+    {
+      "id": "1tR8hyGouZpZT2VfEou4gQiky6vAhcRPA",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/samurai_man_v2/Samurai_v2.jpg",
+      "sizeBytes": 18227,
+      "sha256": "034b880016763b104a5496f12a247b4e6182e006eda4e8dce500535e60581242",
+      "repairVersion": null
+    },
+    {
+      "id": "1v5aGh46050jAXKNxK9HqLmrkAU9Kvwnq",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/samurai_woman_v2/samurai_woman_v2.fbx",
+      "sizeBytes": 153404,
+      "sha256": "da4ddac27366e04f8d3b5b3ea4b5b3e905489ec71fc2a413bce382a2bc716ef4",
+      "repairVersion": null
+    },
+    {
+      "id": "1S8PI9UGW_Nq5GYtZBMFSpDrsjJ8HlFMH",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/samurai_woman_v2/samurai_woman_v2.jpg",
+      "sizeBytes": 17820,
+      "sha256": "c49828ecffffbf0d8c5c42ab98ea1a8e44c4851d29f61170a127d93ab8da580f",
+      "repairVersion": null
+    },
+    {
+      "id": "1ktb2d-eFGCQW1C3Gv1G62DvQcrz3u7iR",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/textures/akudaikan_v2/akudaikan_v2_texture256.png",
+      "sizeBytes": 68349,
+      "sha256": "8707181ce4d928684f71f02b362a96373ee480130fd36c91c33c8aa89fa8e1f0",
+      "repairVersion": null
+    },
+    {
+      "id": "1qFn4IsOWfmd0DtR7Y1EVgfM_R6DWd5iI",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/textures/ashigaru_v2/ashigaru_v2_texture256.png",
+      "sizeBytes": 99651,
+      "sha256": "1e8afa26cccf1fde39610ef9c7f9beeb78ffa0c856339b02e1cc0f9bc3ae43f1",
+      "repairVersion": null
+    },
+    {
+      "id": "1Zjb4S8pmkCZbYaGAJLstXjdGQK2d3Xbl",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/textures/ninja_v2/ninja_v2_texture256.png",
+      "sizeBytes": 61029,
+      "sha256": "64a7d2c848fb862e8fcb7c609f6e5e4b0e5c7af2b50dc7ddd9a75b27cc1b66fe",
+      "repairVersion": null
+    },
+    {
+      "id": "1l_Jw1ZMdrE15etzEs6sWhUdQSiKocBTH",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/textures/samurai_v2/samurai_v2_texture256.png",
+      "sizeBytes": 76822,
+      "sha256": "ad813f682fbbc8ef0f2e92cebd7bf6fe27d0df656b2954f2ec3fb59479fc904a",
+      "repairVersion": null
+    },
+    {
+      "id": "1V3ZZceqjmvaycDdravFfxiGiD-Jj7sDT",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/textures/sarmurai_woman_v2/samurai_woman_hair.png",
+      "sizeBytes": 35735,
+      "sha256": "6b2c1a95b16536c1e0457229ff4808136d565fbdf32edcbb9d9074c23671a238",
+      "repairVersion": null
+    },
+    {
+      "id": "1UhYZbTVbSNFp4LJ-34uImp3AFhN6f0NQ",
+      "path": "Characters/Packs/LowPolySamuraiStarterPack/textures/sarmurai_woman_v2/samurai_woman_v2_texture256.png",
+      "sizeBytes": 66303,
+      "sha256": "35d68ccc59d1712cd932439a800d6b924e46b1918269be9099ba24eca73a3e15",
       "repairVersion": null
     },
     {
@@ -5604,5 +5884,11 @@
       "repairVersion": null
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "id": "11_7cuc_I0-OWbvphQ2dnFrGFVxwmg_vf",
+      "path": "Animations/Course.fbx",
+      "errorType": "FileURLRetrievalError"
+    }
+  ]
 }
